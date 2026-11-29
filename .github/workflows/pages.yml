@@ -1,15 +1,15 @@
 name: Publish research trends
 
-# The daily update runs where the model that groups papers into topics runs: on a machine
-# with Codex and the `daily-update` skill, which commits the day's data. CI's job is what is
-# left -- rebuilding the site from committed data and deploying it -- so it holds no secret
-# and never writes to `data/`.
+# Rebuilds and deploys the static site whenever code, taxonomy config, or committed data
+# changes on master. Holds no API secrets and never mutates data/.
 
 on:
   push:
     branches: [main, master]
     paths:
-      - "data/**"
+      - "config/**"
+      - "data/topics/**"
+      - "data/trends/**"
       - "src/**"
       - "pyproject.toml"
       - "uv.lock"
@@ -38,8 +38,10 @@ jobs:
         with:
           enable-cache: true
       - run: uv sync --locked --no-dev
-      - name: Build the site
-        run: uv run trending-tracker build
+      - name: Recompute trends and build the site
+        run: |
+          uv run trending-tracker trends
+          uv run trending-tracker build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

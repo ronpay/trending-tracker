@@ -1,36 +1,63 @@
 # trending-tracker
 
-[![Publish research trends](https://github.com/ronpay/trending-tracker/actions/workflows/pages.yml/badge.svg)](https://github.com/ronpay/trending-tracker/actions/workflows/pages.yml)
+[![Daily update](https://github.com/ronpay/trending-tracker/actions/workflows/daily.yml/badge.svg)](https://github.com/ronpay/trending-tracker/actions/workflows/daily.yml)
 [![CI](https://github.com/ronpay/trending-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/ronpay/trending-tracker/actions/workflows/ci.yml)
 [![Data updated](https://img.shields.io/github/last-commit/ronpay/trending-tracker?path=data&label=data%20updated)](https://github.com/ronpay/trending-tracker/commits)
 
-**[ronpay.github.io/trending-tracker](https://ronpay.github.io/trending-tracker/)** — a weekly-updated board of which AI research topics are rising on arXiv.
+**[ronpay.github.io/trending-tracker](https://ronpay.github.io/trending-tracker/)** — a daily-updated board of which AI research topics are rising on arXiv.
 
-Newly submitted AI papers are grouped into topics, the topics are followed from one day to the next, and every topic is scored on how much ground it is gaining or losing. The site ranks them by that momentum and links straight to the papers.
+Every day, newly submitted arXiv papers in `cs.CV`, `cs.AI`, `cs.LG`, `cs.CL`, and `cs.RO` are classified against a predefined catalog of **155 curated AI research topics** (plus an `other_ai_research` catch-all — 156 total choices, within the OpenAI Decisions API's 255-choice limit) using the **OpenAI Decisions API (`gpt-6-luna`)**. Each topic is scored on its 7-day and 30-day momentum against prior windows and published to GitHub Pages.
 
 ## What's on the site
 
-- **Week and Month views.** Seven days is the primary signal; thirty days shows the wider arc. Each view is scored against its own preceding windows, so a month is never ranked by one week of churn.
-- **Topics ranked by momentum.** Every topic has a name, a short summary of what its papers are about, and its paper count for the period.
-- **Momentum status.** Topics are labelled `bursting`, `rising`, `new`, `steady`, or `fading`; filter buttons narrow the board to bursting, rising, new, or fading topics.
-- **Sparklines.** Per-day paper volume over a trailing window — 28 days on the weekly view, 90 on the monthly — so a single busy day cannot pass for a trend.
-- **Recent papers.** Expand any topic to see its latest papers, each linked to arXiv.
-- **Overview.** Papers in the period, active topics, and how many of them are on the rise.
+- **Week and Month views.** Seven days is the primary signal; thirty days shows the wider arc. Each view is scored against up to three preceding windows of the same length.
+- **Predefined, stable AI taxonomy.** 155 curated topics grouped across 14 research areas (LLMs & Reasoning, AI Agents, Multimodal & Vision-Language, Generative Media & World Models, Computer Vision & 3D Geometry, Robotics & Embodied AI, Reinforcement Learning, ML Foundations & Theory, Efficient AI & Systems, Safety & Interpretability, Graphs/Time Series/Tabular, Audio/Speech/Music, AI for Science & Healthcare, and Search/RecSys/Human-AI).
+- **Momentum status & filtering.** Filter topics by momentum (`bursting`, `rising`, `new`, `fading`), research area, or search query.
+- **Sparklines & recent papers.** Per-day paper volume sparklines (28 days on weekly, 90 on monthly) plus expandable lists of recent arXiv papers.
 
-## Where the data comes from
+## How classification works
 
-Papers are new submissions to arXiv's AI and adjacent categories (cs.AI, cs.LG, stat.ML, cs.CL, cs.CV, cs.RO, cs.NE, cs.MA, cs.IR, cs.HC, cs.SI, eess.AS, eess.IV). Only titles and abstracts are read; no PDFs are downloaded and no citation impact is computed. Topics are not drawn from a fixed taxonomy: a language model groups each day's papers, and the pipeline validates, links, and scores the result — see [how topic discovery works](docs/topic-discovery.md).
+Each paper's title, categories, and abstract are sent in a single `choice` request to `POST /v1/decisions` (`gpt-6-luna`):
 
-The committed data is the database and GitHub Pages is the front end: pushing new data rebuilds and redeploys the site. Data is stored per day and the site refreshes weekly; it goes back to June 2026.
+- The classification instructions and full topic catalog are sent in the `developer` message with an explicit prompt-cache breakpoint (`prompt_cache_options: {mode: "explicit"}`), so every paper after the first pays the cached-input rate (1/10th normal input price).
+- Answers are cached in `data/cache.sqlite` keyed by a hash signature of the model, instructions, and topic catalog, and hydrated from committed `data/topics/*.json` files on cold cache runs — so already-classified papers are never re-billed.
+- Papers classified as `other_ai_research` (or refused) are tracked as outliers so they stay counted in total daily volume without cluttering the trending board.
 
-## Running your own
+## Run locally
 
-The site is a framework-free static build from the JSON in `data/`. The pipeline is a small Python CLI with no runtime dependencies and no API key — the grouping step is a [Codex skill](.codex/skills/daily-update/SKILL.md) run by an agent, not a model call in the code.
+Put your OpenAI API key in `.env` (`OPENAI_API_KEY=...`; `.env` is gitignored). Environment variables already set in the shell or CI take precedence.
 
-- [Commands](docs/commands.md) — setup, every pipeline stage, backfills, options, and development.
-- [Data layout](docs/data-layout.md) — what lives in `data/` and `site/`, and why re-runs are safe.
-- [How topic discovery works](docs/topic-discovery.md) — proposals, quality gates, cross-day linking, and momentum scoring.
-- [Automation and GitHub Pages](docs/automation.md) — scheduling the update and publishing the site.
+```bash
+uv sync
+uv run trending-tracker topics                     # validate config/topics.yaml (<255 choices)
+uv run trending-tracker run --catch-up             # fetch, classify, score trends, build site/
+uv run trending-tracker run --date 2026-11-26      # process a single UTC day
+uv run python -m http.server 8000 --directory site # preview at http://localhost:8000
+```
+
+## Configure
+
+- [`config/settings.yaml`](config/settings.yaml) — tracked arXiv categories, fetch rate limits, overlap window, and recent paper count per topic.
+- [`config/topics.yaml`](config/topics.yaml) — model (`gpt-6-luna`), parallel worker count, classification instructions, and the predefined topic catalog (must stay within 2–255 choices).
+
+## Automation & GitHub Pages
+
+The [`daily`](.github/workflows/daily.yml) GitHub Actions workflow runs every day (`0 7 * * *` UTC) and on manual `workflow_dispatch`:
+
+1. Restores `data/cache.sqlite` from the Actions cache.
+2. Runs `uv run trending-tracker run --catch-up` with `OPENAI_API_KEY` from repository secrets.
+3. Commits updated `data/topics/` and `data/trends/` back to `master`.
+4. Deploys `site/` to GitHub Pages.
+
+See [`docs/commands.md`](docs/commands.md), [`docs/data-layout.md`](docs/data-layout.md), [`docs/topic-classification.md`](docs/topic-classification.md), and [`docs/automation.md`](docs/automation.md) for details.
+
+## Development
+
+```bash
+uv sync
+uv run ruff check .
+uv run pytest
+```
 
 ## License
 

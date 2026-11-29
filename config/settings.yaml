@@ -1,0 +1,19 @@
+# Core arXiv AI categories tracked daily (matching arxiv-ranker).
+categories:
+  - cs.CV
+  - cs.AI
+  - cs.LG
+  - cs.CL
+  - cs.RO
+
+fetch:
+  page_size: 200
+  request_delay: 3.0     # arXiv asks API clients for at most 1 request per 3 seconds
+  timeout: 45.0
+  max_attempts: 4
+  retry_delay: 5.0
+  overlap_days: 5        # days re-asked on --catch-up to pick up late announcements
+  chunk_days: 7          # split large backfills into bounded arXiv queries
+
+trends:
+  recent_papers_per_topic: 12

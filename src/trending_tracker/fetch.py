@@ -1,9 +1,11 @@
+"""Fetch arXiv paper metadata into the local SQLite cache."""
+
 from __future__ import annotations
 
 import re
+import sqlite3
 import time
 import urllib.parse
-import urllib.request
 import xml.etree.ElementTree as ET
 from collections.abc import Callable
 from dataclasses import dataclass
@@ -11,7 +13,11 @@ from datetime import UTC, date, datetime, timedelta
 from datetime import time as datetime_time
 from pathlib import Path
 
-from .io import date_range, read_json, utc_now, write_json
+import httpx
+
+from . import db
+from .config import DEFAULT_CATEGORIES
+from .io import date_range, dated_files, read_json
 
 ARXIV_API = "https://export.arxiv.org/api/query"
 ATOM = {
@@ -19,22 +25,7 @@ ATOM = {
     "arxiv": "http://arxiv.org/schemas/atom",
     "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
 }
-DEFAULT_CATEGORIES = (
-    "cs.AI",
-    "cs.LG",
-    "stat.ML",
-    "cs.CL",
-    "cs.CV",
-    "cs.RO",
-    "cs.NE",
-    "cs.MA",
-    "cs.IR",
-    "cs.HC",
-    "cs.SI",
-    "eess.AS",
-    "eess.IV",
-)
-USER_AGENT = "trending-tracker/0.1 (+https://github.com/)"
+USER_AGENT = "trending-tracker/0.2 (+https://github.com/ronpay/trending-tracker)"
 
 
 @dataclass(frozen=True)
@@ -42,39 +33,65 @@ class FetchConfig:
     categories: tuple[str, ...] = DEFAULT_CATEGORIES
     page_size: int = 200
     request_delay: float = 3.0
-    timeout: float = 30.0
+    timeout: float = 45.0
     max_results: int | None = None
     max_attempts: int = 4
     retry_delay: float = 5.0
+    chunk_days: int = 7
 
 
 def fetch_range(
     start: date,
     end: date,
-    data_dir: Path,
+    con: sqlite3.Connection,
     config: FetchConfig,
     *,
     opener: Callable[[str, float], bytes] | None = None,
+    log: Callable[[str], None] = lambda _: None,
 ) -> dict[str, int]:
-    """Fetch a date interval and merge results into one append-only file per UTC day."""
-    opener = opener or _open_url
-    papers = fetch_arxiv(start, end, config, opener=opener)
+    """Fetch a UTC date interval in bounded chunks and upsert papers into SQLite."""
     counts: dict[str, int] = {}
-    for target_date in date_range(start, end):
-        day = target_date.isoformat()
-        day_papers = [paper for paper in papers if paper["published"].startswith(day)]
-        output = data_dir / "papers" / f"{day}.json"
-        previous = read_json(output, {"papers": []})
-        merged = {paper["id"]: paper for paper in previous.get("papers", [])}
-        merged.update({paper["id"]: paper for paper in day_papers})
-        result = {
-            "date": day,
-            "fetched_at": utc_now(),
-            "categories": list(config.categories),
-            "papers": sorted(merged.values(), key=lambda paper: paper["id"]),
-        }
-        write_json(output, result)
-        counts[day] = len(result["papers"])
+    cat_set = set(config.categories)
+    chunk_days = max(1, config.chunk_days)
+
+    http_client: httpx.Client | None = None
+    if opener is None:
+        http_client = httpx.Client(
+            timeout=config.timeout,
+            headers={"User-Agent": USER_AGENT},
+            follow_redirects=True,
+        )
+
+        def default_opener(url: str, timeout: float) -> bytes:
+            response = http_client.get(url, timeout=timeout)
+            response.raise_for_status()
+            return response.content
+
+        active_opener = default_opener
+    else:
+        active_opener = opener
+
+    try:
+        chunk_start = start
+        first_chunk = True
+        while chunk_start <= end:
+            chunk_end = min(end, chunk_start + timedelta(days=chunk_days - 1))
+            if not first_chunk and config.request_delay:
+                time.sleep(config.request_delay)
+            first_chunk = False
+            if chunk_end != chunk_start:
+                log(f"fetch: querying arXiv {chunk_start} .. {chunk_end}")
+            papers = fetch_arxiv(chunk_start, chunk_end, config, opener=active_opener)
+            db.save_papers(con, papers)
+            for target_date in date_range(chunk_start, chunk_end):
+                day = target_date.isoformat()
+                day_count = len(db.get_papers_for_day(con, day, cat_set))
+                db.record_fetched_day(con, day, config.categories, day_count)
+                counts[day] = day_count
+            chunk_start = chunk_end + timedelta(days=1)
+    finally:
+        if http_client is not None:
+            http_client.close()
     return counts
 
 
@@ -108,15 +125,11 @@ def fetch_arxiv(
                 "sortOrder": "ascending",
             }
         )
-        # An empty page part-way through a result set is a transient arXiv fault, not the end of
-        # the data, so it is only worth retrying once we know how many results to expect.
         url = f"{ARXIV_API}?{parameters}"
         expect_entries = total_results is not None and offset < total_results
         root = _request_page(url, config, opener, expect_entries)
         if total_results is None:
             total_results = _total_results(root)
-            # The first request of a range has no total to check against yet. Once the reply
-            # tells us one, an empty first page is just as much a fault as an empty later one.
             if total_results and offset < total_results and not root.findall("atom:entry", ATOM):
                 root = _request_page(url, config, opener, True)
         entries = root.findall("atom:entry", ATOM)
@@ -138,24 +151,52 @@ def fetch_arxiv(
     return sorted(papers.values(), key=lambda paper: paper["id"])
 
 
+def import_legacy_papers_dir(
+    papers_dir: Path,
+    con: sqlite3.Connection,
+    categories: list[str] | tuple[str, ...],
+) -> dict[str, int]:
+    """Import historical `data/papers/YYYY-MM-DD.json` files filtered to `categories`."""
+    cat_set = set(categories)
+    counts: dict[str, int] = {}
+    if not papers_dir.exists():
+        return counts
+    for path in dated_files(papers_dir):
+        payload = read_json(path)
+        if not payload:
+            continue
+        day = payload.get("date") or path.stem
+        filtered = [
+            paper
+            for paper in payload.get("papers", [])
+            if set(paper.get("categories", [])) & cat_set
+        ]
+        if filtered:
+            db.save_papers(con, filtered)
+        db.record_fetched_day(con, day, categories, len(filtered))
+        counts[day] = len(filtered)
+    return counts
+
+
 def _request_page(
     url: str,
     config: FetchConfig,
     opener: Callable[[str, float], bytes],
     expect_entries: bool,
 ) -> ET.Element:
-    """Fetch one page, retrying transport errors and unexpectedly empty pages."""
+    """Fetch one Atom page, retrying transport/HTTP errors and unexpectedly empty pages."""
     last_error: Exception | None = None
-    for attempt in range(1, max(1, config.max_attempts) + 1):
+    attempts = max(1, config.max_attempts)
+    for attempt in range(1, attempts + 1):
         try:
             root = ET.fromstring(opener(url, config.timeout))
-        except (OSError, ET.ParseError) as exc:
+        except (OSError, httpx.HTTPError, ET.ParseError) as exc:
             last_error = exc
         else:
             if root.findall("atom:entry", ATOM) or not expect_entries:
                 return root
             last_error = RuntimeError("arXiv returned an empty page mid-result-set")
-        if attempt < max(1, config.max_attempts):
+        if attempt < attempts:
             time.sleep(config.retry_delay * attempt)
     raise RuntimeError(f"arXiv request failed after {config.max_attempts} attempts: {last_error}")
 
@@ -168,12 +209,6 @@ def _total_results(root: ET.Element) -> int | None:
         return int(node.text)
     except ValueError:
         return None
-
-
-def _open_url(url: str, timeout: float) -> bytes:
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=timeout) as response:  # noqa: S310
-        return response.read()
 
 
 def _parse_entry(entry: ET.Element) -> dict:
@@ -218,4 +253,3 @@ def _clean_text(value: str) -> str:
 def _primary_category(entry: ET.Element, fallback: list[str]) -> str:
     node = entry.find("arxiv:primary_category", ATOM)
     return node.attrib.get("term", "") if node is not None else (fallback[0] if fallback else "")
-

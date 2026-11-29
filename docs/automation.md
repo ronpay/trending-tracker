@@ -1,22 +1,21 @@
 # Automation and GitHub Pages
 
-The update runs where the agent runs, not in CI, because grouping is the step that needs a
-model. [`.codex/skills/daily-update/SKILL.md`](../.codex/skills/daily-update/SKILL.md) is
-the whole job: fetch with `--catch-up`, which re-asks for the last five days so a delayed
-arXiv announcement still lands and reaches further back when the stored papers end earlier,
-group every day `discover --check` lists, ingest, link, score, build, and commit `data/`.
-Run it on a schedule with whatever already runs on your machine — `codex exec "run the
-daily-update skill"` from a cron entry is enough — or by hand after a gap; a gap of any
-length is picked up from where the data ends rather than skipped.
+## Daily workflow (`.github/workflows/daily.yml`)
 
-Pushing that commit is what publishes. The
-[`Publish research trends`](../.github/workflows/pages.yml) workflow rebuilds `site/` from
-the committed data and deploys it with the official GitHub Pages actions; it holds no
-secret and never writes to `data/`. In the repository settings, set **Pages → Build and
-deployment → Source** to **GitHub Actions**.
+The scheduled workflow runs once every day at **07:00 UTC** (and can be triggered manually via **Actions → Daily update → Run workflow**, optionally with `start` and `end` dates for backfills):
 
-## Responsible operation
+1. Checks out `master` and sets up `uv` + locked dependencies.
+2. Restores `data/cache.sqlite` from the GitHub Actions cache.
+3. Runs `uv run trending-tracker run --catch-up` using `secrets.OPENAI_API_KEY`.
+   - `--catch-up` re-queries the trailing 5 days (`overlap_days`) so delayed arXiv announcements still land, and automatically bridges any longer gap back to the newest stored day.
+4. Commits any updates in `data/topics/` and `data/trends/` back to `master`.
+5. Uploads and deploys `site/` to GitHub Pages.
 
-The client identifies itself and waits three seconds between paginated arXiv requests by
-default. Keep that delay when running large backfills. Grouping happens wherever the agent
-runs; this repository makes no model calls of its own.
+## Repository settings
+
+- **Settings → Pages → Build and deployment → Source**: **GitHub Actions**.
+- **Settings → Secrets and variables → Actions**: set `OPENAI_API_KEY`.
+
+## Pages rebuild workflow (`.github/workflows/pages.yml`)
+
+Pushing changes to `config/`, `data/`, or `src/` also rebuilds `site/` from the committed data (without making any API calls) and redeploys GitHub Pages.

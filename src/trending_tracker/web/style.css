@@ -44,7 +44,7 @@ main { min-height: calc(100vh - 150px); }
 .eyebrow { margin: 0 0 18px; color: var(--green); font: 700 11px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .15em; }
 h1 { max-width: 850px; margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(50px, 7.4vw, 102px); font-weight: 400; line-height: .94; letter-spacing: -.055em; }
 h1 em { color: var(--green); font-weight: 400; }
-.intro { max-width: 570px; margin: 32px 0 24px; color: var(--muted); font-family: Georgia, serif; font-size: clamp(17px, 2vw, 22px); line-height: 1.55; }
+.intro { max-width: 610px; margin: 32px 0 24px; color: var(--muted); font-family: Georgia, serif; font-size: clamp(17px, 2vw, 22px); line-height: 1.55; }
 .dateline { display: flex; align-items: center; gap: 10px; color: var(--muted); font: 600 11px/1.2 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .08em; }
 .pulse { width: 8px; height: 8px; background: var(--lime); border: 2px solid var(--green); border-radius: 50%; box-shadow: 0 0 0 4px color-mix(in srgb, var(--lime) 30%, transparent); }
 
@@ -57,11 +57,27 @@ h1 em { color: var(--green); font-weight: 400; }
 .metric-label { color: var(--muted); font-size: 11px; font-weight: 650; text-transform: uppercase; letter-spacing: .08em; }
 
 .content { max-width: 1300px; margin: auto; padding: 80px clamp(22px, 8vw, 130px) 110px; }
-.section-head { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 30px; }
+.section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 30px; flex-wrap: wrap; }
 h2 { margin: 0; font: 400 clamp(34px, 4vw, 52px)/1 Georgia, serif; letter-spacing: -.035em; }
-.filters { display: flex; gap: 4px; }
+.controls { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+.filters { display: flex; gap: 4px; flex-wrap: wrap; }
 .filters button { border: 1px solid var(--line); padding: 8px 13px; color: var(--muted); background: transparent; border-radius: 99px; cursor: pointer; font: 650 11px/1 inherit; }
 .filters button.active { color: var(--white); border-color: var(--green); background: var(--green); }
+.secondary-controls { display: flex; gap: 8px; align-items: center; }
+.secondary-controls select,
+.secondary-controls input {
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+  border-radius: 99px;
+  padding: 7px 13px;
+  font: 550 11px/1.2 inherit;
+  outline: none;
+}
+.secondary-controls select:focus,
+.secondary-controls input:focus { border-color: var(--green); }
+.secondary-controls input { width: 170px; }
+
 .topic-list { border-top: 1px solid var(--ink); }
 .topic {
   display: grid;
@@ -73,9 +89,15 @@ h2 { margin: 0; font: 400 clamp(34px, 4vw, 52px)/1 Georgia, serif; letter-spacin
   border-bottom: 1px solid var(--line);
 }
 .rank { align-self: start; padding-top: 5px; color: var(--muted); font: 500 12px/1 ui-monospace, monospace; }
+.topic-area {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: var(--green);
+  font: 700 10px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
 .topic h3 { margin: 0 0 9px; font: 400 clamp(20px, 2.2vw, 29px)/1.15 Georgia, serif; letter-spacing: -.025em; }
-/* The summary column absorbed the width the keyword chips used to hold; this caps the
-   measure at what that column spanned before, so line length stays readable. */
 .topic-body { max-width: 720px; }
 .topic-summary { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
 .chart-wrap { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px; }
@@ -140,6 +162,7 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 28px
 @media (max-width: 860px) {
   .topbar { grid-template-columns: 1fr auto; }
   .source-link { display: none; }
+  .controls { align-items: flex-start; }
   .topic { grid-template-columns: 35px 1fr 150px; }
 }
 @media (max-width: 620px) {
@@ -152,7 +175,10 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 28px
   .overview > div:first-child { padding-left: 0; }
   .metric { font-size: 29px; }
   .section-head { align-items: start; flex-direction: column; }
+  .controls { width: 100%; }
   .filters { width: 100%; overflow-x: auto; }
+  .secondary-controls { width: 100%; flex-wrap: wrap; }
+  .secondary-controls select, .secondary-controls input { flex: 1; min-width: 130px; }
   .topic { grid-template-columns: 28px 1fr; gap: 10px; }
   .chart-wrap { grid-column: 2; }
   .spark { width: 100%; }

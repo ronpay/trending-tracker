@@ -1,0 +1,78 @@
+name: Daily update
+
+on:
+  schedule:
+    - cron: "0 7 * * *"   # daily at 07:00 UTC after overnight arXiv announcements
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Optional backfill start date (YYYY-MM-DD); leave empty for --catch-up"
+        required: false
+      end:
+        description: "Optional backfill end date (YYYY-MM-DD); defaults to start when start is set"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d # v10.0.1
+        with:
+          enable-cache: true
+      - name: Restore cache (arXiv papers & topic classifications)
+        uses: actions/cache@v4
+        with:
+          path: data/cache.sqlite
+          key: trending-tracker-db-${{ github.run_id }}
+          restore-keys: trending-tracker-db-
+      - run: uv sync --locked --no-dev
+      - name: Fetch, classify, score trends, and build site
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          START_DATE: ${{ inputs.start }}
+          END_DATE: ${{ inputs.end }}
+        run: |
+          if [ -n "$START_DATE" ]; then
+            if [ -n "$END_DATE" ]; then
+              uv run trending-tracker run --start "$START_DATE" --end "$END_DATE"
+            else
+              uv run trending-tracker run --date "$START_DATE"
+            fi
+          else
+            uv run trending-tracker run --catch-up
+          fi
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/topics data/trends
+          if ! git diff --cached --quiet; then
+            git commit -m "📈 Update arXiv topic trends"
+            git pull --rebase
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

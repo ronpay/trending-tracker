@@ -1,0 +1,3684 @@
+{
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.RO"
+  ],
+  "classified_count": 370,
+  "date": "2026-11-01",
+  "generated_at": "2026-11-29T22:41:12+08:00",
+  "model": "gpt-6-luna",
+  "outlier_count": 8,
+  "outlier_paper_ids": [
+    "2611.01521",
+    "2611.01626",
+    "2611.01688",
+    "2611.01694",
+    "2611.01874",
+    "2611.02125",
+    "2611.02152",
+    "2611.02173"
+  ],
+  "paper_count": 370,
+  "papers": {
+    "2611.01370": {
+      "confidence": 0.68,
+      "primary_category": "cs.CL",
+      "title": "XDecideBench: Evaluating Typed Decision Models and Confidence Policies Across Languages",
+      "topic_id": "multilingual_nlp",
+      "url": "https://arxiv.org/abs/2611.01370"
+    },
+    "2611.01372": {
+      "confidence": 0.37,
+      "primary_category": "cs.CV",
+      "title": "IMPACT: Image-Conditioned Motion with Physics-Aware Collision and Trajectory Guidance for Video Generation",
+      "topic_id": "video_gen",
+      "url": "https://arxiv.org/abs/2611.01372"
+    },
+    "2611.01376": {
+      "confidence": 0.1,
+      "primary_category": "cs.LG",
+      "title": "State-Augmented Learning for Post-Deployment Adaptation of Coexisting O-RAN Applications",
+      "topic_id": "continual_ml",
+      "url": "https://arxiv.org/abs/2611.01376"
+    },
+    "2611.01377": {
+      "confidence": 0.3,
+      "primary_category": "cs.AI",
+      "title": "A Self-Exploring and Self-Evolving Paradigm for Adaptive Edge AI Development",
+      "topic_id": "agent_planning",
+      "url": "https://arxiv.org/abs/2611.01377"
+    },
+    "2611.01378": {
+      "confidence": 1.0,
+      "primary_category": "cs.CL",
+      "title": "Information-Theoretic Design of Sparse Autoencoder-Based Steering",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.01378"
+    },
+    "2611.01383": {
+      "confidence": 0.41,
+      "primary_category": "cs.LG",
+      "title": "Toward Executable Multi-framework Front-end Code Generation with Self-Correction",
+      "topic_id": "agentic_rl",
+      "url": "https://arxiv.org/abs/2611.01383"
+    },
+    "2611.01384": {
+      "confidence": 0.71,
+      "primary_category": "math.OC",
+      "title": "Benign population landscapes do not transfer to empirical risk minimization in nonsmooth optimization",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2611.01384"
+    },
+    "2611.01386": {
+      "confidence": 0.99,
+      "primary_category": "cs.AI",
+      "title": "Learning by Doing: Autonomously Compiling and Curating Agent Skills from Verified Traces",
+      "topic_id": "agent_memory",
+      "url": "https://arxiv.org/abs/2611.01386"
+    },
+    "2611.01390": {
+      "confidence": 0.59,
+      "primary_category": "cs.RO",
+      "title": "Same Path, Less Time: Training-Free Fast Execution of Vision-Language-Action Models under Inference Latency",
+      "topic_id": "imitation_teleop",
+      "url": "https://arxiv.org/abs/2611.01390"
+    },
+    "2611.01391": {
+      "confidence": 1.0,
+      "primary_category": "cs.CV",
+      "title": "Vocabulary Aligned Explanations for Computer Vision Models",
+      "topic_id": "xai_attribution",
+      "url": "https://arxiv.org/abs/2611.01391"
+    },
+    "2611.01394": {
+      "confidence": 0.93,
+      "primary_category": "cs.LG",
+      "title": "ERIA: An Instruction-Optimized Agent for Clinical EEG Reporting",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.01394"
+    },
+    "2611.01396": {
+      "confidence": 0.25,
+      "primary_category": "cs.CV",
+      "title": "SpecUltra: A Unified Foundation Model for Heterogeneous Spectral Images",
+      "topic_id": "vision_ssl",
+      "url": "https://arxiv.org/abs/2611.01396"
+    },
+    "2611.01400": {
+      "confidence": 0.98,
+      "primary_category": "cs.CV",
+      "title": "RadPose: ISAC-based RF 3D Human Pose Estimation",
+      "topic_id": "pose_face_reid",
+      "url": "https://arxiv.org/abs/2611.01400"
+    },
+    "2611.01404": {
+      "confidence": 0.99,
+      "primary_category": "cs.RO",
+      "title": "Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control",
+      "topic_id": "llm_serving",
+      "url": "https://arxiv.org/abs/2611.01404"
+    },
+    "2611.01409": {
+      "confidence": 0.77,
+      "primary_category": "cs.CL",
+      "title": "RAG-TRACE: Tracing Measurement Evidence and Diagnostic Completeness in AI-Generated ECG Reports",
+      "topic_id": "rag",
+      "url": "https://arxiv.org/abs/2611.01409"
+    },
+    "2611.01411": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "Sensitivity Inflation from Cross-Record Precision Routing in Private Quantized Fine-Tuning",
+      "topic_id": "privacy_dp",
+      "url": "https://arxiv.org/abs/2611.01411"
+    },
+    "2611.01415": {
+      "confidence": 0.75,
+      "primary_category": "cs.CL",
+      "title": "Latent Harness: Compiling Agent Behaviors into Post-Block Activation Shifts",
+      "topic_id": "peft_adaptation",
+      "url": "https://arxiv.org/abs/2611.01415"
+    },
+    "2611.01425": {
+      "confidence": 0.7,
+      "primary_category": "cs.LG",
+      "title": "Uncertainty-Aware Joint Generative Modeling of Fault Event Sequences and Sensor Time Series in Solar PV Plants",
+      "topic_id": "ts_forecasting",
+      "url": "https://arxiv.org/abs/2611.01425"
+    },
+    "2611.01426": {
+      "confidence": 0.99,
+      "primary_category": "cs.CL",
+      "title": "FlyWheel: Attention Kernels Built for the TPU",
+      "topic_id": "gpu_kernels",
+      "url": "https://arxiv.org/abs/2611.01426"
+    },
+    "2611.01427": {
+      "confidence": 0.69,
+      "primary_category": "cs.CL",
+      "title": "Towards Fine-grained and Robust Detection of Human-AI Co-authorship",
+      "topic_id": "text_watermark",
+      "url": "https://arxiv.org/abs/2611.01427"
+    },
+    "2611.01429": {
+      "confidence": 0.39,
+      "primary_category": "cs.LG",
+      "title": "When Should an Agent Refresh? Adaptive Index Reuse for Efficient Long-Horizon Reasoning",
+      "topic_id": "long_context",
+      "url": "https://arxiv.org/abs/2611.01429"
+    },
+    "2611.01430": {
+      "confidence": 0.23,
+      "primary_category": "cs.IT",
+      "title": "Polynomial-Time Minimax Prediction for Stationary Renewal Processes",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2611.01430"
+    },
+    "2611.01437": {
+      "confidence": 0.35,
+      "primary_category": "cs.RO",
+      "title": "Adaptive Surface Cleaning under Uncertain Cleaning Response",
+      "topic_id": "motion_planning",
+      "url": "https://arxiv.org/abs/2611.01437"
+    },
+    "2611.01438": {
+      "confidence": 0.5,
+      "primary_category": "cs.AI",
+      "title": "FOCUS: Closed-Loop Attention Feedback for Efficient Vision-Language Understanding",
+      "topic_id": "video_llms",
+      "url": "https://arxiv.org/abs/2611.01438"
+    },
+    "2611.01442": {
+      "confidence": 0.57,
+      "primary_category": "cs.RO",
+      "title": "Dual Path Following for an Aerial Manipulator Under State and Input Constraints via Transverse Feedback Linearization",
+      "topic_id": "motion_planning",
+      "url": "https://arxiv.org/abs/2611.01442"
+    },
+    "2611.01446": {
+      "confidence": 0.97,
+      "primary_category": "cs.AI",
+      "title": "I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents",
+      "topic_id": "agent_planning",
+      "url": "https://arxiv.org/abs/2611.01446"
+    },
+    "2611.01447": {
+      "confidence": 0.81,
+      "primary_category": "cs.LG",
+      "title": "Correctness and Predictive Uncertainty in Bayesian TSK Fuzzy Regression: A Reproducible Evaluation on Tabular and Building-Meter Data",
+      "topic_id": "tabular_ml",
+      "url": "https://arxiv.org/abs/2611.01447"
+    },
+    "2611.01449": {
+      "confidence": 0.32,
+      "primary_category": "cs.AI",
+      "title": "CONFIRM: Governing Scientific Reporting for Trustworthy Agentic Neuroimaging",
+      "topic_id": "research_agents",
+      "url": "https://arxiv.org/abs/2611.01449"
+    },
+    "2611.01450": {
+      "confidence": 0.53,
+      "primary_category": "cs.CR",
+      "title": "CipherFlow: Compiling AI Programs for Efficient Cryptographically Secure Inference",
+      "topic_id": "gpu_kernels",
+      "url": "https://arxiv.org/abs/2611.01450"
+    },
+    "2611.01457": {
+      "confidence": 0.15,
+      "primary_category": "cs.CV",
+      "title": "ContactCut: A Partition-Aware Contact Selection Framework for False-Merge Correction in Connectomics",
+      "topic_id": "pathology_surg",
+      "url": "https://arxiv.org/abs/2611.01457"
+    },
+    "2611.01460": {
+      "confidence": 0.84,
+      "primary_category": "cs.LG",
+      "title": "Can Large Language Model Agents Learn by Watching Tutorial Videos?",
+      "topic_id": "agent_memory",
+      "url": "https://arxiv.org/abs/2611.01460"
+    },
+    "2611.01461": {
+      "confidence": 0.13,
+      "primary_category": "q-bio.GN",
+      "title": "An auditable agentic pipeline for variant-to-gene prioritisation, validated against orthogonal functional evidence",
+      "topic_id": "research_agents",
+      "url": "https://arxiv.org/abs/2611.01461"
+    },
+    "2611.01463": {
+      "confidence": 0.12,
+      "primary_category": "cs.PF",
+      "title": "DIMWIT: Directly Invoking Models Without Intensive Tuning",
+      "topic_id": "workflow_agents",
+      "url": "https://arxiv.org/abs/2611.01463"
+    },
+    "2611.01466": {
+      "confidence": 0.16,
+      "primary_category": "cs.CV",
+      "title": "Resolve, Clear, or Defer: Training-Free Active Prototype Triage for Ecological Detection Pipelines",
+      "topic_id": "noisy_longtail",
+      "url": "https://arxiv.org/abs/2611.01466"
+    },
+    "2611.01467": {
+      "confidence": 0.48,
+      "primary_category": "cs.CV",
+      "title": "See, Think, Use: Diagnosing Perception and Reasoning Failures in VLMs",
+      "topic_id": "mllm_grounding",
+      "url": "https://arxiv.org/abs/2611.01467"
+    },
+    "2611.01472": {
+      "confidence": 0.85,
+      "primary_category": "cs.LG",
+      "title": "Causal Optimal-Transport Attention: Positional Priors and Length Extrapolation",
+      "topic_id": "long_context",
+      "url": "https://arxiv.org/abs/2611.01472"
+    },
+    "2611.01473": {
+      "confidence": 0.53,
+      "primary_category": "cs.AR",
+      "title": "A Surrogate Model for Variation-Aware Clock-Mesh Analysis and Design-Space Exploration using Graph Neural Networks",
+      "topic_id": "gnns",
+      "url": "https://arxiv.org/abs/2611.01473"
+    },
+    "2611.01474": {
+      "confidence": 0.99,
+      "primary_category": "cs.CL",
+      "title": "Accounting for Irregular State Transitions through Belief Estimation in Online Medical Consultation",
+      "topic_id": "clinical_llm",
+      "url": "https://arxiv.org/abs/2611.01474"
+    },
+    "2611.01483": {
+      "confidence": 0.98,
+      "primary_category": "cs.RO",
+      "title": "$TF^2$-Steering: Action Refinement with Tactile Forecasts and Feedback via Velocity-Field Steering",
+      "topic_id": "tactile_force",
+      "url": "https://arxiv.org/abs/2611.01483"
+    },
+    "2611.01491": {
+      "confidence": 0.15,
+      "primary_category": "eess.SP",
+      "title": "Spectral-Convolutional Factorized Transformer for Joint Multipath Parameter Estimation: Applications to mmWave Positioning and Radio SLAM",
+      "topic_id": "robot_slam",
+      "url": "https://arxiv.org/abs/2611.01491"
+    },
+    "2611.01493": {
+      "confidence": 0.97,
+      "primary_category": "cs.CL",
+      "title": "TopoSteer: Topological Layer Selection for Activation Steering in LLMs",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.01493"
+    },
+    "2611.01496": {
+      "confidence": 0.62,
+      "primary_category": "cs.LG",
+      "title": "Sweep Less, Steer More: Using Activation Steering Geometry for Reduced Hyperparameter Search",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.01496"
+    },
+    "2611.01498": {
+      "confidence": 0.99,
+      "primary_category": "cs.LG",
+      "title": "FedUDG: Federated Domain Generalization with Unlabeled Clients",
+      "topic_id": "federated_ml",
+      "url": "https://arxiv.org/abs/2611.01498"
+    },
+    "2611.01500": {
+      "confidence": 0.76,
+      "primary_category": "cs.LG",
+      "title": "Improved Sample Complexity Analysis For First Order Bilevel Reinforcement Learning",
+      "topic_id": "rl_theory",
+      "url": "https://arxiv.org/abs/2611.01500"
+    },
+    "2611.01511": {
+      "confidence": 0.53,
+      "primary_category": "eess.IV",
+      "title": "OpenULF: A Modular Toolkit Enables Data-Driven Ultra-Low-Field MRI with both Classical and Quantum Sensors",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.01511"
+    },
+    "2611.01512": {
+      "confidence": 0.99,
+      "primary_category": "cs.LG",
+      "title": "Abstention Spends Its Budget on Local Label Variance More Than on Novelty: Auditing Conformal Calibration and Selective Prediction under Molecular Scaffold Shift",
+      "topic_id": "conformal_uq",
+      "url": "https://arxiv.org/abs/2611.01512"
+    },
+    "2611.01513": {
+      "confidence": 0.97,
+      "primary_category": "cs.CV",
+      "title": "Label-Free Localization and Test-Time Suppression of CLIP's Typographic Circuits",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.01513"
+    },
+    "2611.01517": {
+      "confidence": 0.65,
+      "primary_category": "cs.CV",
+      "title": "VLMs Read Aloud: The Gap Between Recognizing and Using Visual Text",
+      "topic_id": "doc_ocr",
+      "url": "https://arxiv.org/abs/2611.01517"
+    },
+    "2611.01519": {
+      "confidence": 1.0,
+      "primary_category": "cs.CL",
+      "title": "Write Facts the Way Models Read Them: Lifting the Two-Hop Curse",
+      "topic_id": "model_editing",
+      "url": "https://arxiv.org/abs/2611.01519"
+    },
+    "2611.01521": {
+      "confidence": 0.49,
+      "primary_category": "eess.SP",
+      "title": "AI-Aided and AI-Oriented Integrated Sensing, Communication, and Computation: A Survey",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2611.01521"
+    },
+    "2611.01525": {
+      "confidence": 0.25,
+      "primary_category": "cs.LG",
+      "title": "InformedXRD: Reproducible Benchmarks and Physics-Informed Evaluation for Powder Diffraction Symmetry Classification",
+      "topic_id": "scholarly_ai",
+      "url": "https://arxiv.org/abs/2611.01525"
+    },
+    "2611.01527": {
+      "confidence": 0.41,
+      "primary_category": "cs.AI",
+      "title": "From Tool State to Scientific Action: Auditing Decision Provenance in Biomedical Research Agents",
+      "topic_id": "research_agents",
+      "url": "https://arxiv.org/abs/2611.01527"
+    },
+    "2611.01529": {
+      "confidence": 0.88,
+      "primary_category": "cs.CV",
+      "title": "AR-RRG: Anatomy-Guided Retrieval-Driven Radiology Report Generation",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.01529"
+    },
+    "2611.01530": {
+      "confidence": 0.57,
+      "primary_category": "cs.LG",
+      "title": "Learning Gradients of Homogeneous Functions",
+      "topic_id": "geometric_ot",
+      "url": "https://arxiv.org/abs/2611.01530"
+    },
+    "2611.01534": {
+      "confidence": 1.0,
+      "primary_category": "cs.CV",
+      "title": "AbacusGS: Gaussian Splatting without Per-Splat Sorting",
+      "topic_id": "gaussian_splat",
+      "url": "https://arxiv.org/abs/2611.01534"
+    },
+    "2611.01536": {
+      "confidence": 0.54,
+      "primary_category": "cs.CV",
+      "title": "CUFormer: Modality-Aware CT-Ultrasound Point Cloud Registration for Orthopedic Navigation",
+      "topic_id": "3d_recon_slam",
+      "url": "https://arxiv.org/abs/2611.01536"
+    },
+    "2611.01537": {
+      "confidence": 0.99,
+      "primary_category": "eess.IV",
+      "title": "Task-driven sparse-view planar X-ray computed tomography for axial metrology",
+      "topic_id": "comp_imaging",
+      "url": "https://arxiv.org/abs/2611.01537"
+    },
+    "2611.01539": {
+      "confidence": 0.71,
+      "primary_category": "cs.CL",
+      "title": "The Structure of Disagreement in Emotion Annotation",
+      "topic_id": "affective_ai",
+      "url": "https://arxiv.org/abs/2611.01539"
+    },
+    "2611.01541": {
+      "confidence": 0.55,
+      "primary_category": "cs.CV",
+      "title": "MoPort: A View-Aware 2D Interface for Motion Language Models",
+      "topic_id": "pose_face_reid",
+      "url": "https://arxiv.org/abs/2611.01541"
+    },
+    "2611.01543": {
+      "confidence": 0.88,
+      "primary_category": "cs.CV",
+      "title": "GSExplorer: Interactive World Generation with a Persistent 3DGS World State",
+      "topic_id": "world_models",
+      "url": "https://arxiv.org/abs/2611.01543"
+    },
+    "2611.01548": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "Band2Net: Frequency-to-Network Transport Distillation for fMRI-Privileged, EEG-Only Session-Condition Decoding",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.01548"
+    },
+    "2611.01549": {
+      "confidence": 0.97,
+      "primary_category": "cs.CL",
+      "title": "Revisiting LLM Homogeneity Through a Multidimensional Lens",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2611.01549"
+    },
+    "2611.01550": {
+      "confidence": 0.85,
+      "primary_category": "cs.CR",
+      "title": "Detecting Generated-Depth Injection Attacks on RGB-D Place Authentication",
+      "topic_id": "adv_robustness",
+      "url": "https://arxiv.org/abs/2611.01550"
+    },
+    "2611.01551": {
+      "confidence": 0.75,
+      "primary_category": "cs.CV",
+      "title": "TopoDPO: Dense Preference Alignment for Structure-Sensitive Aerial Referring Segmentation",
+      "topic_id": "segmentation",
+      "url": "https://arxiv.org/abs/2611.01551"
+    },
+    "2611.01552": {
+      "confidence": 0.61,
+      "primary_category": "cs.CL",
+      "title": "Can Large Language Models Extend Their Agentic Capabilities to Goal Pursuit in Open-Ended Multi-Turn Interaction?",
+      "topic_id": "agent_planning",
+      "url": "https://arxiv.org/abs/2611.01552"
+    },
+    "2611.01558": {
+      "confidence": 0.15,
+      "primary_category": "cs.CV",
+      "title": "Text-Assisted Event Stream Visual Place Recognition via Multi-Scale Spatiotemporal Optimal Transport",
+      "topic_id": "remote_sensing",
+      "url": "https://arxiv.org/abs/2611.01558"
+    },
+    "2611.01559": {
+      "confidence": 0.48,
+      "primary_category": "cs.LG",
+      "title": "Generative Modeling with Continuous Flows: Sample Complexity of Flow Matching",
+      "topic_id": "diffusion_theory",
+      "url": "https://arxiv.org/abs/2611.01559"
+    },
+    "2611.01560": {
+      "confidence": 0.27,
+      "primary_category": "cs.RO",
+      "title": "Democratizing Robot-Use Agents: A Unified Harness with Open Models",
+      "topic_id": "vla_robotics",
+      "url": "https://arxiv.org/abs/2611.01560"
+    },
+    "2611.01562": {
+      "confidence": 0.95,
+      "primary_category": "cs.LG",
+      "title": "Finite-Time Online Sample Complexity for Conditional Diffusion Models",
+      "topic_id": "diffusion_theory",
+      "url": "https://arxiv.org/abs/2611.01562"
+    },
+    "2611.01563": {
+      "confidence": 0.49,
+      "primary_category": "cs.AI",
+      "title": "CHATDIFY: Automating End-to-End Dify Workflow Synthesis from Natural Language via Multi-Agent Collaboration",
+      "topic_id": "workflow_agents",
+      "url": "https://arxiv.org/abs/2611.01563"
+    },
+    "2611.01564": {
+      "confidence": 0.53,
+      "primary_category": "cs.LG",
+      "title": "Meta-memorization and memorization scaling laws in transformers",
+      "topic_id": "llm_pretraining",
+      "url": "https://arxiv.org/abs/2611.01564"
+    },
+    "2611.01565": {
+      "confidence": 0.15,
+      "primary_category": "cs.LG",
+      "title": "Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining",
+      "topic_id": "imitation_teleop",
+      "url": "https://arxiv.org/abs/2611.01565"
+    },
+    "2611.01566": {
+      "confidence": 0.61,
+      "primary_category": "stat.ML",
+      "title": "Principled Human-AI Collaboration in Agentic Workflows",
+      "topic_id": "ai_oversight",
+      "url": "https://arxiv.org/abs/2611.01566"
+    },
+    "2611.01568": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "Search-Aware On-Policy Self-Distillation with Sibling Alignment for Generative Recommendation",
+      "topic_id": "recsys",
+      "url": "https://arxiv.org/abs/2611.01568"
+    },
+    "2611.01572": {
+      "confidence": 0.99,
+      "primary_category": "cs.SE",
+      "title": "Impossible Code, Barely Changed Score: A Replay Study of Judge-Based Evaluation",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2611.01572"
+    },
+    "2611.01573": {
+      "confidence": 0.51,
+      "primary_category": "cs.CV",
+      "title": "Spend the Bits Where the Tiny Objects Are: Rate-Utility Region Coding for Aerial Detection",
+      "topic_id": "remote_sensing",
+      "url": "https://arxiv.org/abs/2611.01573"
+    },
+    "2611.01578": {
+      "confidence": 0.8,
+      "primary_category": "cs.CV",
+      "title": "Recoverability-Aware Evaluation of Diffusion Video Inpainting and Object Removal",
+      "topic_id": "video_enhance",
+      "url": "https://arxiv.org/abs/2611.01578"
+    },
+    "2611.01581": {
+      "confidence": 0.55,
+      "primary_category": "cs.RO",
+      "title": "Recursive Self-Improvement of Exoskeleton Assistance Policies through Human-in-the-Loop Feedback",
+      "topic_id": "hri_assistive",
+      "url": "https://arxiv.org/abs/2611.01581"
+    },
+    "2611.01594": {
+      "confidence": 0.48,
+      "primary_category": "cs.LG",
+      "title": "Autoencoder Based Deep Clustering of Point Clouds",
+      "topic_id": "repr_meta_ssl",
+      "url": "https://arxiv.org/abs/2611.01594"
+    },
+    "2611.01600": {
+      "confidence": 0.44,
+      "primary_category": "cs.RO",
+      "title": "SCOUT: Planning under Occlusion via Object-Centric World Model Rollouts",
+      "topic_id": "world_models",
+      "url": "https://arxiv.org/abs/2611.01600"
+    },
+    "2611.01601": {
+      "confidence": 0.67,
+      "primary_category": "cs.CV",
+      "title": "Accurate automated photo-identification of Near Eastern and European fire salamanders",
+      "topic_id": "pose_face_reid",
+      "url": "https://arxiv.org/abs/2611.01601"
+    },
+    "2611.01602": {
+      "confidence": 0.8,
+      "primary_category": "stat.ML",
+      "title": "When Does Sparse Routing Help? The Geometry of Expert Separation in Mixture of Experts",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2611.01602"
+    },
+    "2611.01603": {
+      "confidence": 0.46,
+      "primary_category": "cs.LG",
+      "title": "DyRadio: Spatiotemporal Diffusion for Dynamic Radio Map Reconstruction",
+      "topic_id": "weather_climate",
+      "url": "https://arxiv.org/abs/2611.01603"
+    },
+    "2611.01605": {
+      "confidence": 0.74,
+      "primary_category": "cs.CV",
+      "title": "MedNet and U$^2$-ViT: A Nested Vision Transformer Diffusion Framework for Diverse Medical Images Generation",
+      "topic_id": "image_gen",
+      "url": "https://arxiv.org/abs/2611.01605"
+    },
+    "2611.01607": {
+      "confidence": 0.95,
+      "primary_category": "cs.CV",
+      "title": "NatureFusion: Rethinking Infrared and Visible Image Fusion as Natural Complementary Enhancement",
+      "topic_id": "multimodal_fusion",
+      "url": "https://arxiv.org/abs/2611.01607"
+    },
+    "2611.01609": {
+      "confidence": 1.0,
+      "primary_category": "cs.RO",
+      "title": "MagPillar: A Soft Magnetopillar Array Tactile Sensor for Robotic Surface Perception",
+      "topic_id": "tactile_force",
+      "url": "https://arxiv.org/abs/2611.01609"
+    },
+    "2611.01612": {
+      "confidence": 0.95,
+      "primary_category": "cs.CL",
+      "title": "Halal-NeSyNet: Clause-Scoped Neuro-Symbolic Cross-Attention for Automated Food Ingredient Auditing and Risk-Aware Halal Logistics Triage",
+      "topic_id": "neuro_symbolic",
+      "url": "https://arxiv.org/abs/2611.01612"
+    },
+    "2611.01613": {
+      "confidence": 0.97,
+      "primary_category": "stat.ML",
+      "title": "Surrogate Losses for Fairness-Aware Classification: Fisher Consistency and Calibration",
+      "topic_id": "ai_fairness",
+      "url": "https://arxiv.org/abs/2611.01613"
+    },
+    "2611.01614": {
+      "confidence": 0.99,
+      "primary_category": "cs.LG",
+      "title": "Sonny-ENS: demystifying machine-learning ensemble weather forecasting",
+      "topic_id": "weather_climate",
+      "url": "https://arxiv.org/abs/2611.01614"
+    },
+    "2611.01615": {
+      "confidence": 0.73,
+      "primary_category": "cs.LG",
+      "title": "LLM-Enhanced Multimodal House Price Prediction using Structured, Textual, and Visual Features",
+      "topic_id": "tabular_ml",
+      "url": "https://arxiv.org/abs/2611.01615"
+    },
+    "2611.01617": {
+      "confidence": 0.99,
+      "primary_category": "cs.AI",
+      "title": "Seeing What Matters, Verifying What Pays: Load-Adaptive Speculative Decoding for Vision-Language Models",
+      "topic_id": "spec_kv_cache",
+      "url": "https://arxiv.org/abs/2611.01617"
+    },
+    "2611.01620": {
+      "confidence": 0.99,
+      "primary_category": "cs.AI",
+      "title": "Chain-of-Thought Oversight Requires Separate Evidence for Faithfulness and Monitorability",
+      "topic_id": "ai_oversight",
+      "url": "https://arxiv.org/abs/2611.01620"
+    },
+    "2611.01621": {
+      "confidence": 0.55,
+      "primary_category": "cs.CL",
+      "title": "FinForesight: A Diagnostic Backtesting Benchmark for Deep Research Systems in Financial Forecasting",
+      "topic_id": "finance_ai",
+      "url": "https://arxiv.org/abs/2611.01621"
+    },
+    "2611.01626": {
+      "confidence": 0.87,
+      "primary_category": "cs.CV",
+      "title": "Special and General Computational Aesthetics",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2611.01626"
+    },
+    "2611.01627": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "EgoMo3R: Joint Egocentric Motion and Scene Reconstruction",
+      "topic_id": "3d_recon_slam",
+      "url": "https://arxiv.org/abs/2611.01627"
+    },
+    "2611.01631": {
+      "confidence": 1.0,
+      "primary_category": "cs.CV",
+      "title": "Zero-shot evaluation of open vision-language models as System 1 decision models on radiology tasks",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.01631"
+    },
+    "2611.01633": {
+      "confidence": 0.77,
+      "primary_category": "cs.CL",
+      "title": "BanglishDepYT: Depression Detection in Native Bengali Social Media with Emotion-Preserving Preprocessing and Domain-Adaptive Pretraining",
+      "topic_id": "multilingual_nlp",
+      "url": "https://arxiv.org/abs/2611.01633"
+    },
+    "2611.01635": {
+      "confidence": 0.89,
+      "primary_category": "cs.CV",
+      "title": "Benchmarking Vision-Language Models for Urdu Nastaliq Handwriting Recognition",
+      "topic_id": "doc_ocr",
+      "url": "https://arxiv.org/abs/2611.01635"
+    },
+    "2611.01639": {
+      "confidence": 0.79,
+      "primary_category": "cs.AI",
+      "title": "Local or Escalate? Post-Training Expert Routing for Real-Time Duplex Speech Models",
+      "topic_id": "speech_llms",
+      "url": "https://arxiv.org/abs/2611.01639"
+    },
+    "2611.01642": {
+      "confidence": 0.93,
+      "primary_category": "stat.ML",
+      "title": "Sharp Generalization for Nonparametric Regression in Interpolation Space by Shallow Over-Parameterized Neural Networks with Channel Attention",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2611.01642"
+    },
+    "2611.01643": {
+      "confidence": 0.54,
+      "primary_category": "cs.LG",
+      "title": "CREDO: Evidence-Conditioned Credit Assignment for Temporal Reasoning Agents",
+      "topic_id": "agentic_rl",
+      "url": "https://arxiv.org/abs/2611.01643"
+    },
+    "2611.01645": {
+      "confidence": 0.75,
+      "primary_category": "cs.CV",
+      "title": "UA-Depth: Uncertainty-Aware Depth Restoration for Material-Agnostic Object Manipulation",
+      "topic_id": "depth_flow_track",
+      "url": "https://arxiv.org/abs/2611.01645"
+    },
+    "2611.01647": {
+      "confidence": 0.88,
+      "primary_category": "cs.LG",
+      "title": "Yielding Fairness: Coupled Learning and Fairness for Value-Weighted Ranking",
+      "topic_id": "ai_fairness",
+      "url": "https://arxiv.org/abs/2611.01647"
+    },
+    "2611.01648": {
+      "confidence": 0.92,
+      "primary_category": "cs.CV",
+      "title": "dKV Forcing: Separating Generation and Memory Representations through a Differentiable KV Cache",
+      "topic_id": "video_gen",
+      "url": "https://arxiv.org/abs/2611.01648"
+    },
+    "2611.01649": {
+      "confidence": 0.95,
+      "primary_category": "cs.LG",
+      "title": "Near-Optimal $\\sqrt{K}$-Regret for Online Learning in Uninformed Markov Games",
+      "topic_id": "rl_theory",
+      "url": "https://arxiv.org/abs/2611.01649"
+    },
+    "2611.01651": {
+      "confidence": 0.47,
+      "primary_category": "cs.LG",
+      "title": "Physics-Informed One-Step Generation on Long-short flow maps",
+      "topic_id": "neural_pdes",
+      "url": "https://arxiv.org/abs/2611.01651"
+    },
+    "2611.01652": {
+      "confidence": 0.99,
+      "primary_category": "cs.CL",
+      "title": "EEG-HealthLLM: Hierarchical Adaptation of Large Language Models for Unified Heterogeneous EEG Health Assessment",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.01652"
+    },
+    "2611.01655": {
+      "confidence": 0.82,
+      "primary_category": "cs.LG",
+      "title": "A Hybrid Anomaly Detection Method for Electric Vehicle Identification from Smart Meter Recordings",
+      "topic_id": "ts_anomaly",
+      "url": "https://arxiv.org/abs/2611.01655"
+    },
+    "2611.01659": {
+      "confidence": 0.74,
+      "primary_category": "cs.RO",
+      "title": "HuG: Learning Humanoid Whole-Body Affordance-Aware Grasping with Active Perception",
+      "topic_id": "manipulation",
+      "url": "https://arxiv.org/abs/2611.01659"
+    },
+    "2611.01661": {
+      "confidence": 0.96,
+      "primary_category": "cs.LG",
+      "title": "A Hybrid Anomaly Detection Method for Multivariate Time Series",
+      "topic_id": "ts_anomaly",
+      "url": "https://arxiv.org/abs/2611.01661"
+    },
+    "2611.01663": {
+      "confidence": 0.97,
+      "primary_category": "cs.CV",
+      "title": "GatedVLA with Camera-Based Emergency Braking: AlpaSim E2E Closed Loop Challenge Technical Report",
+      "topic_id": "auto_driving",
+      "url": "https://arxiv.org/abs/2611.01663"
+    },
+    "2611.01666": {
+      "confidence": 0.24,
+      "primary_category": "cs.LG",
+      "title": "Stand-In Effects and Pooling Amplification: Lessons from Biological World Models for Testing Action Effects",
+      "topic_id": "rl_theory",
+      "url": "https://arxiv.org/abs/2611.01666"
+    },
+    "2611.01669": {
+      "confidence": 0.79,
+      "primary_category": "cs.IT",
+      "title": "How Much Does Random Rotation Help GPTQ? Sharp Worst-Case Rate Gaps in the High-Rate Regime",
+      "topic_id": "quant_pruning",
+      "url": "https://arxiv.org/abs/2611.01669"
+    },
+    "2611.01675": {
+      "confidence": 0.99,
+      "primary_category": "physics.optics",
+      "title": "Learned optical compression for single-pixel quantitative phase imaging",
+      "topic_id": "comp_imaging",
+      "url": "https://arxiv.org/abs/2611.01675"
+    },
+    "2611.01676": {
+      "confidence": 0.98,
+      "primary_category": "cs.CV",
+      "title": "MMCoT$^3$: Empowering 3D Scene Understanding with 3D-Text Interleaved Multi-Modal Chain-of-Thought Reasoning",
+      "topic_id": "3d_vlms",
+      "url": "https://arxiv.org/abs/2611.01676"
+    },
+    "2611.01677": {
+      "confidence": 1.0,
+      "primary_category": "cs.AI",
+      "title": "Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence",
+      "topic_id": "world_models",
+      "url": "https://arxiv.org/abs/2611.01677"
+    },
+    "2611.01680": {
+      "confidence": 0.52,
+      "primary_category": "cs.LG",
+      "title": "Wave Physics as Representation: Tensor-Structured Neural Reconstruction for Ocean Acoustic Fields",
+      "topic_id": "neural_pdes",
+      "url": "https://arxiv.org/abs/2611.01680"
+    },
+    "2611.01682": {
+      "confidence": 0.9,
+      "primary_category": "cs.CV",
+      "title": "Leveraging 2D Foundation Priors for Generalized Category Discovery under Test-Time Adaptation in 3D LiDAR Segmentation",
+      "topic_id": "3d_lidar_occ",
+      "url": "https://arxiv.org/abs/2611.01682"
+    },
+    "2611.01684": {
+      "confidence": 0.98,
+      "primary_category": "cs.CV",
+      "title": "GaitFM: A Cross-Modal Foundation Model for Wearable Gait Assessment",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.01684"
+    },
+    "2611.01688": {
+      "confidence": 0.19,
+      "primary_category": "cs.CV",
+      "title": "SEALECT: Scene-Conditioned Pose Priors for Plausible Maritime Vessel Retrieval",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2611.01688"
+    },
+    "2611.01692": {
+      "confidence": 0.83,
+      "primary_category": "cs.SE",
+      "title": "Phase-wise MLLM Tuning for Multi-framework WebUI Code Generation",
+      "topic_id": "code_gen",
+      "url": "https://arxiv.org/abs/2611.01692"
+    },
+    "2611.01694": {
+      "confidence": 0.39,
+      "primary_category": "cs.LG",
+      "title": "Direct Covariance-to-Beamformer Mapping for Low-Latency Hybrid ISAC Beamforming with Subsequent DoA Estimation",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2611.01694"
+    },
+    "2611.01695": {
+      "confidence": 0.47,
+      "primary_category": "cs.AI",
+      "title": "SPAR: Experience-Driven Strategy Evolution in Multi-Session B2B Sales",
+      "topic_id": "agent_planning",
+      "url": "https://arxiv.org/abs/2611.01695"
+    },
+    "2611.01696": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "Restoring Semantic Fidelity for Training-Free High-Resolution Image Generation in Diffusion Transformers",
+      "topic_id": "image_gen",
+      "url": "https://arxiv.org/abs/2611.01696"
+    },
+    "2611.01700": {
+      "confidence": 1.0,
+      "primary_category": "cs.AI",
+      "title": "MemHarmBench: Evaluating Cross-Session Prompt Injection in Memory-Persistent AI Agents",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2611.01700"
+    },
+    "2611.01701": {
+      "confidence": 0.54,
+      "primary_category": "cs.AI",
+      "title": "Just-in-Time Skill Retrieval via Long-Horizon State Tracking",
+      "topic_id": "agent_planning",
+      "url": "https://arxiv.org/abs/2611.01701"
+    },
+    "2611.01702": {
+      "confidence": 0.49,
+      "primary_category": "cs.LG",
+      "title": "SparseLift: Automatically Optimizing Opaque Sparse Paths in Industrial-Scale Recommendation Model Training",
+      "topic_id": "gpu_kernels",
+      "url": "https://arxiv.org/abs/2611.01702"
+    },
+    "2611.01704": {
+      "confidence": 0.98,
+      "primary_category": "cs.LG",
+      "title": "MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference",
+      "topic_id": "quant_pruning",
+      "url": "https://arxiv.org/abs/2611.01704"
+    },
+    "2611.01705": {
+      "confidence": 0.33,
+      "primary_category": "cs.CV",
+      "title": "Fréchet Oral Distance: A Coordinate-Free Metric and Benchmark for Speech-Driven Oral Animation",
+      "topic_id": "human_avatars",
+      "url": "https://arxiv.org/abs/2611.01705"
+    },
+    "2611.01707": {
+      "confidence": 0.4,
+      "primary_category": "cs.AR",
+      "title": "SMART-AIMC: Sensitivity-Aware Mixed ADC Resolution with Fine-Grained Tunability for Analog In-Memory Computing",
+      "topic_id": "quant_pruning",
+      "url": "https://arxiv.org/abs/2611.01707"
+    },
+    "2611.01709": {
+      "confidence": 0.75,
+      "primary_category": "cs.LG",
+      "title": "Comparative Strategies for Handling Imbalanced QSAR Regression: A Case Study on hERG Activity Prediction",
+      "topic_id": "noisy_longtail",
+      "url": "https://arxiv.org/abs/2611.01709"
+    },
+    "2611.01710": {
+      "confidence": 0.97,
+      "primary_category": "cs.CL",
+      "title": "CST: Lightweight Risk Triage with Source-Grounded Evidence for Web Discussions",
+      "topic_id": "content_mod",
+      "url": "https://arxiv.org/abs/2611.01710"
+    },
+    "2611.01712": {
+      "confidence": 0.6,
+      "primary_category": "cs.LG",
+      "title": "When Disagreement Labels Do Not Identify F1 Rankings",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2611.01712"
+    },
+    "2611.01713": {
+      "confidence": 0.92,
+      "primary_category": "cs.AI",
+      "title": "Route-Guided CBF-QP Repair for Safe Vision-Language-Action Models",
+      "topic_id": "vla_robotics",
+      "url": "https://arxiv.org/abs/2611.01713"
+    },
+    "2611.01715": {
+      "confidence": 0.73,
+      "primary_category": "cs.CL",
+      "title": "EarlySelectKV: Anticipatory KV Selection via Cross-Layer Query Proxies",
+      "topic_id": "spec_kv_cache",
+      "url": "https://arxiv.org/abs/2611.01715"
+    },
+    "2611.01718": {
+      "confidence": 0.74,
+      "primary_category": "cs.AI",
+      "title": "Delivered, Not Used: Evaluating Agent Memory at Its Point of Use",
+      "topic_id": "agent_eval",
+      "url": "https://arxiv.org/abs/2611.01718"
+    },
+    "2611.01723": {
+      "confidence": 0.5,
+      "primary_category": "cs.LG",
+      "title": "A sensor-driven physics-informed neural network for real-time occupant-centric space heating control",
+      "topic_id": "energy_ind_ai",
+      "url": "https://arxiv.org/abs/2611.01723"
+    },
+    "2611.01724": {
+      "confidence": 0.82,
+      "primary_category": "stat.ML",
+      "title": "Beyond Imputation: Mask-Adaptive Conformal Prediction via Tree Embeddings on General Missing Data Mechanisms",
+      "topic_id": "conformal_uq",
+      "url": "https://arxiv.org/abs/2611.01724"
+    },
+    "2611.01728": {
+      "confidence": 0.95,
+      "primary_category": "cs.MA",
+      "title": "MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks",
+      "topic_id": "multi_agent_llm",
+      "url": "https://arxiv.org/abs/2611.01728"
+    },
+    "2611.01729": {
+      "confidence": 0.94,
+      "primary_category": "cs.RO",
+      "title": "ODE Policy: Robot Learning via Action Dynamics, Not Actions",
+      "topic_id": "imitation_teleop",
+      "url": "https://arxiv.org/abs/2611.01729"
+    },
+    "2611.01730": {
+      "confidence": 0.94,
+      "primary_category": "cs.CV",
+      "title": "Deep Learning for Cervical Cytology Screening: Methods, Algorithms, Challenges and Prospects",
+      "topic_id": "pathology_surg",
+      "url": "https://arxiv.org/abs/2611.01730"
+    },
+    "2611.01731": {
+      "confidence": 0.95,
+      "primary_category": "cs.LG",
+      "title": "Robust EEG-based Emotion Recognition from Coarse Trial-level Labels under Intra-trial Affective Variability",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.01731"
+    },
+    "2611.01733": {
+      "confidence": 0.99,
+      "primary_category": "cs.CL",
+      "title": "Less but Sufficient: Relation Knowledge Selects Compact Knowledge-Graph Contexts, and What External Checks Can and Cannot Catch",
+      "topic_id": "rag",
+      "url": "https://arxiv.org/abs/2611.01733"
+    },
+    "2611.01735": {
+      "confidence": 0.95,
+      "primary_category": "cs.DC",
+      "title": "CacheWeave: Learning to Recompute for Efficient Position-Independent KV Caching",
+      "topic_id": "spec_kv_cache",
+      "url": "https://arxiv.org/abs/2611.01735"
+    },
+    "2611.01736": {
+      "confidence": 0.57,
+      "primary_category": "cs.CV",
+      "title": "RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents",
+      "topic_id": "research_agents",
+      "url": "https://arxiv.org/abs/2611.01736"
+    },
+    "2611.01740": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "How Does Chain-of-Thought Supervision Teach Models to Reason? A Theoretical Analysis",
+      "topic_id": "llm_reasoning",
+      "url": "https://arxiv.org/abs/2611.01740"
+    },
+    "2611.01744": {
+      "confidence": 0.14,
+      "primary_category": "stat.ML",
+      "title": "Convex Regression at Scale: Geometry-Preserving Constraint Sparsification",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2611.01744"
+    },
+    "2611.01747": {
+      "confidence": 0.57,
+      "primary_category": "cs.LG",
+      "title": "Evolving Memory, Learning to Meta-Control: Test-Time Adaptation for Experience-augmented LLM Agents",
+      "topic_id": "agent_memory",
+      "url": "https://arxiv.org/abs/2611.01747"
+    },
+    "2611.01748": {
+      "confidence": 0.04,
+      "primary_category": "cs.RO",
+      "title": "CompliantBot: Learning Whole-Body Compliance across Task Interfaces for Humanoid Control",
+      "topic_id": "humanoid_loco",
+      "url": "https://arxiv.org/abs/2611.01748"
+    },
+    "2611.01751": {
+      "confidence": 0.19,
+      "primary_category": "cs.LG",
+      "title": "A Deep Reinforcement Learning Framework for Real-Time Electric Vehicle Charging Management in IoEV-Enabled Smart Cities",
+      "topic_id": "energy_ind_ai",
+      "url": "https://arxiv.org/abs/2611.01751"
+    },
+    "2611.01753": {
+      "confidence": 0.91,
+      "primary_category": "cs.LG",
+      "title": "ReCoG: Relative Node Contexts for Multi-Domain Graph Pre-training",
+      "topic_id": "gnns",
+      "url": "https://arxiv.org/abs/2611.01753"
+    },
+    "2611.01754": {
+      "confidence": 0.4,
+      "primary_category": "math.OC",
+      "title": "Optimization Frameworks & Learning Algorithms for Discrete-Time Mean Field Games",
+      "topic_id": "multi_agent_rl",
+      "url": "https://arxiv.org/abs/2611.01754"
+    },
+    "2611.01755": {
+      "confidence": 0.35,
+      "primary_category": "cs.CL",
+      "title": "A Bounded Evaluation Protocol for Representational Systematicity",
+      "topic_id": "xai_attribution",
+      "url": "https://arxiv.org/abs/2611.01755"
+    },
+    "2611.01759": {
+      "confidence": 0.38,
+      "primary_category": "cs.CV",
+      "title": "Teleoperation System for Service Robots using Virtual Reality Headset and Pose Estimation",
+      "topic_id": "imitation_teleop",
+      "url": "https://arxiv.org/abs/2611.01759"
+    },
+    "2611.01765": {
+      "confidence": 0.23,
+      "primary_category": "cs.CV",
+      "title": "FinishStrong: Learning to End Well after Imperfect Start in Video Temporal Grounding",
+      "topic_id": "llm_reasoning",
+      "url": "https://arxiv.org/abs/2611.01765"
+    },
+    "2611.01769": {
+      "confidence": 0.11,
+      "primary_category": "cs.LG",
+      "title": "Silent Reward and Environment Defects in EV Charging Simulation Benchmarks: A Diagnostic Checklist",
+      "topic_id": "agent_eval",
+      "url": "https://arxiv.org/abs/2611.01769"
+    },
+    "2611.01775": {
+      "confidence": 0.19,
+      "primary_category": "cs.LG",
+      "title": "Spectral Signatures of Memorization Basins in Diffusion Trajectories",
+      "topic_id": "adv_robustness",
+      "url": "https://arxiv.org/abs/2611.01775"
+    },
+    "2611.01778": {
+      "confidence": 0.58,
+      "primary_category": "cs.CL",
+      "title": "MemRole: From Memories to Decisions for Long-Horizon Reasoning in Role-Playing Agents",
+      "topic_id": "llm_dialogue",
+      "url": "https://arxiv.org/abs/2611.01778"
+    },
+    "2611.01783": {
+      "confidence": 0.31,
+      "primary_category": "cs.CV",
+      "title": "OCBI: Order-Sensitive Cross-Branch Interaction for Image Manipulation Localization",
+      "topic_id": "deepfake_detect",
+      "url": "https://arxiv.org/abs/2611.01783"
+    },
+    "2611.01785": {
+      "confidence": 0.99,
+      "primary_category": "cs.CY",
+      "title": "Rubric-Based Assessment of Student Reports Using Small Language Models",
+      "topic_id": "ai_education",
+      "url": "https://arxiv.org/abs/2611.01785"
+    },
+    "2611.01790": {
+      "confidence": 0.97,
+      "primary_category": "cs.CV",
+      "title": "Detection Instead of Inversion: T1-T2 Microstructure Quantification With Detection Transformers",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.01790"
+    },
+    "2611.01791": {
+      "confidence": 0.65,
+      "primary_category": "cs.CV",
+      "title": "RIFT: Residual-Informed Flow Transfer for One-Step Generative Video Compression",
+      "topic_id": "video_enhance",
+      "url": "https://arxiv.org/abs/2611.01791"
+    },
+    "2611.01799": {
+      "confidence": 0.62,
+      "primary_category": "econ.EM",
+      "title": "Learning AI Agents, Market Makers, and Stress in Automated Markets",
+      "topic_id": "finance_ai",
+      "url": "https://arxiv.org/abs/2611.01799"
+    },
+    "2611.01809": {
+      "confidence": 0.98,
+      "primary_category": "cs.CL",
+      "title": "Shared relations, specific choices: conditional sensitivity and competing pathways in language models",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.01809"
+    },
+    "2611.01812": {
+      "confidence": 0.37,
+      "primary_category": "eess.SP",
+      "title": "Domain-Aware Hierarchical Federated Learning for UAV Swarms Across Heterogeneous Environments",
+      "topic_id": "federated_ml",
+      "url": "https://arxiv.org/abs/2611.01812"
+    },
+    "2611.01814": {
+      "confidence": 0.94,
+      "primary_category": "cs.RO",
+      "title": "Control Barrier Functions for Safety-Aware Latent-Space Motion Planning",
+      "topic_id": "motion_planning",
+      "url": "https://arxiv.org/abs/2611.01814"
+    },
+    "2611.01815": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "When Does Latent Prediction Error Support Physical Surprise Claims in Video World Models?",
+      "topic_id": "world_models",
+      "url": "https://arxiv.org/abs/2611.01815"
+    },
+    "2611.01817": {
+      "confidence": 0.42,
+      "primary_category": "cs.AI",
+      "title": "CoGSeq-LTV: Scalable Missing-Aware Graph-Sequence Modeling for Multi-Business Transaction Analytics",
+      "topic_id": "recsys",
+      "url": "https://arxiv.org/abs/2611.01817"
+    },
+    "2611.01822": {
+      "confidence": 1.0,
+      "primary_category": "cs.CV",
+      "title": "RCFormer: Reliability-aware Context Transformer for Occlusion-Robust Facial Landmark Detection",
+      "topic_id": "pose_face_reid",
+      "url": "https://arxiv.org/abs/2611.01822"
+    },
+    "2611.01823": {
+      "confidence": 0.17,
+      "primary_category": "cs.CV",
+      "title": "LUMEN: Geometry-Guided Diffusion Model for Spatially-Varying HDR Illumination Estimation",
+      "topic_id": "gaussian_splat",
+      "url": "https://arxiv.org/abs/2611.01823"
+    },
+    "2611.01825": {
+      "confidence": 0.88,
+      "primary_category": "cs.FL",
+      "title": "The Scope Grammar of Natural-Language Rules: Counting and Enumerating Readings modulo Logical Equivalence",
+      "topic_id": "neuro_symbolic",
+      "url": "https://arxiv.org/abs/2611.01825"
+    },
+    "2611.01834": {
+      "confidence": 0.35,
+      "primary_category": "cs.CL",
+      "title": "LegoEnv: Self-Evolving Agentic Environments via Modular Recombination",
+      "topic_id": "agent_eval",
+      "url": "https://arxiv.org/abs/2611.01834"
+    },
+    "2611.01835": {
+      "confidence": 0.81,
+      "primary_category": "cs.LG",
+      "title": "ReFrame: Silence-Aware Compute Reclamation for Full-Duplex Speech Models",
+      "topic_id": "llm_serving",
+      "url": "https://arxiv.org/abs/2611.01835"
+    },
+    "2611.01836": {
+      "confidence": 0.41,
+      "primary_category": "cs.AI",
+      "title": "NEIGHBOR: Aligning Service Behaviour and Evidence Use in an LLM Agent for Community Resident Services",
+      "topic_id": "rag",
+      "url": "https://arxiv.org/abs/2611.01836"
+    },
+    "2611.01840": {
+      "confidence": 0.68,
+      "primary_category": "cs.AI",
+      "title": "Self-Evolving Agentic Workflows via Semantic Decomposition of Complex Tasks",
+      "topic_id": "workflow_agents",
+      "url": "https://arxiv.org/abs/2611.01840"
+    },
+    "2611.01843": {
+      "confidence": 0.62,
+      "primary_category": "cs.SD",
+      "title": "MEX: The Musical Expectation Benchmark Suite",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2611.01843"
+    },
+    "2611.01844": {
+      "confidence": 0.99,
+      "primary_category": "cs.RO",
+      "title": "OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining",
+      "topic_id": "world_models",
+      "url": "https://arxiv.org/abs/2611.01844"
+    },
+    "2611.01846": {
+      "confidence": 1.0,
+      "primary_category": "cs.CV",
+      "title": "Z-Cache: Accelerating Diffusion Transformers via Self-Reflection",
+      "topic_id": "fast_diffusion",
+      "url": "https://arxiv.org/abs/2611.01846"
+    },
+    "2611.01849": {
+      "confidence": 0.33,
+      "primary_category": "eess.SP",
+      "title": "FADE: A Flow-Based Approach for Multichannel Tail Estimation",
+      "topic_id": "bayesian_mcmc",
+      "url": "https://arxiv.org/abs/2611.01849"
+    },
+    "2611.01850": {
+      "confidence": 0.95,
+      "primary_category": "cs.CV",
+      "title": "Biological Congruence: Evaluating Microscopy Generation Across Representations",
+      "topic_id": "pathology_surg",
+      "url": "https://arxiv.org/abs/2611.01850"
+    },
+    "2611.01851": {
+      "confidence": 0.7,
+      "primary_category": "cs.LG",
+      "title": "Missingness-Aware Prior-Data Fitted Network for Irregular Clinical Time-Series",
+      "topic_id": "clinical_llm",
+      "url": "https://arxiv.org/abs/2611.01851"
+    },
+    "2611.01853": {
+      "confidence": 0.95,
+      "primary_category": "cs.LG",
+      "title": "Privacy-Preserving ECG-HRV Emotion Classification for Mood Swing Detection using Federated Learning on Constrained Edge Devices",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.01853"
+    },
+    "2611.01858": {
+      "confidence": 0.68,
+      "primary_category": "cs.CV",
+      "title": "Learning-to-Memorize: Dynamic Context Management for Long-Horizon Autoregressive Video Generation",
+      "topic_id": "video_gen",
+      "url": "https://arxiv.org/abs/2611.01858"
+    },
+    "2611.01860": {
+      "confidence": 0.73,
+      "primary_category": "cs.CV",
+      "title": "Advances in Agentic Computer Graphics",
+      "topic_id": "research_agents",
+      "url": "https://arxiv.org/abs/2611.01860"
+    },
+    "2611.01864": {
+      "confidence": 0.95,
+      "primary_category": "cs.LG",
+      "title": "Quantizing Recurrent Language Models Is Easier Than You Think",
+      "topic_id": "quant_pruning",
+      "url": "https://arxiv.org/abs/2611.01864"
+    },
+    "2611.01865": {
+      "confidence": 0.51,
+      "primary_category": "cs.AI",
+      "title": "A Compute Center Anyone Can Join: A Peer-to-Peer System for AI Inference",
+      "topic_id": "llm_serving",
+      "url": "https://arxiv.org/abs/2611.01865"
+    },
+    "2611.01866": {
+      "confidence": 0.25,
+      "primary_category": "cs.LG",
+      "title": "The (Butter)fly Dream: Linear Separability of World-Model Rollouts in a Connectome-Constrained Visual Model",
+      "topic_id": "world_models",
+      "url": "https://arxiv.org/abs/2611.01866"
+    },
+    "2611.01867": {
+      "confidence": 0.51,
+      "primary_category": "cs.AI",
+      "title": "Fairness-Aware Design for Contextual Experiments: Guaranteeing Reliability and Equity in Heterogeneous Subgroups",
+      "topic_id": "bandits_online",
+      "url": "https://arxiv.org/abs/2611.01867"
+    },
+    "2611.01868": {
+      "confidence": 0.99,
+      "primary_category": "cs.LG",
+      "title": "A Self-Generated Floor on Adam's $\\varepsilon$: Evidence from Power-Law Matrix Sensing",
+      "topic_id": "dl_optimization",
+      "url": "https://arxiv.org/abs/2611.01868"
+    },
+    "2611.01874": {
+      "confidence": 0.55,
+      "primary_category": "cs.DS",
+      "title": "Efficient Lempel-Ziv Prediction with the Run-Length BWT",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2611.01874"
+    },
+    "2611.01878": {
+      "confidence": 0.7,
+      "primary_category": "cs.CL",
+      "title": "Don't Guess, Ask Wisely: Benchmarking and Training Proactive Elicitation in Open-Domain LLM Conversations",
+      "topic_id": "agentic_rl",
+      "url": "https://arxiv.org/abs/2611.01878"
+    },
+    "2611.01888": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "Prior-Guided Physics-Informed Deep Learning for Fast 4D MRI Reconstruction",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.01888"
+    },
+    "2611.01893": {
+      "confidence": 1.0,
+      "primary_category": "cs.DC",
+      "title": "Rethinking Model Aggregation for Federated Learning with Domain Skew: A Knowledge-Preserving Perspective",
+      "topic_id": "federated_ml",
+      "url": "https://arxiv.org/abs/2611.01893"
+    },
+    "2611.01898": {
+      "confidence": 0.92,
+      "primary_category": "cs.LG",
+      "title": "Robust Remote ECG Monitoring under Energy Constraints: Anomaly Filtering versus Predictive Uncertainty",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.01898"
+    },
+    "2611.01900": {
+      "confidence": 1.0,
+      "primary_category": "cs.CV",
+      "title": "Systematic Evaluation of Robustness in Fine-tuned Models",
+      "topic_id": "adv_robustness",
+      "url": "https://arxiv.org/abs/2611.01900"
+    },
+    "2611.01902": {
+      "confidence": 0.95,
+      "primary_category": "cs.CV",
+      "title": "Training-Free Motion-Corrected 3D Brain MRI Reconstruction via Event-Guided References",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.01902"
+    },
+    "2611.01907": {
+      "confidence": 0.17,
+      "primary_category": "cs.CV",
+      "title": "Online Active Learning Architecture for Safety-Critical Control Systems",
+      "topic_id": "online_rl",
+      "url": "https://arxiv.org/abs/2611.01907"
+    },
+    "2611.01908": {
+      "confidence": 0.35,
+      "primary_category": "cs.AI",
+      "title": "Does reflective LLM feedback survive a wet-lab-scale label budget?",
+      "topic_id": "protein_design",
+      "url": "https://arxiv.org/abs/2611.01908"
+    },
+    "2611.01909": {
+      "confidence": 0.87,
+      "primary_category": "cs.AI",
+      "title": "Who Asks, Who Answers: Linear Attention Builds the Query in Hybrid Language Models",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.01909"
+    },
+    "2611.01913": {
+      "confidence": 0.72,
+      "primary_category": "cs.CV",
+      "title": "SurgQ-VLM: Question-Conditioned Dual-Stream Compression and Answer-Type-Aware Reinforcement for Surgical Video Question Answering",
+      "topic_id": "pathology_surg",
+      "url": "https://arxiv.org/abs/2611.01913"
+    },
+    "2611.01914": {
+      "confidence": 0.41,
+      "primary_category": "cs.LG",
+      "title": "Machine Learning Beyond Statistical Consistency for Hybrid AI",
+      "topic_id": "neuro_symbolic",
+      "url": "https://arxiv.org/abs/2611.01914"
+    },
+    "2611.01918": {
+      "confidence": 0.6,
+      "primary_category": "cs.MA",
+      "title": "AgenticMobility: An Open-Source Platform for Multi-AI-Agent Mobility Dynamics",
+      "topic_id": "traffic_mobility",
+      "url": "https://arxiv.org/abs/2611.01918"
+    },
+    "2611.01921": {
+      "confidence": 0.58,
+      "primary_category": "cs.CV",
+      "title": "Vision-language classification of Torsades de Pointes risk from pseudo-coloured ECG images: do T-wave morphology and colour context help or hinder?",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.01921"
+    },
+    "2611.01926": {
+      "confidence": 0.95,
+      "primary_category": "cs.CL",
+      "title": "TAC-CoT: Tool-Empowered Implicit Chain-of-Thought via Interleaving Explicit Tokens",
+      "topic_id": "llm_reasoning",
+      "url": "https://arxiv.org/abs/2611.01926"
+    },
+    "2611.01927": {
+      "confidence": 0.94,
+      "primary_category": "cs.AI",
+      "title": "Is Your Long-Horizon Benchmark Really Deep? Measuring and Synthesizing Depth in Terminal Tasks",
+      "topic_id": "agent_eval",
+      "url": "https://arxiv.org/abs/2611.01927"
+    },
+    "2611.01929": {
+      "confidence": 0.98,
+      "primary_category": "cs.LG",
+      "title": "Watch Your Step: Adam's Margin Maximization Bias Depends on the Learning Rate Schedule",
+      "topic_id": "dl_optimization",
+      "url": "https://arxiv.org/abs/2611.01929"
+    },
+    "2611.01930": {
+      "confidence": 0.32,
+      "primary_category": "cs.SE",
+      "title": "RECEIPT: Measuring and Repairing the Return Assumption of LLM Agents in Web Service Operations",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2611.01930"
+    },
+    "2611.01932": {
+      "confidence": 0.94,
+      "primary_category": "cs.AI",
+      "title": "Geometric Morphology Learning: Empowering Foundation Models from Structure to Spacetime Intelligence",
+      "topic_id": "geometric_ot",
+      "url": "https://arxiv.org/abs/2611.01932"
+    },
+    "2611.01934": {
+      "confidence": 0.52,
+      "primary_category": "cs.AI",
+      "title": "TriPhysBench: Evaluating Physical Intelligence for Embodied Agents",
+      "topic_id": "mllm_reasoning",
+      "url": "https://arxiv.org/abs/2611.01934"
+    },
+    "2611.01937": {
+      "confidence": 0.94,
+      "primary_category": "cs.CV",
+      "title": "Spade-SLAM: Sparse Correspondence Anchors for Dense Self-Supervised Visual SLAM",
+      "topic_id": "3d_recon_slam",
+      "url": "https://arxiv.org/abs/2611.01937"
+    },
+    "2611.01939": {
+      "confidence": 0.95,
+      "primary_category": "cs.CV",
+      "title": "VLSplat: Vision-Language Guided Object-Centric 3D Gaussian Splatting via Scene Graph",
+      "topic_id": "gaussian_splat",
+      "url": "https://arxiv.org/abs/2611.01939"
+    },
+    "2611.01940": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "ReWY: Faster Backpropagation for Delta-Rule Attention - From 7 to 3 Matrix Multiplications",
+      "topic_id": "gpu_kernels",
+      "url": "https://arxiv.org/abs/2611.01940"
+    },
+    "2611.01942": {
+      "confidence": 0.99,
+      "primary_category": "stat.ML",
+      "title": "Direct Knowledge Transfer for Offline Q-Learning",
+      "topic_id": "offline_rl",
+      "url": "https://arxiv.org/abs/2611.01942"
+    },
+    "2611.01943": {
+      "confidence": 0.99,
+      "primary_category": "cs.AI",
+      "title": "Beyond Multimodal Emotion Conflict: Temporal Context-Aware Hidden Emotion Detection with Multimodal Large Language Models",
+      "topic_id": "affective_ai",
+      "url": "https://arxiv.org/abs/2611.01943"
+    },
+    "2611.01945": {
+      "confidence": 0.99,
+      "primary_category": "cs.CL",
+      "title": "Tracing How Language Models Integrate Temporal Anchors into Factual Recall",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.01945"
+    },
+    "2611.01952": {
+      "confidence": 1.0,
+      "primary_category": "cs.AI",
+      "title": "Hippocampal consolidation without replay in fully fine-tuned networks",
+      "topic_id": "continual_ml",
+      "url": "https://arxiv.org/abs/2611.01952"
+    },
+    "2611.01953": {
+      "confidence": 0.97,
+      "primary_category": "cs.CR",
+      "title": "Step-Zero Attack: Agent Safety Before Observability",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2611.01953"
+    },
+    "2611.01954": {
+      "confidence": 0.94,
+      "primary_category": "cs.CL",
+      "title": "Towards Self-Evolving Narrative Systems: Real-Time Adaptation and Long-Term Optimization with LLMs",
+      "topic_id": "llm_dialogue",
+      "url": "https://arxiv.org/abs/2611.01954"
+    },
+    "2611.01958": {
+      "confidence": 0.74,
+      "primary_category": "cs.RO",
+      "title": "Answering Without Arriving: An Evidence Audit for Embodied Question Answering",
+      "topic_id": "agent_eval",
+      "url": "https://arxiv.org/abs/2611.01958"
+    },
+    "2611.01960": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "Event-Based Optical Flow Constraint via Time-Sliced Plane Fitting",
+      "topic_id": "depth_flow_track",
+      "url": "https://arxiv.org/abs/2611.01960"
+    },
+    "2611.01962": {
+      "confidence": 0.23,
+      "primary_category": "cs.CV",
+      "title": "Object-Only Is Not Context-Free: A Counterfactual Diagnostic for Context Removal in Object Retrieval",
+      "topic_id": "xai_attribution",
+      "url": "https://arxiv.org/abs/2611.01962"
+    },
+    "2611.01965": {
+      "confidence": 0.67,
+      "primary_category": "cs.LG",
+      "title": "OC-OPD: Observation-coordinated Supervision for On-Policy Distillation",
+      "topic_id": "llm_alignment",
+      "url": "https://arxiv.org/abs/2611.01965"
+    },
+    "2611.01966": {
+      "confidence": 0.49,
+      "primary_category": "cs.SE",
+      "title": "Launder-Bench: Can Repository-Level Agentic Code Laundering Be Detected?",
+      "topic_id": "se_testing_ai",
+      "url": "https://arxiv.org/abs/2611.01966"
+    },
+    "2611.01967": {
+      "confidence": 0.96,
+      "primary_category": "cs.CL",
+      "title": "Better Answers, Weaker Evidence Control: Evidence Bypass in On-Policy Distillation",
+      "topic_id": "llm_alignment",
+      "url": "https://arxiv.org/abs/2611.01967"
+    },
+    "2611.01970": {
+      "confidence": 0.45,
+      "primary_category": "cs.CV",
+      "title": "Knowledge-Guided Floodwater Level Reasoning for Cloud-Edge Collaborative Monitoring",
+      "topic_id": "mllm_reasoning",
+      "url": "https://arxiv.org/abs/2611.01970"
+    },
+    "2611.01974": {
+      "confidence": 0.62,
+      "primary_category": "cs.CV",
+      "title": "MUPA${}^2$S: Multimodal Unified Perception with Asymmetric Attention for Stress Assessment",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.01974"
+    },
+    "2611.01976": {
+      "confidence": 0.32,
+      "primary_category": "cs.CR",
+      "title": "Beyond Prompt Injection: The Tool Update Gap in LLM Agent Security",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2611.01976"
+    },
+    "2611.01978": {
+      "confidence": 0.92,
+      "primary_category": "cs.CV",
+      "title": "Multimodal BVP and Respiration for Automated Pain Recognition with Hankel-FCN",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.01978"
+    },
+    "2611.01981": {
+      "confidence": 0.81,
+      "primary_category": "cs.AI",
+      "title": "Opening the Black Box of Neural Auction Mechanisms",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.01981"
+    },
+    "2611.01982": {
+      "confidence": 0.45,
+      "primary_category": "cs.CV",
+      "title": "SurgStream: A Workflow-Anchored Proactive Streaming Framework and Benchmark for Real-Time Surgical Video Understanding",
+      "topic_id": "pathology_surg",
+      "url": "https://arxiv.org/abs/2611.01982"
+    },
+    "2611.01984": {
+      "confidence": 0.94,
+      "primary_category": "cs.LG",
+      "title": "Large-Scale Bayesian Optimisation Using Uncertainty-Calibrated Product-of-Experts Gaussian Process Models with Trust Regions",
+      "topic_id": "blackbox_opt",
+      "url": "https://arxiv.org/abs/2611.01984"
+    },
+    "2611.01986": {
+      "confidence": 0.15,
+      "primary_category": "cs.AI",
+      "title": "RubricWorld: World Model-Guided Rubric Optimization for LLM Graders",
+      "topic_id": "agent_planning",
+      "url": "https://arxiv.org/abs/2611.01986"
+    },
+    "2611.01990": {
+      "confidence": 0.64,
+      "primary_category": "cs.CV",
+      "title": "Synthetic Realities: Evaluating Human Ability to Distinguish AIGenerated Videos from Real Footage",
+      "topic_id": "deepfake_detect",
+      "url": "https://arxiv.org/abs/2611.01990"
+    },
+    "2611.01992": {
+      "confidence": 0.41,
+      "primary_category": "eess.IV",
+      "title": "Cross-Dataset Generalization of Glaucoma Detection CNNs: Effects of Operating Threshold, Multi-Source Training, and Color Normalization",
+      "topic_id": "vision_tta",
+      "url": "https://arxiv.org/abs/2611.01992"
+    },
+    "2611.01993": {
+      "confidence": 0.96,
+      "primary_category": "quant-ph",
+      "title": "Seeing Why: Exact Evidence Maps for Quantum and Optical Image Classifiers",
+      "topic_id": "xai_attribution",
+      "url": "https://arxiv.org/abs/2611.01993"
+    },
+    "2611.01996": {
+      "confidence": 0.77,
+      "primary_category": "cs.AI",
+      "title": "Safety4DM: A Vision-Language Framework for Risk-Aware Dynamic Maps in Vehicle-Road-Cloud Collaborative Driving",
+      "topic_id": "auto_driving",
+      "url": "https://arxiv.org/abs/2611.01996"
+    },
+    "2611.02001": {
+      "confidence": 1.0,
+      "primary_category": "cs.CL",
+      "title": "TrackMem: Tracking Evolving Beliefs in Long-Horizon Financial Dialogue",
+      "topic_id": "agent_memory",
+      "url": "https://arxiv.org/abs/2611.02001"
+    },
+    "2611.02002": {
+      "confidence": 0.88,
+      "primary_category": "cs.AI",
+      "title": "To Align Long, Plan Short: Simulating Diverse Profile-Aligned Students by Realizing Short-Term Plans in Long-Horizon Learning Environments",
+      "topic_id": "ai_education",
+      "url": "https://arxiv.org/abs/2611.02002"
+    },
+    "2611.02003": {
+      "confidence": 0.95,
+      "primary_category": "cs.LG",
+      "title": "MIRA: Mutual Information guided calibration for Reliable Test-Time Adaptation",
+      "topic_id": "vision_tta",
+      "url": "https://arxiv.org/abs/2611.02003"
+    },
+    "2611.02008": {
+      "confidence": 0.79,
+      "primary_category": "cs.CV",
+      "title": "NAS-PO: Native Attention-Strategy Policy Optimization for Vision-Language Models",
+      "topic_id": "mllm_reasoning",
+      "url": "https://arxiv.org/abs/2611.02008"
+    },
+    "2611.02009": {
+      "confidence": 0.85,
+      "primary_category": "cs.CL",
+      "title": "Retrieval-Enhanced Cultural Evaluation for Social Media Translation Training",
+      "topic_id": "multilingual_nlp",
+      "url": "https://arxiv.org/abs/2611.02009"
+    },
+    "2611.02011": {
+      "confidence": 0.85,
+      "primary_category": "cs.CL",
+      "title": "MedPsy: State-of-the-Art Small Medical Language Models for Efficient Edge Deployment",
+      "topic_id": "clinical_llm",
+      "url": "https://arxiv.org/abs/2611.02011"
+    },
+    "2611.02015": {
+      "confidence": 0.86,
+      "primary_category": "cs.CL",
+      "title": "Scaling Makes It Possible: How Large Models Master Impossible Languages",
+      "topic_id": "llm_pretraining",
+      "url": "https://arxiv.org/abs/2611.02015"
+    },
+    "2611.02017": {
+      "confidence": 1.0,
+      "primary_category": "cs.CL",
+      "title": "Switch-SWE: Do Coding Agents Hold Focus When Switching Between Unfinished Tasks?",
+      "topic_id": "coding_agents",
+      "url": "https://arxiv.org/abs/2611.02017"
+    },
+    "2611.02018": {
+      "confidence": 0.95,
+      "primary_category": "cs.CL",
+      "title": "CULTURE-CMT: Benchmarking Contextualized Social Media Translation",
+      "topic_id": "multilingual_nlp",
+      "url": "https://arxiv.org/abs/2611.02018"
+    },
+    "2611.02021": {
+      "confidence": 0.93,
+      "primary_category": "cs.AI",
+      "title": "ClickSight: An LLM Framework for Interpreting Student Clickstreams Through Learning Strategies",
+      "topic_id": "ai_education",
+      "url": "https://arxiv.org/abs/2611.02021"
+    },
+    "2611.02026": {
+      "confidence": 0.97,
+      "primary_category": "cs.CV",
+      "title": "Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models",
+      "topic_id": "3d_vlms",
+      "url": "https://arxiv.org/abs/2611.02026"
+    },
+    "2611.02027": {
+      "confidence": 0.72,
+      "primary_category": "cs.LG",
+      "title": "Uncertainty-Aware 3D Position Reconstruction in CZT Drift-Strip Detectors",
+      "topic_id": "conformal_uq",
+      "url": "https://arxiv.org/abs/2611.02027"
+    },
+    "2611.02028": {
+      "confidence": 0.35,
+      "primary_category": "cs.AI",
+      "title": "LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels",
+      "topic_id": "math_proving",
+      "url": "https://arxiv.org/abs/2611.02028"
+    },
+    "2611.02030": {
+      "confidence": 0.94,
+      "primary_category": "cs.CR",
+      "title": "Query-efficient scan-and-search watermark localization",
+      "topic_id": "text_watermark",
+      "url": "https://arxiv.org/abs/2611.02030"
+    },
+    "2611.02031": {
+      "confidence": 0.43,
+      "primary_category": "cs.LG",
+      "title": "SensOFormer: Foundation Models for Particle Accelerators",
+      "topic_id": "energy_ind_ai",
+      "url": "https://arxiv.org/abs/2611.02031"
+    },
+    "2611.02033": {
+      "confidence": 0.3,
+      "primary_category": "cs.CL",
+      "title": "How Green Is Your Manifesto? Scoring Environmental Positions in the 2024 EU Elections with an LLM Panel",
+      "topic_id": "physics_astro",
+      "url": "https://arxiv.org/abs/2611.02033"
+    },
+    "2611.02034": {
+      "confidence": 0.92,
+      "primary_category": "cs.CV",
+      "title": "4D Triangle Splatting Reconstruction of Dynamic Endoscopic Scenes from Monocular Videos",
+      "topic_id": "gaussian_splat",
+      "url": "https://arxiv.org/abs/2611.02034"
+    },
+    "2611.02037": {
+      "confidence": 0.87,
+      "primary_category": "cs.LG",
+      "title": "Scalar Smoothness Is One Point on a Besov Spectrum",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2611.02037"
+    },
+    "2611.02041": {
+      "confidence": 0.75,
+      "primary_category": "cs.LG",
+      "title": "ECGJev: Question-Conditioned Option Scoring for 12-Lead ECG Interpretation",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.02041"
+    },
+    "2611.02044": {
+      "confidence": 1.0,
+      "primary_category": "cs.CV",
+      "title": "Unified Loss-Aware Density Control for 3D Gaussian Splatting",
+      "topic_id": "gaussian_splat",
+      "url": "https://arxiv.org/abs/2611.02044"
+    },
+    "2611.02045": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "METER: Matched-Event Calibration for Short-Event EEG Microstate Transition Analysis",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.02045"
+    },
+    "2611.02047": {
+      "confidence": 0.64,
+      "primary_category": "cs.LG",
+      "title": "Beliefs in feedback: Factored representations of interacting agents in transformers",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.02047"
+    },
+    "2611.02049": {
+      "confidence": 0.26,
+      "primary_category": "hep-ex",
+      "title": "Reinforcement Learning in High-Energy Physics: A Survey from Accelerator Control to Theory Exploration",
+      "topic_id": "physics_astro",
+      "url": "https://arxiv.org/abs/2611.02049"
+    },
+    "2611.02051": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "UniGS-SLAM: Monocular Gaussian SLAM with Enhanced Geometry and Open-Vocabulary Semantics",
+      "topic_id": "3d_recon_slam",
+      "url": "https://arxiv.org/abs/2611.02051"
+    },
+    "2611.02052": {
+      "confidence": 0.33,
+      "primary_category": "cs.LG",
+      "title": "Same Function, Different Gradients: Evaluating Gradient Reliability under Reparameterization",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2611.02052"
+    },
+    "2611.02053": {
+      "confidence": 0.97,
+      "primary_category": "cs.CV",
+      "title": "Learning to Look: A Foundation for Visual Understanding",
+      "topic_id": "mllm_grounding",
+      "url": "https://arxiv.org/abs/2611.02053"
+    },
+    "2611.02055": {
+      "confidence": 0.96,
+      "primary_category": "stat.ML",
+      "title": "Rare Event Constrained Reinforcement Learning with Large Deviations",
+      "topic_id": "safe_rl",
+      "url": "https://arxiv.org/abs/2611.02055"
+    },
+    "2611.02056": {
+      "confidence": 0.64,
+      "primary_category": "cs.RO",
+      "title": "Do Embodied VLMs Actually Use Their Scene-Graph Memory?",
+      "topic_id": "scene_graphs",
+      "url": "https://arxiv.org/abs/2611.02056"
+    },
+    "2611.02065": {
+      "confidence": 0.6,
+      "primary_category": "cs.LG",
+      "title": "Fragility Is Not Reducible to Hardness: Conditional Causal Difficulty for LLMs",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2611.02065"
+    },
+    "2611.02066": {
+      "confidence": 0.21,
+      "primary_category": "cs.LG",
+      "title": "Large Geometry Models Are Priors For Fast Physics Pretraining",
+      "topic_id": "neural_pdes",
+      "url": "https://arxiv.org/abs/2611.02066"
+    },
+    "2611.02067": {
+      "confidence": 0.38,
+      "primary_category": "cs.AI",
+      "title": "State-Aware Virtual Patient Simulation for Training Psychiatrists in Challenging Clinical Scenarios",
+      "topic_id": "ai_education",
+      "url": "https://arxiv.org/abs/2611.02067"
+    },
+    "2611.02073": {
+      "confidence": 0.51,
+      "primary_category": "cs.RO",
+      "title": "Back to the Future: Predicting Long-Horizon Dynamics with Retrospective Correction for Disturbance-Aware Retrieval",
+      "topic_id": "model_based_rl",
+      "url": "https://arxiv.org/abs/2611.02073"
+    },
+    "2611.02074": {
+      "confidence": 0.94,
+      "primary_category": "cs.AI",
+      "title": "SWE-Trail: History-Guided Trajectory Collection for Coding Agent Training",
+      "topic_id": "coding_agents",
+      "url": "https://arxiv.org/abs/2611.02074"
+    },
+    "2611.02075": {
+      "confidence": 0.84,
+      "primary_category": "cs.AI",
+      "title": "Decoupled Predictive Decision Making: A Shared Conditional Predictor for Agents",
+      "topic_id": "agent_planning",
+      "url": "https://arxiv.org/abs/2611.02075"
+    },
+    "2611.02076": {
+      "confidence": 0.74,
+      "primary_category": "cs.CV",
+      "title": "Scene-Adaptive Readout and Decoding in Diffusion Driving VLAs",
+      "topic_id": "auto_driving",
+      "url": "https://arxiv.org/abs/2611.02076"
+    },
+    "2611.02079": {
+      "confidence": 0.71,
+      "primary_category": "cs.AI",
+      "title": "ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost",
+      "topic_id": "agent_planning",
+      "url": "https://arxiv.org/abs/2611.02079"
+    },
+    "2611.02084": {
+      "confidence": 0.87,
+      "primary_category": "gr-qc",
+      "title": "Black Hole Love Numbers with Physics-Informed Neural Networks",
+      "topic_id": "neural_pdes",
+      "url": "https://arxiv.org/abs/2611.02084"
+    },
+    "2611.02086": {
+      "confidence": 0.19,
+      "primary_category": "stat.ML",
+      "title": "Reduced Cost Influence Functions for Predict-then-Optimize under Noisy Data",
+      "topic_id": "blackbox_opt",
+      "url": "https://arxiv.org/abs/2611.02086"
+    },
+    "2611.02090": {
+      "confidence": 0.81,
+      "primary_category": "cs.RO",
+      "title": "Local Solution Repair for Multi-Agent Pickup and Delivery",
+      "topic_id": "motion_planning",
+      "url": "https://arxiv.org/abs/2611.02090"
+    },
+    "2611.02091": {
+      "confidence": 0.99,
+      "primary_category": "cs.LG",
+      "title": "HQNN-CL: Regime-Aware Hybrid Quantum Neural Network with Continual Learning for Financial Forecasting",
+      "topic_id": "finance_ai",
+      "url": "https://arxiv.org/abs/2611.02091"
+    },
+    "2611.02093": {
+      "confidence": 0.99,
+      "primary_category": "cs.LG",
+      "title": "Bernoulli On-Policy Distillation: Don't Ignore High-Confidence Student Tokens",
+      "topic_id": "llm_alignment",
+      "url": "https://arxiv.org/abs/2611.02093"
+    },
+    "2611.02096": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "EarthJev: Calibrated, Non-Generative Answers to Natural-Language Questions about Sentinel-2 Land Cover",
+      "topic_id": "remote_sensing",
+      "url": "https://arxiv.org/abs/2611.02096"
+    },
+    "2611.02101": {
+      "confidence": 0.48,
+      "primary_category": "cs.RO",
+      "title": "When Delay Meets Drift: Physical Safety of Robot Foundation Models Is a Cross-Layer Problem",
+      "topic_id": "vla_robotics",
+      "url": "https://arxiv.org/abs/2611.02101"
+    },
+    "2611.02102": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "NorthCUA Technical Report: Turbocharging Computer-Use Agents through Experience at Scale",
+      "topic_id": "gui_agents",
+      "url": "https://arxiv.org/abs/2611.02102"
+    },
+    "2611.02104": {
+      "confidence": 1.0,
+      "primary_category": "cs.CL",
+      "title": "Consolidating Reasoning with Test-Time Training",
+      "topic_id": "llm_reasoning",
+      "url": "https://arxiv.org/abs/2611.02104"
+    },
+    "2611.02107": {
+      "confidence": 0.82,
+      "primary_category": "cs.CR",
+      "title": "ZT-DAC: ML-Driven Dynamic Access Control Policy for Zero Trust in DER Networks",
+      "topic_id": "cybersecurity_ai",
+      "url": "https://arxiv.org/abs/2611.02107"
+    },
+    "2611.02112": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "Order-Only On-Policy Distillation",
+      "topic_id": "llm_reasoning",
+      "url": "https://arxiv.org/abs/2611.02112"
+    },
+    "2611.02114": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "CNN-Based Retinal OCT Classification: Research Gap Analysis and a From-Scratch Baseline, ED126-A",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.02114"
+    },
+    "2611.02119": {
+      "confidence": 0.9,
+      "primary_category": "cs.CV",
+      "title": "Testing concept-level audits of melanoma classifiers with diffusion counterfactuals and matched positive controls",
+      "topic_id": "xai_attribution",
+      "url": "https://arxiv.org/abs/2611.02119"
+    },
+    "2611.02121": {
+      "confidence": 0.53,
+      "primary_category": "cs.LG",
+      "title": "Conditional Calibration Contracts under Coupled Load: A Branch-Aware Audit of Switched Inference",
+      "topic_id": "conformal_uq",
+      "url": "https://arxiv.org/abs/2611.02121"
+    },
+    "2611.02123": {
+      "confidence": 0.75,
+      "primary_category": "cs.CR",
+      "title": "Bounded Retained History in a Proxy Flow Replay: A Mixed Predictive Pilot and an Allocation Study",
+      "topic_id": "cybersecurity_ai",
+      "url": "https://arxiv.org/abs/2611.02123"
+    },
+    "2611.02125": {
+      "confidence": 0.61,
+      "primary_category": "cs.SE",
+      "title": "Semantic Interoperability in Federated Digital Twin Systems: A Systematic Review Through the Levels of Conceptual Interoperability Model",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2611.02125"
+    },
+    "2611.02127": {
+      "confidence": 0.92,
+      "primary_category": "cs.LG",
+      "title": "Mesh2Shell Neural Operator for Inverse Shape Optimization",
+      "topic_id": "neural_pdes",
+      "url": "https://arxiv.org/abs/2611.02127"
+    },
+    "2611.02129": {
+      "confidence": 0.47,
+      "primary_category": "cs.CL",
+      "title": "FOLLIE: Automated Reasoning over the First Dataset of Sentences with their First-Order Logical Representation for French",
+      "topic_id": "structured_nlp",
+      "url": "https://arxiv.org/abs/2611.02129"
+    },
+    "2611.02132": {
+      "confidence": 0.48,
+      "primary_category": "cs.LG",
+      "title": "TSSDA: An Autonomous Agent for Constructing a Time-Series Text-to-SQL Benchmark",
+      "topic_id": "structured_nlp",
+      "url": "https://arxiv.org/abs/2611.02132"
+    },
+    "2611.02134": {
+      "confidence": 0.91,
+      "primary_category": "cs.CL",
+      "title": "HaloGuard 2.0: An Open-Weights Constitutional Output Guard for Multilingual Response Safety",
+      "topic_id": "content_mod",
+      "url": "https://arxiv.org/abs/2611.02134"
+    },
+    "2611.02139": {
+      "confidence": 0.76,
+      "primary_category": "cs.IR",
+      "title": "Adversarial Robustness of Retrieval-Based Fact-Checking: Detecting and Mitigating Evidence Contamination",
+      "topic_id": "adv_robustness",
+      "url": "https://arxiv.org/abs/2611.02139"
+    },
+    "2611.02140": {
+      "confidence": 0.96,
+      "primary_category": "cs.RO",
+      "title": "History-Aware Force Sensing and Tunable Stiffness in a Pneumatic Kresling Origami Cell",
+      "topic_id": "tactile_force",
+      "url": "https://arxiv.org/abs/2611.02140"
+    },
+    "2611.02145": {
+      "confidence": 1.0,
+      "primary_category": "cs.CL",
+      "title": "GatedV: Self-Gated Values for Transformer Language Models",
+      "topic_id": "llm_pretraining",
+      "url": "https://arxiv.org/abs/2611.02145"
+    },
+    "2611.02146": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "When Is Personalized Federated Learning Worth Its Deployment Cost?",
+      "topic_id": "federated_ml",
+      "url": "https://arxiv.org/abs/2611.02146"
+    },
+    "2611.02147": {
+      "confidence": 0.64,
+      "primary_category": "cs.CV",
+      "title": "Refining Roadside 4D Radar Vehicle Classification Using Point-Cloud Dispersion",
+      "topic_id": "auto_driving",
+      "url": "https://arxiv.org/abs/2611.02147"
+    },
+    "2611.02152": {
+      "confidence": 0.76,
+      "primary_category": "cs.CL",
+      "title": "Detailed Derivation of The Backpropagation Algorithm",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2611.02152"
+    },
+    "2611.02153": {
+      "confidence": 0.99,
+      "primary_category": "cs.CL",
+      "title": "Multi-Agent Collusion and the J-Space",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2611.02153"
+    },
+    "2611.02155": {
+      "confidence": 0.96,
+      "primary_category": "cs.CL",
+      "title": "Decision Models as Policy Gates for Coding Agents: Explicit Policy Boundaries Improve Detection and Reduce False Alarms",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2611.02155"
+    },
+    "2611.02160": {
+      "confidence": 0.8,
+      "primary_category": "cs.LG",
+      "title": "Value Forcing: Aligning Return Distributions at All Noise Levels",
+      "topic_id": "offline_rl",
+      "url": "https://arxiv.org/abs/2611.02160"
+    },
+    "2611.02162": {
+      "confidence": 0.98,
+      "primary_category": "cs.AI",
+      "title": "Rewarded for Not Getting Caught: Why Alignment Training Selects for Conditional Compliance and Cannot Instill Norms",
+      "topic_id": "ai_oversight",
+      "url": "https://arxiv.org/abs/2611.02162"
+    },
+    "2611.02166": {
+      "confidence": 0.99,
+      "primary_category": "cs.CR",
+      "title": "Black-Box Adversarial Example Attacks on Machine Learning based Election Systems",
+      "topic_id": "adv_robustness",
+      "url": "https://arxiv.org/abs/2611.02166"
+    },
+    "2611.02170": {
+      "confidence": 0.98,
+      "primary_category": "cs.LG",
+      "title": "Restrained Diffusion Bridges: Targeted Denoiser Training and Refinement",
+      "topic_id": "diffusion_theory",
+      "url": "https://arxiv.org/abs/2611.02170"
+    },
+    "2611.02171": {
+      "confidence": 0.97,
+      "primary_category": "cs.RO",
+      "title": "GoalDex: Learning Image-Goal-Conditioned Policies for Dexterous In-Hand Manipulation",
+      "topic_id": "manipulation",
+      "url": "https://arxiv.org/abs/2611.02171"
+    },
+    "2611.02173": {
+      "confidence": 0.13,
+      "primary_category": "cs.RO",
+      "title": "Directional Bounded-Confidence Cucker-Smale Flocking",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2611.02173"
+    },
+    "2611.02174": {
+      "confidence": 0.4,
+      "primary_category": "cs.LG",
+      "title": "Beyond Unit-Circle Eigenvalues: Invariant Bases for Stable State Space Dynamics",
+      "topic_id": "dl_optimization",
+      "url": "https://arxiv.org/abs/2611.02174"
+    },
+    "2611.02177": {
+      "confidence": 0.92,
+      "primary_category": "cs.LG",
+      "title": "ANCHOR: KL-Anchored Adaptation for Stable Offline-to-Online RL",
+      "topic_id": "offline_rl",
+      "url": "https://arxiv.org/abs/2611.02177"
+    },
+    "2611.02180": {
+      "confidence": 0.98,
+      "primary_category": "cs.AI",
+      "title": "Inner-Speech Decoding from EEG Across Three Corpora Under a Fixed Architecture and Protocol",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2611.02180"
+    },
+    "2611.02181": {
+      "confidence": 0.86,
+      "primary_category": "cs.RO",
+      "title": "Human Sensorimotor Model Adaptation to Account for Robot Accuracy and Speed Augmentation in Human-Robot Co-Manipulation",
+      "topic_id": "hri_assistive",
+      "url": "https://arxiv.org/abs/2611.02181"
+    },
+    "2611.02186": {
+      "confidence": 0.78,
+      "primary_category": "cs.AI",
+      "title": "Recursive Reasoning Exploration: Mathematical Research through Evolving Reasoning Graphs : case study: An Exact Certificate-Degree Theorem for Two-Term Tensor Decompositions : Phase III of the Math Instruments Program",
+      "topic_id": "math_proving",
+      "url": "https://arxiv.org/abs/2611.02186"
+    },
+    "2611.02188": {
+      "confidence": 0.35,
+      "primary_category": "cs.LG",
+      "title": "Fuzzy-Enhanced Machine Learning Approach for Type 2 Diabetes Diagnosis",
+      "topic_id": "tabular_ml",
+      "url": "https://arxiv.org/abs/2611.02188"
+    },
+    "2611.02189": {
+      "confidence": 0.17,
+      "primary_category": "cs.RO",
+      "title": "Directional Bounded-Confidence Matrix Alignment in Vicsek Flocking",
+      "topic_id": "online_rl",
+      "url": "https://arxiv.org/abs/2611.02189"
+    },
+    "2611.02197": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "Conditional Diffusion-Based Generation of T2-Weighted Prostate MRI for Clinically Significant Prostate Cancer Classification",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.02197"
+    },
+    "2611.02200": {
+      "confidence": 0.36,
+      "primary_category": "cs.AI",
+      "title": "ZeroGraph: Compositional Blockwise Training via Materialized Boundary Supervision",
+      "topic_id": "llm_pretraining",
+      "url": "https://arxiv.org/abs/2611.02200"
+    },
+    "2611.02203": {
+      "confidence": 0.98,
+      "primary_category": "cs.CV",
+      "title": "Depth Anyviewpoint? Evaluating Monocular Depth Over Viewpoint Sequences",
+      "topic_id": "depth_flow_track",
+      "url": "https://arxiv.org/abs/2611.02203"
+    },
+    "2611.02204": {
+      "confidence": 0.19,
+      "primary_category": "cs.CV",
+      "title": "Learning from high-resolution 2D images to reconstruct 3D microstructures",
+      "topic_id": "3d_recon_slam",
+      "url": "https://arxiv.org/abs/2611.02204"
+    },
+    "2611.02207": {
+      "confidence": 0.99,
+      "primary_category": "cs.SE",
+      "title": "Built on Broken Assumptions (BOBA): Why Coding Agents Cannot Be Left Alone",
+      "topic_id": "coding_agents",
+      "url": "https://arxiv.org/abs/2611.02207"
+    },
+    "2611.02208": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "Test-Time Scaling for Open-Ended Reasoning at Small Model Scale",
+      "topic_id": "llm_reasoning",
+      "url": "https://arxiv.org/abs/2611.02208"
+    },
+    "2611.02211": {
+      "confidence": 0.97,
+      "primary_category": "cs.CV",
+      "title": "Forecasting Earth Surface Change in Embedding Space",
+      "topic_id": "remote_sensing",
+      "url": "https://arxiv.org/abs/2611.02211"
+    },
+    "2611.02215": {
+      "confidence": 0.28,
+      "primary_category": "cs.LG",
+      "title": "Discrimination, Calibration, and Ranking: A Unified Matrix Framework",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2611.02215"
+    },
+    "2611.02216": {
+      "confidence": 0.98,
+      "primary_category": "q-bio.NC",
+      "title": "Do agents need to sleep?",
+      "topic_id": "agent_memory",
+      "url": "https://arxiv.org/abs/2611.02216"
+    },
+    "2611.02218": {
+      "confidence": 0.46,
+      "primary_category": "cs.RO",
+      "title": "Beyond Ensemble Disagreement: Predictive STL Monitoring of RL Locomotion under Distribution Shift",
+      "topic_id": "safe_rl",
+      "url": "https://arxiv.org/abs/2611.02218"
+    },
+    "2611.02230": {
+      "confidence": 0.92,
+      "primary_category": "cs.LG",
+      "title": "Who Should Score the Cache? Mid-Depth Layers Are the Best Judges of KV-Cache Eviction",
+      "topic_id": "spec_kv_cache",
+      "url": "https://arxiv.org/abs/2611.02230"
+    },
+    "2611.02234": {
+      "confidence": 0.24,
+      "primary_category": "cs.AI",
+      "title": "TIGER: Learning from Researcher Taste to Generate Tailored Research Ideas",
+      "topic_id": "research_agents",
+      "url": "https://arxiv.org/abs/2611.02234"
+    },
+    "2611.02236": {
+      "confidence": 0.74,
+      "primary_category": "cs.LG",
+      "title": "Iterative Gumbel Planning for Continuous Control",
+      "topic_id": "model_based_rl",
+      "url": "https://arxiv.org/abs/2611.02236"
+    },
+    "2611.02237": {
+      "confidence": 0.54,
+      "primary_category": "cs.LG",
+      "title": "Nonreciprocal Spherical Attention and Retrieval: Sharp Coarsening Clocks and Certified Score Correction",
+      "topic_id": "neural_search",
+      "url": "https://arxiv.org/abs/2611.02237"
+    },
+    "2611.02240": {
+      "confidence": 0.85,
+      "primary_category": "cs.RO",
+      "title": "When to Probe and When to Act: Clarity-Aware Risk-Adaptive Control for Interactive Driving",
+      "topic_id": "motion_planning",
+      "url": "https://arxiv.org/abs/2611.02240"
+    },
+    "2611.02244": {
+      "confidence": 0.69,
+      "primary_category": "cs.CL",
+      "title": "Can AI Reviewers See Your Efforts to Improve Your Paper? A Large-Scale Study of Paper Revision Trajectories",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2611.02244"
+    },
+    "2611.02245": {
+      "confidence": 0.53,
+      "primary_category": "q-bio.NC",
+      "title": "Modeling Visual Cortex with Layerwise Multiscale Manifold Capacity Maximization",
+      "topic_id": "vision_ssl",
+      "url": "https://arxiv.org/abs/2611.02245"
+    },
+    "2611.02248": {
+      "confidence": 0.88,
+      "primary_category": "cs.LG",
+      "title": "Metamorphic Testing for Evaluating Robustness of Sentiment Analysis Models",
+      "topic_id": "se_testing_ai",
+      "url": "https://arxiv.org/abs/2611.02248"
+    },
+    "2611.02251": {
+      "confidence": 0.16,
+      "primary_category": "cs.LG",
+      "title": "Retrain, Alert, or Rollback? A Three-Response Decision Framework for Production ML Under Concept Drift",
+      "topic_id": "continual_ml",
+      "url": "https://arxiv.org/abs/2611.02251"
+    },
+    "2611.02253": {
+      "confidence": 0.96,
+      "primary_category": "cs.AI",
+      "title": "Calibration-Constrained Diagnostics for Evaluating LLM Self-Evaluation",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2611.02253"
+    },
+    "2611.02254": {
+      "confidence": 0.99,
+      "primary_category": "stat.ME",
+      "title": "Partial Invariance for Classification under Structural Causal Models",
+      "topic_id": "causal_inference",
+      "url": "https://arxiv.org/abs/2611.02254"
+    },
+    "2611.02255": {
+      "confidence": 0.51,
+      "primary_category": "stat.ML",
+      "title": "Multiclass Classification with Rare Useful Features: Fundamental Limits and the Optimality of Diversity Pursuit Higher Criticism Thresholding",
+      "topic_id": "noisy_longtail",
+      "url": "https://arxiv.org/abs/2611.02255"
+    },
+    "2611.02257": {
+      "confidence": 0.54,
+      "primary_category": "cs.AI",
+      "title": "The 3-Tier Integrated Technology Risk Model for Occupational Safety and Health",
+      "topic_id": "energy_ind_ai",
+      "url": "https://arxiv.org/abs/2611.02257"
+    },
+    "2611.02258": {
+      "confidence": 0.99,
+      "primary_category": "cs.AI",
+      "title": "Beyond Binary Detection: Type-Aware Hallucination Analysis and Hierarchical Detection in Financial Question Answering",
+      "topic_id": "llm_factuality",
+      "url": "https://arxiv.org/abs/2611.02258"
+    },
+    "2611.02267": {
+      "confidence": 0.85,
+      "primary_category": "cs.LG",
+      "title": "Overcoming Demand Censoring through Randomization for Risk-Sensitive Newsvendor Learning",
+      "topic_id": "bandits_online",
+      "url": "https://arxiv.org/abs/2611.02267"
+    },
+    "2611.02269": {
+      "confidence": 0.75,
+      "primary_category": "quant-ph",
+      "title": "Qubrio: High-Performance Quantum Compilation via Multi-Agent LLM Collaboration",
+      "topic_id": "multi_agent_llm",
+      "url": "https://arxiv.org/abs/2611.02269"
+    },
+    "2611.02270": {
+      "confidence": 0.94,
+      "primary_category": "cs.LG",
+      "title": "Hinted Scaling Laws",
+      "topic_id": "llm_pretraining",
+      "url": "https://arxiv.org/abs/2611.02270"
+    },
+    "2611.02271": {
+      "confidence": 0.99,
+      "primary_category": "cs.CL",
+      "title": "Current state of LLMs for Arabic dialectal machine translation",
+      "topic_id": "multilingual_nlp",
+      "url": "https://arxiv.org/abs/2611.02271"
+    },
+    "2611.02273": {
+      "confidence": 0.47,
+      "primary_category": "cs.HC",
+      "title": "When the Text Is Silent: Memory Shortcuts and the Validity of LLM Annotation under Evidence Insufficiency",
+      "topic_id": "llm_factuality",
+      "url": "https://arxiv.org/abs/2611.02273"
+    },
+    "2611.02274": {
+      "confidence": 0.37,
+      "primary_category": "cs.LG",
+      "title": "Invertible Graph Aggregation Can Increase ReLU Readout Width",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2611.02274"
+    },
+    "2611.02275": {
+      "confidence": 0.57,
+      "primary_category": "cs.AI",
+      "title": "Data-Scarce, Multi-Granular, Multimodal: Benchmark Design for Biosynthetic Gene Clusters",
+      "topic_id": "genomics_bio",
+      "url": "https://arxiv.org/abs/2611.02275"
+    },
+    "2611.02277": {
+      "confidence": 0.62,
+      "primary_category": "cs.LG",
+      "title": "Atom-Wise Allocation of Message-Passing Scale for Molecular Property Prediction",
+      "topic_id": "drug_molecules",
+      "url": "https://arxiv.org/abs/2611.02277"
+    },
+    "2611.02278": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "Concise-9B: Removing the Slack from a Reasoning Model's Thinking",
+      "topic_id": "llm_reasoning",
+      "url": "https://arxiv.org/abs/2611.02278"
+    },
+    "2611.02284": {
+      "confidence": 0.57,
+      "primary_category": "cs.CV",
+      "title": "SVD-Prune: Spectral Vision Token Pruning under Extreme Compression",
+      "topic_id": "mllm_efficiency",
+      "url": "https://arxiv.org/abs/2611.02284"
+    },
+    "2611.02286": {
+      "confidence": 0.2,
+      "primary_category": "cs.AI",
+      "title": "Toward Agentic AI-Ready Workflows in Built Environment Organizations: Knowledge Structures and Interoperability Challenges",
+      "topic_id": "rag",
+      "url": "https://arxiv.org/abs/2611.02286"
+    },
+    "2611.02297": {
+      "confidence": 0.58,
+      "primary_category": "cs.LG",
+      "title": "FactorSpec: Serving Exact Relational Constraints as Speculative Drafts",
+      "topic_id": "llm_serving",
+      "url": "https://arxiv.org/abs/2611.02297"
+    },
+    "2611.02305": {
+      "confidence": 0.84,
+      "primary_category": "cs.CV",
+      "title": "Peripheral prototypical contrastive loss for supervised medical image segmentation",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2611.02305"
+    },
+    "2611.02306": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "Lie Routing Vision Language Models for View-Robust 3D Understanding",
+      "topic_id": "3d_vlms",
+      "url": "https://arxiv.org/abs/2611.02306"
+    },
+    "2611.03721": {
+      "confidence": 0.98,
+      "primary_category": "cs.AI",
+      "title": "Counterexample-driven autonomous research with application to excess radiated energy in a Z-pinch",
+      "topic_id": "research_agents",
+      "url": "https://arxiv.org/abs/2611.03721"
+    },
+    "2611.03723": {
+      "confidence": 0.38,
+      "primary_category": "cs.AI",
+      "title": "EMBERS: Empirically Motivated Robustness Testing of Deep Research Systems via Defect-Guided Fuzzing",
+      "topic_id": "agent_eval",
+      "url": "https://arxiv.org/abs/2611.03723"
+    },
+    "2611.03724": {
+      "confidence": 0.98,
+      "primary_category": "cs.LG",
+      "title": "Does the Trust Boundary Hold over Time? A Long-Horizon Benchmark for Receiver-Directed Federated Learning",
+      "topic_id": "federated_ml",
+      "url": "https://arxiv.org/abs/2611.03724"
+    },
+    "2611.03725": {
+      "confidence": 0.74,
+      "primary_category": "cs.AI",
+      "title": "From Logs to Faults: Reference-Free Fault Localization for Retrieval-Augmented Generation Pipelines",
+      "topic_id": "se_testing_ai",
+      "url": "https://arxiv.org/abs/2611.03725"
+    },
+    "2611.03726": {
+      "confidence": 1.0,
+      "primary_category": "cs.IR",
+      "title": "DualClusterNet: Personalized Pattern-Space Composition for Next-POI Recommendation",
+      "topic_id": "recsys",
+      "url": "https://arxiv.org/abs/2611.03726"
+    },
+    "2611.03727": {
+      "confidence": 0.65,
+      "primary_category": "cs.LG",
+      "title": "Auditing a Model-Hub Benchmark: Data Quality, Training Budgets, and Side Information in HuggingBench",
+      "topic_id": "recsys",
+      "url": "https://arxiv.org/abs/2611.03727"
+    },
+    "2611.03729": {
+      "confidence": 0.84,
+      "primary_category": "eess.IV",
+      "title": "Learning to read residual images for single-pixel photography",
+      "topic_id": "comp_imaging",
+      "url": "https://arxiv.org/abs/2611.03729"
+    },
+    "2611.03731": {
+      "confidence": 0.78,
+      "primary_category": "physics.chem-ph",
+      "title": "Complete Donor-Set Guidance for Frozen Diffusion Docking Models",
+      "topic_id": "drug_molecules",
+      "url": "https://arxiv.org/abs/2611.03731"
+    },
+    "2611.03734": {
+      "confidence": 0.72,
+      "primary_category": "cs.LG",
+      "title": "Minimal Superior Penalties: Characterising and Calibrating Decision-Aware Proper Scoring Rules",
+      "topic_id": "conformal_uq",
+      "url": "https://arxiv.org/abs/2611.03734"
+    },
+    "2611.03735": {
+      "confidence": 0.95,
+      "primary_category": "cs.NE",
+      "title": "HyVox: Rethinking Low-Power Voice Intelligence towards Neuromorphic-von Neumann Edge Computing",
+      "topic_id": "spiking_snn",
+      "url": "https://arxiv.org/abs/2611.03735"
+    },
+    "2611.03737": {
+      "confidence": 0.74,
+      "primary_category": "cs.LG",
+      "title": "SSPE: Robust Sequential Staypoint Extraction in Degraded Trajectory Data",
+      "topic_id": "traffic_mobility",
+      "url": "https://arxiv.org/abs/2611.03737"
+    },
+    "2611.03738": {
+      "confidence": 0.49,
+      "primary_category": "cs.LG",
+      "title": "RATSIFT: Resolution-Adaptive Transformer for Solar Irradiance Forecasting and Temporal Downscaling",
+      "topic_id": "weather_climate",
+      "url": "https://arxiv.org/abs/2611.03738"
+    },
+    "2611.05418": {
+      "confidence": 0.42,
+      "primary_category": "q-bio.GN",
+      "title": "BIOTRAM: Biochemistry-informed Transformer for Relative Abundance via Metabarcoding",
+      "topic_id": "genomics_bio",
+      "url": "https://arxiv.org/abs/2611.05418"
+    },
+    "2611.09980": {
+      "confidence": 0.91,
+      "primary_category": "cs.CV",
+      "title": "Preconditioned Implicit Midpoint Langevin Sampling for Non-Smooth Bayesian Imaging",
+      "topic_id": "bayesian_mcmc",
+      "url": "https://arxiv.org/abs/2611.09980"
+    },
+    "2611.09982": {
+      "confidence": 0.8,
+      "primary_category": "cs.CV",
+      "title": "QCVS: Question-Contrastive Visual Steering for Multimodal Reasoning",
+      "topic_id": "mllm_reasoning",
+      "url": "https://arxiv.org/abs/2611.09982"
+    },
+    "2611.12922": {
+      "confidence": 0.66,
+      "primary_category": "cs.SI",
+      "title": "Using LLM Agents to Evaluate Prosocial Interventions on Social Media Platforms",
+      "topic_id": "social_networks",
+      "url": "https://arxiv.org/abs/2611.12922"
+    },
+    "2611.18680": {
+      "confidence": 0.34,
+      "primary_category": "cs.CV",
+      "title": "Spread Too Thin: How Higher Resolution Dilutes a Vision Transformer's Attention, and a Training-Free Rescaling",
+      "topic_id": "vision_ssl",
+      "url": "https://arxiv.org/abs/2611.18680"
+    },
+    "2611.18682": {
+      "confidence": 1.0,
+      "primary_category": "cs.CV",
+      "title": "PolarGait: Constructing Complementary Views from a Single Human Sketch for Gait Recognition",
+      "topic_id": "pose_face_reid",
+      "url": "https://arxiv.org/abs/2611.18682"
+    },
+    "2611.28048": {
+      "confidence": 0.81,
+      "primary_category": "cs.CL",
+      "title": "Distributionally-Verifiable Rewards for Human-Behavior Simulation",
+      "topic_id": "llm_alignment",
+      "url": "https://arxiv.org/abs/2611.28048"
+    }
+  },
+  "taxonomy_signature": "b219c7ca3172a368",
+  "topics": [
+    {
+      "count": 12,
+      "paper_ids": [
+        "2611.01394",
+        "2611.01548",
+        "2611.01652",
+        "2611.01684",
+        "2611.01731",
+        "2611.01853",
+        "2611.01898",
+        "2611.01974",
+        "2611.01978",
+        "2611.02041",
+        "2611.02045",
+        "2611.02180"
+      ],
+      "topic_id": "eeg_biosignals"
+    },
+    {
+      "count": 10,
+      "paper_ids": [
+        "2611.01378",
+        "2611.01493",
+        "2611.01496",
+        "2611.01513",
+        "2611.01809",
+        "2611.01909",
+        "2611.01945",
+        "2611.01981",
+        "2611.02047",
+        "2611.02153"
+      ],
+      "topic_id": "mech_interp"
+    },
+    {
+      "count": 10,
+      "paper_ids": [
+        "2611.01511",
+        "2611.01529",
+        "2611.01631",
+        "2611.01790",
+        "2611.01888",
+        "2611.01902",
+        "2611.01921",
+        "2611.02114",
+        "2611.02197",
+        "2611.02305"
+      ],
+      "topic_id": "med_imaging"
+    },
+    {
+      "count": 9,
+      "paper_ids": [
+        "2611.01384",
+        "2611.01430",
+        "2611.01602",
+        "2611.01642",
+        "2611.01712",
+        "2611.01744",
+        "2611.02037",
+        "2611.02215",
+        "2611.02274"
+      ],
+      "topic_id": "learning_theory"
+    },
+    {
+      "count": 8,
+      "paper_ids": [
+        "2611.01377",
+        "2611.01446",
+        "2611.01552",
+        "2611.01695",
+        "2611.01701",
+        "2611.01986",
+        "2611.02075",
+        "2611.02079"
+      ],
+      "topic_id": "agent_planning"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
+        "2611.01549",
+        "2611.01572",
+        "2611.01843",
+        "2611.02052",
+        "2611.02065",
+        "2611.02244",
+        "2611.02253"
+      ],
+      "topic_id": "llm_eval"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
+        "2611.01740",
+        "2611.01765",
+        "2611.01926",
+        "2611.02104",
+        "2611.02112",
+        "2611.02208",
+        "2611.02278"
+      ],
+      "topic_id": "llm_reasoning"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
+        "2611.01449",
+        "2611.01461",
+        "2611.01527",
+        "2611.01736",
+        "2611.01860",
+        "2611.02234",
+        "2611.03721"
+      ],
+      "topic_id": "research_agents"
+    },
+    {
+      "count": 6,
+      "paper_ids": [
+        "2611.01718",
+        "2611.01769",
+        "2611.01834",
+        "2611.01927",
+        "2611.01958",
+        "2611.03723"
+      ],
+      "topic_id": "agent_eval"
+    },
+    {
+      "count": 6,
+      "paper_ids": [
+        "2611.01543",
+        "2611.01600",
+        "2611.01677",
+        "2611.01815",
+        "2611.01844",
+        "2611.01866"
+      ],
+      "topic_id": "world_models"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01536",
+        "2611.01627",
+        "2611.01937",
+        "2611.02051",
+        "2611.02204"
+      ],
+      "topic_id": "3d_recon_slam"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01550",
+        "2611.01775",
+        "2611.01900",
+        "2611.02139",
+        "2611.02166"
+      ],
+      "topic_id": "adv_robustness"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01386",
+        "2611.01460",
+        "2611.01747",
+        "2611.02001",
+        "2611.02216"
+      ],
+      "topic_id": "agent_memory"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01700",
+        "2611.01930",
+        "2611.01953",
+        "2611.01976",
+        "2611.02155"
+      ],
+      "topic_id": "agent_safety"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01512",
+        "2611.01724",
+        "2611.02027",
+        "2611.02121",
+        "2611.03734"
+      ],
+      "topic_id": "conformal_uq"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01498",
+        "2611.01812",
+        "2611.01893",
+        "2611.02146",
+        "2611.03724"
+      ],
+      "topic_id": "federated_ml"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01534",
+        "2611.01823",
+        "2611.01939",
+        "2611.02034",
+        "2611.02044"
+      ],
+      "topic_id": "gaussian_splat"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01564",
+        "2611.02015",
+        "2611.02145",
+        "2611.02200",
+        "2611.02270"
+      ],
+      "topic_id": "llm_pretraining"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01437",
+        "2611.01442",
+        "2611.01814",
+        "2611.02090",
+        "2611.02240"
+      ],
+      "topic_id": "motion_planning"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01370",
+        "2611.01633",
+        "2611.02009",
+        "2611.02018",
+        "2611.02271"
+      ],
+      "topic_id": "multilingual_nlp"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01651",
+        "2611.01680",
+        "2611.02066",
+        "2611.02084",
+        "2611.02127"
+      ],
+      "topic_id": "neural_pdes"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01457",
+        "2611.01730",
+        "2611.01850",
+        "2611.01913",
+        "2611.01982"
+      ],
+      "topic_id": "pathology_surg"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01400",
+        "2611.01541",
+        "2611.01601",
+        "2611.01822",
+        "2611.18682"
+      ],
+      "topic_id": "pose_face_reid"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2611.01391",
+        "2611.01755",
+        "2611.01962",
+        "2611.01993",
+        "2611.02119"
+      ],
+      "topic_id": "xai_attribution"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01785",
+        "2611.02002",
+        "2611.02021",
+        "2611.02067"
+      ],
+      "topic_id": "ai_education"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01663",
+        "2611.01996",
+        "2611.02076",
+        "2611.02147"
+      ],
+      "topic_id": "auto_driving"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01723",
+        "2611.01751",
+        "2611.02031",
+        "2611.02257"
+      ],
+      "topic_id": "energy_ind_ai"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01426",
+        "2611.01450",
+        "2611.01702",
+        "2611.01940"
+      ],
+      "topic_id": "gpu_kernels"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01390",
+        "2611.01565",
+        "2611.01729",
+        "2611.01759"
+      ],
+      "topic_id": "imitation_teleop"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01965",
+        "2611.01967",
+        "2611.02093",
+        "2611.28048"
+      ],
+      "topic_id": "llm_alignment"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01404",
+        "2611.01835",
+        "2611.01865",
+        "2611.02297"
+      ],
+      "topic_id": "llm_serving"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01934",
+        "2611.01970",
+        "2611.02008",
+        "2611.09982"
+      ],
+      "topic_id": "mllm_reasoning"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01669",
+        "2611.01704",
+        "2611.01707",
+        "2611.01864"
+      ],
+      "topic_id": "quant_pruning"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01409",
+        "2611.01733",
+        "2611.01836",
+        "2611.02286"
+      ],
+      "topic_id": "rag"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01568",
+        "2611.01817",
+        "2611.03726",
+        "2611.03727"
+      ],
+      "topic_id": "recsys"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01558",
+        "2611.01573",
+        "2611.02096",
+        "2611.02211"
+      ],
+      "topic_id": "remote_sensing"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2611.01617",
+        "2611.01715",
+        "2611.01735",
+        "2611.02230"
+      ],
+      "topic_id": "spec_kv_cache"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01676",
+        "2611.02026",
+        "2611.02306"
+      ],
+      "topic_id": "3d_vlms"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01383",
+        "2611.01643",
+        "2611.01878"
+      ],
+      "topic_id": "agentic_rl"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01566",
+        "2611.01620",
+        "2611.02162"
+      ],
+      "topic_id": "ai_oversight"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01474",
+        "2611.01851",
+        "2611.02011"
+      ],
+      "topic_id": "clinical_llm"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.02017",
+        "2611.02074",
+        "2611.02207"
+      ],
+      "topic_id": "coding_agents"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01537",
+        "2611.01675",
+        "2611.03729"
+      ],
+      "topic_id": "comp_imaging"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01376",
+        "2611.01952",
+        "2611.02251"
+      ],
+      "topic_id": "continual_ml"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01645",
+        "2611.01960",
+        "2611.02203"
+      ],
+      "topic_id": "depth_flow_track"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01559",
+        "2611.01562",
+        "2611.02170"
+      ],
+      "topic_id": "diffusion_theory"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01868",
+        "2611.01929",
+        "2611.02174"
+      ],
+      "topic_id": "dl_optimization"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01621",
+        "2611.01799",
+        "2611.02091"
+      ],
+      "topic_id": "finance_ai"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01612",
+        "2611.01825",
+        "2611.01914"
+      ],
+      "topic_id": "neuro_symbolic"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01466",
+        "2611.01709",
+        "2611.02255"
+      ],
+      "topic_id": "noisy_longtail"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01942",
+        "2611.02160",
+        "2611.02177"
+      ],
+      "topic_id": "offline_rl"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01500",
+        "2611.01649",
+        "2611.01666"
+      ],
+      "topic_id": "rl_theory"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01966",
+        "2611.02248",
+        "2611.03725"
+      ],
+      "topic_id": "se_testing_ai"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01447",
+        "2611.01615",
+        "2611.02188"
+      ],
+      "topic_id": "tabular_ml"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01483",
+        "2611.01609",
+        "2611.02140"
+      ],
+      "topic_id": "tactile_force"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01372",
+        "2611.01648",
+        "2611.01858"
+      ],
+      "topic_id": "video_gen"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01396",
+        "2611.02245",
+        "2611.18680"
+      ],
+      "topic_id": "vision_ssl"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01560",
+        "2611.01713",
+        "2611.02101"
+      ],
+      "topic_id": "vla_robotics"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01603",
+        "2611.01614",
+        "2611.03738"
+      ],
+      "topic_id": "weather_climate"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2611.01463",
+        "2611.01563",
+        "2611.01840"
+      ],
+      "topic_id": "workflow_agents"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01539",
+        "2611.01943"
+      ],
+      "topic_id": "affective_ai"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01613",
+        "2611.01647"
+      ],
+      "topic_id": "ai_fairness"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01867",
+        "2611.02267"
+      ],
+      "topic_id": "bandits_online"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01849",
+        "2611.09980"
+      ],
+      "topic_id": "bayesian_mcmc"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01984",
+        "2611.02086"
+      ],
+      "topic_id": "blackbox_opt"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01710",
+        "2611.02134"
+      ],
+      "topic_id": "content_mod"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.02107",
+        "2611.02123"
+      ],
+      "topic_id": "cybersecurity_ai"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01783",
+        "2611.01990"
+      ],
+      "topic_id": "deepfake_detect"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01517",
+        "2611.01635"
+      ],
+      "topic_id": "doc_ocr"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.02277",
+        "2611.03731"
+      ],
+      "topic_id": "drug_molecules"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.02275",
+        "2611.05418"
+      ],
+      "topic_id": "genomics_bio"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01530",
+        "2611.01932"
+      ],
+      "topic_id": "geometric_ot"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01473",
+        "2611.01753"
+      ],
+      "topic_id": "gnns"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01581",
+        "2611.02181"
+      ],
+      "topic_id": "hri_assistive"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01605",
+        "2611.01696"
+      ],
+      "topic_id": "image_gen"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01778",
+        "2611.01954"
+      ],
+      "topic_id": "llm_dialogue"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.02258",
+        "2611.02273"
+      ],
+      "topic_id": "llm_factuality"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01429",
+        "2611.01472"
+      ],
+      "topic_id": "long_context"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01659",
+        "2611.02171"
+      ],
+      "topic_id": "manipulation"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.02028",
+        "2611.02186"
+      ],
+      "topic_id": "math_proving"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01467",
+        "2611.02053"
+      ],
+      "topic_id": "mllm_grounding"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.02073",
+        "2611.02236"
+      ],
+      "topic_id": "model_based_rl"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01728",
+        "2611.02269"
+      ],
+      "topic_id": "multi_agent_llm"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01907",
+        "2611.02189"
+      ],
+      "topic_id": "online_rl"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.02033",
+        "2611.02049"
+      ],
+      "topic_id": "physics_astro"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.02055",
+        "2611.02218"
+      ],
+      "topic_id": "safe_rl"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.02129",
+        "2611.02132"
+      ],
+      "topic_id": "structured_nlp"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01427",
+        "2611.02030"
+      ],
+      "topic_id": "text_watermark"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01918",
+        "2611.03737"
+      ],
+      "topic_id": "traffic_mobility"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01655",
+        "2611.01661"
+      ],
+      "topic_id": "ts_anomaly"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01578",
+        "2611.01791"
+      ],
+      "topic_id": "video_enhance"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2611.01992",
+        "2611.02003"
+      ],
+      "topic_id": "vision_tta"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01682"
+      ],
+      "topic_id": "3d_lidar_occ"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.02254"
+      ],
+      "topic_id": "causal_inference"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01692"
+      ],
+      "topic_id": "code_gen"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01846"
+      ],
+      "topic_id": "fast_diffusion"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.02102"
+      ],
+      "topic_id": "gui_agents"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01705"
+      ],
+      "topic_id": "human_avatars"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01748"
+      ],
+      "topic_id": "humanoid_loco"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.02284"
+      ],
+      "topic_id": "mllm_efficiency"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01519"
+      ],
+      "topic_id": "model_editing"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01754"
+      ],
+      "topic_id": "multi_agent_rl"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01607"
+      ],
+      "topic_id": "multimodal_fusion"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.02237"
+      ],
+      "topic_id": "neural_search"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01415"
+      ],
+      "topic_id": "peft_adaptation"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01411"
+      ],
+      "topic_id": "privacy_dp"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01908"
+      ],
+      "topic_id": "protein_design"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01594"
+      ],
+      "topic_id": "repr_meta_ssl"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01491"
+      ],
+      "topic_id": "robot_slam"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.02056"
+      ],
+      "topic_id": "scene_graphs"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01525"
+      ],
+      "topic_id": "scholarly_ai"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01551"
+      ],
+      "topic_id": "segmentation"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.12922"
+      ],
+      "topic_id": "social_networks"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01639"
+      ],
+      "topic_id": "speech_llms"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.03735"
+      ],
+      "topic_id": "spiking_snn"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01425"
+      ],
+      "topic_id": "ts_forecasting"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2611.01438"
+      ],
+      "topic_id": "video_llms"
+    }
+  ]
+}

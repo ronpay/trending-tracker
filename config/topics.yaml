@@ -1,0 +1,997 @@
+# Predefined AI research topic taxonomy (<255 choices) for the OpenAI Decisions API
+# (gpt-6-luna, question type: choice).
+#
+# The rendered guidelines and topic catalog are sent in the developer message with an
+# explicit prompt-cache breakpoint so every paper after the first pays the cached-input
+# rate (1/10th normal input price). Concise semantic topic IDs keep both uncached choice
+# tokens and cached catalog tokens compact for fast, low-cost daily runs.
+
+model: gpt-6-luna
+max_workers: 12          # parallel Decisions API workers (smooth under 2M TPM)
+batch_size: 20           # papers packed per Decisions request (amortizes cached prefix)
+min_confidence: 0.0      # optional confidence floor; below this becomes an outlier
+other_topic_id: other_ai
+include_choice_descriptions: false
+
+question: >-
+  Select the single predefined AI research topic ID from the catalog that best matches
+  this paper's primary contribution.
+
+instructions: |
+  Classify each arXiv AI paper (cs.CV, cs.AI, cs.LG, cs.CL, cs.RO) into ONE topic ID by
+  its PRIMARY contribution (what it builds, trains, proves, evaluates, or analyzes — not
+  incidental tools or baselines). Use `other_ai` ONLY if no specific topic fits.
+
+  Disambiguation:
+  - Code: single-turn code LLMs -> `code_gen`; autonomous repo/SWE agents -> `coding_agents`;
+    static/dynamic analysis, fuzzing, testing -> `se_testing_ai`.
+  - LLM tuning/RL: general RLHF/DPO/SFT -> `llm_alignment`; RL/search for math/logic/CoT or
+    test-time compute -> `llm_reasoning`; formal Lean/Isabelle proofs or Olympiad math ->
+    `math_proving`; multi-turn tool/env agent RL -> `agentic_rl`.
+  - Video/world models: action-conditioned simulators or neural world models -> `world_models`;
+    generic video generation -> `video_gen`; classic model-based RL -> `model_based_rl`.
+  - Robotics: VLM/LLM robot policies -> `vla_robotics`; imitation/diffusion policy/teleop/human
+    video transfer -> `imitation_teleop`; grasping/dexterous hands -> `manipulation`; tactile/force
+    -> `tactile_force`; humanoid/legged locomotion -> `humanoid_loco`; navigation -> `embodied_nav`.
+  - Science/medical: papers applying standard AI primarily to a medical/scientific problem go to
+    the domain topic (radiology/CT/MRI -> `med_imaging`; pathology/microscopy/surgery ->
+    `pathology_surg`; clinical LLMs/EHR -> `clinical_llm`; EEG/BCI/wearables -> `eeg_biosignals`).
+  - 3D: 3DGS/NeRF NVS -> `gaussian_splat`; SfM/pose/feed-forward 3D/visual SLAM -> `3d_recon_slam`;
+    3D detection/occupancy/LiDAR -> `3d_lidar_occ`; 3D/4D asset generation -> `3d_asset_gen`;
+    3D MLLMs/spatial QA -> `3d_vlms`.
+  - Interpretability/safety: circuits/SAEs/steering -> `mech_interp`; saliency/SHAP/concepts ->
+    `xai_attribution`; LLM jailbreaks/red-teaming -> `llm_jailbreaks`; agent prompt injection/sandboxing
+    -> `agent_safety`; perturbations/backdoors/certs -> `adv_robustness`; oversight/deception/control ->
+    `ai_oversight`.
+
+topics:
+  # ── 1. LLMs & Reasoning (16) ──────────────────────────────────────────────
+  - id: llm_reasoning
+    name: LLM Reasoning & Test-Time Scaling
+    area: LLMs & Reasoning
+    summary: Chain-of-thought reasoning, reinforcement learning with verifiable rewards, search, process reward models, and test-time compute scaling in language models.
+    scope: CoT, RLVR, GRPO, tree search, PRMs, self-correction, test-time compute.
+
+  - id: llm_alignment
+    name: LLM Post-Training & Preference Alignment
+    area: LLMs & Reasoning
+    summary: RLHF, DPO, reward modeling, instruction tuning, and preference optimization methods that shape general language model behavior.
+    scope: RLHF, DPO, reward models, SFT, instruction tuning, preference alignment.
+
+  - id: llm_pretraining
+    name: LLM Pretraining, Data & Scaling Laws
+    area: LLMs & Reasoning
+    summary: Pretraining recipes, scaling laws, corpus curation, data mixing, tokenization, and curriculum strategies for large language models.
+    scope: Scaling laws, pretraining stability, data mixing, tokenizers, mid-training.
+
+  - id: long_context
+    name: Long-Context & Sequence Architectures
+    area: LLMs & Reasoning
+    summary: State-space models, linear and sparse attention, positional extrapolation, and sequence architectures built for ultra-long context modeling.
+    scope: Mamba, RWKV, linear/sparse attention, RoPE extension, long-context LMs.
+
+  - id: diffusion_llms
+    name: Diffusion & Non-Autoregressive LLMs
+    area: LLMs & Reasoning
+    summary: Discrete diffusion, masked diffusion, block-diffusion, and parallel non-autoregressive approaches to large language modeling.
+    scope: Masked/block diffusion LMs, discrete text flows, parallel non-AR decoding.
+
+  - id: rag
+    name: RAG & Knowledge-Grounded LLMs
+    area: LLMs & Reasoning
+    summary: Retrieval-augmented generation, graph and hybrid RAG, citation grounding, and balancing parametric memory with external knowledge.
+    scope: RAG, GraphRAG, adaptive retrieval, citation grounding, context reranking.
+
+  - id: llm_factuality
+    name: Hallucination, Factuality & Calibration
+    area: LLMs & Reasoning
+    summary: Detecting and mitigating hallucinations, factual verification, selective abstention, and confidence calibration in language models.
+    scope: Hallucination detection, faithfulness, semantic entropy, LLM calibration.
+
+  - id: model_editing
+    name: Model Editing, Merging & Unlearning
+    area: LLMs & Reasoning
+    summary: Updating factual knowledge in model weights, merging fine-tuned checkpoints, and selectively removing data or capabilities via machine unlearning.
+    scope: Weight editing, model merging, task arithmetic, machine unlearning.
+
+  - id: math_proving
+    name: Math Reasoning & Formal Theorem Proving
+    area: LLMs & Reasoning
+    summary: Automated theorem proving in Lean or Isabelle, autoformalization, and competition-level mathematical problem solving with AI.
+    scope: Lean/Isabelle theorem proving, autoformalization, Olympiad math solvers.
+
+  - id: code_gen
+    name: Code Generation & Program Synthesis
+    area: LLMs & Reasoning
+    summary: Code language models, program synthesis, code translation, unit-test generation, and coding capability evaluation.
+    scope: Code LLMs, program synthesis, transpilation, single-turn coding eval.
+
+  - id: synthetic_data
+    name: Synthetic Data & Knowledge Distillation
+    area: LLMs & Reasoning
+    summary: Generating synthetic training datasets, self-play corpora, and teacher-student distillation methods for language and foundation models.
+    scope: Synthetic corpora, self-play data, reasoning/model distillation.
+
+  - id: llm_eval
+    name: LLM Benchmarks & LLM-as-a-Judge
+    area: LLMs & Reasoning
+    summary: Evaluation methodology, rubric design, LLM-as-a-judge reliability, contamination detection, and broad capability benchmarking.
+    scope: LLM-as-a-judge, text LLM benchmarks, arena ranking, contamination audits.
+
+  - id: llm_dialogue
+    name: LLM Personalization, Personas & Dialogue
+    area: LLMs & Reasoning
+    summary: Personalized language models, persona consistency, role-playing, user preference modeling, and multi-turn conversational dialogue.
+    scope: Personalized LLMs, role-play, persona consistency, conversational dialogue.
+
+  - id: peft_adaptation
+    name: Parameter-Efficient & Continual Adaptation
+    area: LLMs & Reasoning
+    summary: Low-rank adaptation (LoRA), adapters, prompt tuning, and continual fine-tuning methods for specializing pretrained foundation models.
+    scope: LoRA, adapters, prompt tuning, continual/domain adaptation of LLMs.
+
+  - id: multilingual_nlp
+    name: Multilingual & Low-Resource NLP
+    area: LLMs & Reasoning
+    summary: Cross-lingual transfer, neural machine translation, low-resource languages, and cultural or linguistic adaptation of NLP models.
+    scope: Machine translation, cross-lingual LLMs, low-resource/dialect NLP.
+
+  - id: structured_nlp
+    name: Structured NLP, Text-to-SQL & Parsing
+    area: LLMs & Reasoning
+    summary: Information extraction, semantic and syntactic parsing, text-to-SQL, table reasoning, and structured text analysis.
+    scope: IE, NER, parsing, summarization, text-to-SQL, structured table QA.
+
+  # ── 2. AI Agents (11) ─────────────────────────────────────────────────────
+  - id: agent_planning
+    name: Agent Planning, Reasoning & Tool Use
+    area: AI Agents
+    summary: General LLM agent architectures covering task decomposition, tool and API invocation, MCP orchestration, and iterative self-reflection.
+    scope: Function calling, tool use, MCP, ReAct/hierarchical planning, reflection.
+
+  - id: coding_agents
+    name: Software Engineering & Coding Agents
+    area: AI Agents
+    summary: Autonomous multi-step agents that navigate repositories, resolve issues, edit codebases, run tests, and repair software end to end.
+    scope: SWE-bench agents, repo navigation, autonomous debugging, patch repair.
+
+  - id: gui_agents
+    name: GUI, Web & Computer-Use Agents
+    area: AI Agents
+    summary: Browser, desktop, and mobile agents that perceive screens or DOM trees and execute multi-step graphical user interface actions.
+    scope: OSWorld/WebArena, GUI grounding, browser/desktop/mobile computer use.
+
+  - id: agent_memory
+    name: Agent Memory & Context Management
+    area: AI Agents
+    summary: Episodic, semantic, and procedural memory architectures, skill libraries, and long-horizon context management for autonomous agents.
+    scope: Persistent agent memory, context compaction, skill libraries, state tracking.
+
+  - id: agentic_rl
+    name: Agentic RL & Interactive Post-Training
+    area: AI Agents
+    summary: Multi-turn reinforcement learning, trajectory synthesis, and environment-grounded post-training for tool-using and interactive agents.
+    scope: Multi-turn RL for tool/search/web/coding agents, trajectory optimization.
+
+  - id: multi_agent_llm
+    name: Multi-Agent LLM Systems & Coordination
+    area: AI Agents
+    summary: Multi-agent orchestration, debate, communication protocols, division of labor, and emergent collective behavior in LLM agent teams.
+    scope: LLM agent teams, debate, orchestration graphs, emergent agent societies.
+
+  - id: research_agents
+    name: Deep Research & AI Scientist Agents
+    area: AI Agents
+    summary: Autonomous research agents for deep web synthesis, hypothesis generation, automated ML experimentation, and scientific discovery workflows.
+    scope: Deep-research agents, AI scientist loops, autonomous ML/lab experimentation.
+
+  - id: agent_safety
+    name: Agent Safety, Security & Prompt Injection
+    area: AI Agents
+    summary: Defending autonomous agents against indirect prompt injection, tool hijacking, privilege escalation, and unsafe real-world actions.
+    scope: Indirect prompt injection, tool hijacking, sandboxing, agent guardrails.
+
+  - id: agent_eval
+    name: Agent Benchmarks & Interactive Sandboxes
+    area: AI Agents
+    summary: Evaluation suites, realistic interactive environments, and verification harnesses measuring long-horizon agent reliability.
+    scope: End-to-end agent benchmarks, interactive sandboxes, trajectory verifiers.
+
+  - id: game_agents
+    name: Strategic, Negotiation & Game Agents
+    area: AI Agents
+    summary: AI agents for strategic games, multi-party negotiation, auctions, mechanism design, and game-theoretic decision making.
+    scope: Strategic game LLM agents, diplomacy, negotiation, auctions, bargaining.
+
+  - id: workflow_agents
+    name: Workflow, Ops & Enterprise Agents
+    area: AI Agents
+    summary: Applied autonomous agents for DevOps, AIOps, database administration, customer operations, and structured enterprise workflows.
+    scope: AIOps, DevOps/DBA agents, enterprise ERP/CRM workflow automation.
+
+  # ── 3. Multimodal & Vision-Language (12) ──────────────────────────────────
+  - id: mllm_arch
+    name: MLLM Architectures & Visual Tokenization
+    area: Multimodal & Vision-Language
+    summary: Vision encoders, multimodal connectors, visual tokenizers, resolution scaling, and pretraining or instruction tuning of MLLMs.
+    scope: VLM/MLLM backbones, visual projectors, native-res ViTs, visual SFT.
+
+  - id: unified_mllm
+    name: Unified Understanding & Generation MLLMs
+    area: Multimodal & Vision-Language
+    summary: Single foundation backbones that jointly perform multimodal comprehension and native image, video, or audio generation.
+    scope: Omni/any-to-any models, unified understanding+generation, interleaved gen.
+
+  - id: mllm_reasoning
+    name: Multimodal Reasoning & Visual CoT
+    area: Multimodal & Vision-Language
+    summary: Visual chain-of-thought, thinking with images, diagram and spatial reasoning, and RL post-training for multimodal LLMs.
+    scope: Visual CoT, thinking with images, multimodal RLVR, diagram reasoning.
+
+  - id: video_llms
+    name: Video LLMs & Long-Video Understanding
+    area: Multimodal & Vision-Language
+    summary: Multimodal language models for video QA, streaming online video comprehension, temporal grounding, and dense video captioning.
+    scope: Long/streaming video MLLMs, temporal grounding, video QA/captioning.
+
+  - id: doc_ocr
+    name: Document Intelligence, OCR & Chart AI
+    area: Multimodal & Vision-Language
+    summary: Visual document parsing, OCR, PDF and layout understanding, chart and infographic QA, and multimodal document retrieval.
+    scope: OCR/PDF parsing, layout/table/chart QA, ColPali visual doc retrieval.
+
+  - id: mllm_efficiency
+    name: MLLM Efficiency & Visual Token Pruning
+    area: Multimodal & Vision-Language
+    summary: Compressing, merging, or pruning visual tokens and dynamically routing resolution to accelerate multimodal LLM inference.
+    scope: Visual token pruning/merging, MLLM KV compression, fast VLM inference.
+
+  - id: mllm_grounding
+    name: MLLM Grounding, Hallucination & Eval
+    area: Multimodal & Vision-Language
+    summary: Mitigating visual hallucinations, fine-grained region grounding, multimodal alignment, and diagnostic benchmarks for MLLMs.
+    scope: VLM hallucination, region referring/grounding, MLLM alignment/benchmarks.
+
+  - id: clip_vlms
+    name: CLIP, Contrastive & Open-Vocab VLMs
+    area: Multimodal & Vision-Language
+    summary: Dual-encoder vision-language pretraining, zero-shot transfer, prompt tuning, compositional alignment, and open-vocabulary recognition.
+    scope: CLIP/SigLIP, zero-shot transfer, VLM prompt tuning, image-text retrieval.
+
+  - id: multimodal_fusion
+    name: Multimodal Fusion & Missing Modalities
+    area: Multimodal & Vision-Language
+    summary: Cross-modal representation alignment, robust fusion across heterogeneous sensors, and handling missing or noisy modalities.
+    scope: Modality imbalance, missing-modality robustness, cross-modal alignment.
+
+  - id: 3d_vlms
+    name: 3D Vision-Language & Spatial Reasoning
+    area: Multimodal & Vision-Language
+    summary: 3D and point-cloud multimodal LLMs, 3D scene grounding, mental rotation, and spatial intelligence in 3D environments.
+    scope: 3D MLLMs, 3D visual QA, point-cloud language grounding, spatial intelligence.
+
+  - id: egocentric_video
+    name: Egocentric Vision & Action Understanding
+    area: Multimodal & Vision-Language
+    summary: First-person video perception, human-object interaction, action recognition and anticipation, and procedural video understanding.
+    scope: Ego4D, first-person video, HOI, action recognition/anticipation.
+
+  - id: audio_visual
+    name: Audio-Visual & Omni-Modal Learning
+    area: Multimodal & Vision-Language
+    summary: Joint audio-visual-text perception, sound-source localization, audio-visual segmentation, and omni-modal understanding.
+    scope: Audio-visual QA/segmentation, sound localization, tri-modal perception.
+
+  # ── 4. Generative Media & World Models (12) ───────────────────────────────
+  - id: world_models
+    name: World Models & Interactive Simulators
+    area: Generative Media & World Models
+    summary: Action-conditioned dynamics models, interactive video simulators, JEPA-style latent world models, and neural environment simulation.
+    scope: Action-conditioned video/game/robot simulators, JEPA/latent world models.
+
+  - id: diffusion_theory
+    name: Diffusion & Flow Matching Foundations
+    area: Generative Media & World Models
+    summary: Algorithmic and theoretical advances in score-based diffusion, flow matching, rectified flows, guidance, and sampling dynamics.
+    scope: Score/flow matching theory, CFG guidance, SDE/ODE samplers, discrete flows.
+
+  - id: image_gen
+    name: Text-to-Image & Controllable Synthesis
+    area: Generative Media & World Models
+    summary: Text-to-image architectures, subject personalization, layout and pose conditioning, and preference alignment for image synthesis.
+    scope: T2I DiTs, ControlNet/subject conditioning, compositional/RLHF image gen.
+
+  - id: image_edit
+    name: Image Editing, Inpainting & Relighting
+    area: Generative Media & World Models
+    summary: Instruction-driven image editing, object insertion and removal, neural relighting, virtual try-on, and fine-grained appearance transfer.
+    scope: Instruction image editing, inpainting, relighting, virtual try-on.
+
+  - id: video_gen
+    name: Video Generation & Motion Control
+    area: Generative Media & World Models
+    summary: Text-to-video and image-to-video synthesis, camera trajectory control, long-horizon consistency, and physics-plausible video generation.
+    scope: T2V/I2V DiTs, camera/motion control, long video gen, video RL alignment.
+
+  - id: video_edit
+    name: Video Editing, Style & Motion Transfer
+    area: Generative Media & World Models
+    summary: Instruction-based video editing, video-to-video translation, motion retargeting, object swap, and character animation in video.
+    scope: Video editing, V2V translation, motion transfer, character animation.
+
+  - id: 3d_asset_gen
+    name: 3D & 4D Asset & Scene Generation
+    area: Generative Media & World Models
+    summary: Generating textured 3D meshes, articulated objects, procedural scenes, and dynamic 4D assets from text, images, or video.
+    scope: Text/image-to-3D meshes, PBR materials, articulated 3D, 4D asset gen.
+
+  - id: human_avatars
+    name: Digital Humans, Avatars & Motion Gen
+    area: Generative Media & World Models
+    summary: Animatable 3D/2D human avatars, audio-driven talking heads, facial expression synthesis, and text-to-human-motion generation.
+    scope: 3D/2D avatars, talking heads, facial animation, skeletal motion generation.
+
+  - id: fast_diffusion
+    name: Fast Generative Sampling & Distillation
+    area: Generative Media & World Models
+    summary: Few-step consistency and flow distillation, feature caching, sparse attention, and quantization accelerating media generation.
+    scope: Step/consistency distillation, DiT caching/quantization, real-time video gen.
+
+  - id: deepfake_detect
+    name: Deepfake Detection & Media Watermarking
+    area: Generative Media & World Models
+    summary: Detecting AI-generated images, video, and audio, forensic attribution, invisible generative watermarks, and media provenance.
+    scope: Deepfake/synthetic media detection, image/video/audio watermarks, forensics.
+
+  - id: ar_visual_gen
+    name: Autoregressive & Masked Visual Gen
+    area: Generative Media & World Models
+    summary: Next-token, next-scale, and masked visual generation models along with discrete visual tokenizers and codebooks.
+    scope: VAR/MAR visual gen, VQ-VAE/FSQ tokenizers, discrete autoregressive vision.
+
+  - id: design_svg_gen
+    name: Graphic Design, SVG, UI & Layout Gen
+    area: Generative Media & World Models
+    summary: Generating vector graphics (SVG), graphic layouts, posters, slides, typography, UI mockups, and parametric sketches.
+    scope: SVG/vector gen, poster/slide layouts, text rendering, sketch/UI synthesis.
+
+  # ── 5. Computer Vision & 3D Geometry (16) ─────────────────────────────────
+  - id: gaussian_splat
+    name: 3D/4D Gaussian Splatting & Neural Render
+    area: Computer Vision & 3D Geometry
+    summary: Novel-view synthesis, dynamic 4D Gaussian splatting, inverse rendering, relighting, and compressed neural scene representations.
+    scope: 3DGS/4DGS, NeRF, sparse-view NVS, inverse rendering, splat compression.
+
+  - id: 3d_recon_slam
+    name: 3D Reconstruction, SfM & Visual SLAM
+    area: Computer Vision & 3D Geometry
+    summary: Feed-forward 3D geometry models, structure-from-motion, multi-view stereo, camera pose estimation, and dense visual SLAM.
+    scope: DUSt3R/VGGT 3D foundation models, SfM, MVS, camera pose, visual SLAM.
+
+  - id: depth_flow_track
+    name: Depth, Optical Flow & Point Tracking
+    area: Computer Vision & 3D Geometry
+    summary: Monocular and metric depth estimation, optical flow, dense pixel correspondence, and long-term 2D or 3D point tracking.
+    scope: Monocular/stereo depth, optical/scene flow, correspondence, point tracking.
+
+  - id: object_detect
+    name: Object Detection & Multi-Object Tracking
+    area: Computer Vision & 3D Geometry
+    summary: 2D object detection, open-vocabulary and small-target detection, camouflaged detection, and multi-object tracking across frames.
+    scope: DETR/YOLO, small/infrared/camouflaged detection, MOT, visual tracking.
+
+  - id: segmentation
+    name: Image & Video Segmentation (SAM & Dense)
+    area: Computer Vision & 3D Geometry
+    summary: Semantic, instance, panoptic, referring, and promptable segmentation across images and video sequences.
+    scope: SAM/SAM2, semantic/instance/panoptic/referring/video segmentation, matting.
+
+  - id: 3d_lidar_occ
+    name: 3D Detection, Occupancy & Point Clouds
+    area: Computer Vision & 3D Geometry
+    summary: 3D object detection, 3D semantic occupancy prediction, LiDAR-camera-radar fusion, and point-cloud representation learning.
+    scope: BEV/3D detection, 3D occupancy, LiDAR/radar fusion, point-cloud vision.
+
+  - id: image_restore
+    name: Image Restoration, Super-Res & Denoising
+    area: Computer Vision & 3D Geometry
+    summary: Super-resolution, denoising, deblurring, dehazing, deraining, low-light enhancement, and all-in-one image restoration.
+    scope: Super-resolution, denoising, deblurring, dehazing, low-light/underwater.
+
+  - id: comp_imaging
+    name: Computational Imaging & Neural Codecs
+    area: Computer Vision & 3D Geometry
+    summary: Learned image and video compression, event-camera vision, hyperspectral and HDR imaging, and optics-guided inverse reconstruction.
+    scope: Neural image/video codecs, event cameras, hyperspectral/HDR/optics imaging.
+
+  - id: vision_ssl
+    name: Self-Supervised & Foundation Vision
+    area: Computer Vision & 3D Geometry
+    summary: Self-supervised visual pretraining, vision transformer and hybrid architectures, and general-purpose visual representation learning.
+    scope: DINO/MAE/I-JEPA pretraining, ViT/CNN/Mamba vision backbones, transfer.
+
+  - id: visual_anomaly
+    name: Visual Anomaly Detection & Inspection
+    area: Computer Vision & 3D Geometry
+    summary: Zero-shot and few-shot visual anomaly localization, industrial defect inspection, and visual out-of-distribution detection.
+    scope: Industrial/surface defect inspection, visual anomaly/OOD localization.
+
+  - id: remote_sensing
+    name: Remote Sensing & Geospatial Vision
+    area: Computer Vision & 3D Geometry
+    summary: Earth observation from satellite, aerial, SAR, and UAV imagery including change detection, geo-localization, and geospatial VLMs.
+    scope: Satellite/aerial/SAR vision, cross-view geo-localization, change detection.
+
+  - id: pose_face_reid
+    name: Human Pose, Face, Gaze & Re-ID
+    area: Computer Vision & 3D Geometry
+    summary: 2D and 3D human body and hand pose recovery, person and gait re-identification, gaze estimation, and facial analysis.
+    scope: 3D body/hand pose, SMPL mesh, person/gait Re-ID, face/gaze analysis.
+
+  - id: vision_tta
+    name: Visual Domain & Test-Time Adaptation
+    area: Computer Vision & 3D Geometry
+    summary: Unsupervised domain adaptation, domain generalization, source-free adaptation, and continual test-time adaptation for vision.
+    scope: UDA, domain generalization, test-time adaptation under visual shift.
+
+  - id: edge_vision
+    name: Lightweight & Edge Computer Vision
+    area: Computer Vision & 3D Geometry
+    summary: Compact and real-time vision backbones, token merging for ViTs, and hardware-friendly architectures for mobile or embedded CV.
+    scope: Mobile/edge vision backbones, ViT acceleration, real-time embedded CV.
+
+  - id: video_enhance
+    name: Low-Level Video Enhancement & Interp
+    area: Computer Vision & 3D Geometry
+    summary: Video super-resolution, frame interpolation, video deblurring, stabilization, matting, and perceptual video quality assessment.
+    scope: Frame interpolation, VSR, video denoising/stabilization, IQA/VQA metrics.
+
+  - id: scene_graphs
+    name: Scene Graphs, Affordances & Parsing
+    area: Computer Vision & 3D Geometry
+    summary: 2D and 3D scene graph generation, visual affordance prediction, object-centric slots, and structured relational visual parsing.
+    scope: 2D/3D scene graphs, object-centric slots, visual affordances, part parsing.
+
+  # ── 6. Robotics & Embodied AI (12) ────────────────────────────────────────
+  - id: vla_robotics
+    name: Vision-Language-Action (VLA) Robotics
+    area: Robotics & Embodied AI
+    summary: Generalist robot foundation policies built on vision-language backbones mapping observations and instructions directly to actions.
+    scope: VLA policies, action chunking/tokenization, cross-embodiment robot FMs.
+
+  - id: manipulation
+    name: Robotic Manipulation & Dexterous Grasp
+    area: Robotics & Embodied AI
+    summary: Dexterous hand control, bimanual and mobile manipulation, deformable-object handling, and contact-rich robotic grasping.
+    scope: Grasping, dexterous hands, bimanual/deformable/contact-rich manipulation.
+
+  - id: imitation_teleop
+    name: Imitation Learning, Teleop & Human Video
+    area: Robotics & Embodied AI
+    summary: Diffusion and flow policies, behavioral cloning, teleoperation systems, and transferring manipulation skills from human videos.
+    scope: Diffusion/flow policies, behavioral cloning, teleop, human-to-robot video.
+
+  - id: humanoid_loco
+    name: Humanoid & Legged Whole-Body Control
+    area: Robotics & Embodied AI
+    summary: Bipedal, humanoid, and quadruped locomotion, whole-body loco-manipulation, agile parkour, and dynamic balance recovery.
+    scope: Humanoid/quadruped locomotion, whole-body control, balance/parkour.
+
+  - id: embodied_nav
+    name: Embodied & Vision-Language Navigation
+    area: Robotics & Embodied AI
+    summary: Visual and vision-language navigation, object-goal search, active exploration, and mobile-robot semantic pathfinding.
+    scope: VLN, object-goal navigation, active exploration, embodied semantic search.
+
+  - id: auto_driving
+    name: Autonomous Driving & Motion Planning
+    area: Robotics & Embodied AI
+    summary: End-to-end autonomous driving policies, trajectory prediction, V2X perception, closed-loop traffic simulation, and road safety.
+    scope: E2E driving policies/VLAs, motion forecasting, V2X, traffic simulation.
+
+  - id: uav_field_robot
+    name: Aerial (UAV), Swarm & Field Robotics
+    area: Robotics & Embodied AI
+    summary: Autonomous quadrotors and UAVs, GNSS-denied flight, multi-robot swarm coordination, and underwater or agricultural field robots.
+    scope: Drones/UAVs, agile flight, multi-robot swarms, marine/agricultural robots.
+
+  - id: sim2real
+    name: Sim-to-Real Transfer & Robot Simulators
+    area: Robotics & Embodied AI
+    summary: Real-to-sim-to-real pipelines, differentiable physics simulation, dynamics randomization, and digital twins for robot training.
+    scope: Real2Sim2Real, differentiable physics sims, domain randomization, digital twins.
+
+  - id: tactile_force
+    name: Tactile Sensing & Force Control
+    area: Robotics & Embodied AI
+    summary: Visuotactile sensors, force and impedance control, compliant contact estimation, and multimodal tactile-visual manipulation.
+    scope: GelSight/visuotactile sensors, force/impedance control, slip estimation.
+
+  - id: motion_planning
+    name: Motion Planning, MPC & Optimal Control
+    area: Robotics & Embodied AI
+    summary: Trajectory optimization, sampling-based motion planning, model predictive control, control barrier functions, and collision avoidance.
+    scope: Trajectory planning, MPC, control barrier functions, collision avoidance.
+
+  - id: robot_slam
+    name: Robotic SLAM, Mapping & Calibration
+    area: Robotics & Embodied AI
+    summary: Metric and semantic robotic mapping, LiDAR-inertial-visual odometry, active SLAM, place recognition, and sensor calibration.
+    scope: LIO/VIO, active SLAM, semantic robot maps, place recognition, calibration.
+
+  - id: hri_assistive
+    name: Human-Robot Interaction & Assistive Rob
+    area: Robotics & Embodied AI
+    summary: Safe collaborative robots, shared autonomy, wearable exoskeletons, surgical and rehabilitation robots, and intent-aware HRI.
+    scope: Shared autonomy, cobot safety, exoskeletons, rehab/surgical/social HRI.
+
+  # ── 7. Reinforcement Learning & Sequential Decisions (9) ──────────────────
+  - id: online_rl
+    name: Deep RL Algorithms & Exploration
+    area: Reinforcement Learning
+    summary: Policy gradient, actor-critic, value-based deep RL, exploration bonuses, and sample-efficient online reinforcement learning.
+    scope: PPO/SAC/Q-learning, exploration, RL representation learning, online RL.
+
+  - id: offline_rl
+    name: Offline RL & Preference-Based RL
+    area: Reinforcement Learning
+    summary: Learning control policies from static logged datasets, conservative value estimation, inverse RL, and preference-based RL.
+    scope: Offline/offline-to-online RL, inverse RL, reward/preference learning.
+
+  - id: multi_agent_rl
+    name: Multi-Agent RL & Equilibrium Learning
+    area: Reinforcement Learning
+    summary: Cooperative and competitive MARL, credit assignment, mean-field RL, opponent modeling, and Nash equilibrium computation.
+    scope: CTDE, decentralized MARL, mean-field RL, Nash equilibrium, stochastic games.
+
+  - id: safe_rl
+    name: Safe, Constrained & Risk-Sensitive RL
+    area: Reinforcement Learning
+    summary: Constrained MDPs, safety shields, formal policy verification, and risk-sensitive or distributional reinforcement learning.
+    scope: CMDPs, safety shields, formal policy verification, CVaR/risk-averse RL.
+
+  - id: model_based_rl
+    name: Model-Based RL & Learned Planning
+    area: Reinforcement Learning
+    summary: Latent dynamics learning, Dyna/MuZero/Dreamer-style planning, learned tree search, and imagination-based policy optimization.
+    scope: Dyna/MuZero/Dreamer, learned MDP transitions, MCTS/rollout planning.
+
+  - id: bandits_online
+    name: Bandits, Active Learning & Online Algos
+    area: Reinforcement Learning
+    summary: Multi-armed, contextual, and dueling bandits, online convex optimization, regret guarantees, and sequential active querying.
+    scope: Bandits, online learning regret, active querying, sequential design.
+
+  - id: meta_hier_rl
+    name: Hierarchical, Goal-Conditioned & Meta-RL
+    area: Reinforcement Learning
+    summary: Unsupervised skill discovery, temporal abstractions, goal-conditioned RL, in-context RL, and rapid cross-task policy adaptation.
+    scope: HRL, options/skills, goal-conditioned RL, in-context and meta-RL.
+
+  - id: rl_theory
+    name: RL Theory & Sample Complexity
+    area: Reinforcement Learning
+    summary: Provable regret, PAC sample-complexity bounds, and statistical foundations for MDPs, POMDPs, and function-approximation RL.
+    scope: Theoretical RL, PAC/regret bounds, POMDPs, off-policy evaluation theory.
+
+  - id: neural_or
+    name: Neural Combinatorial Opt & OR
+    area: Reinforcement Learning
+    summary: Learning to solve routing, scheduling, mixed-integer programming, SAT, and combinatorial operations-research problems.
+    scope: Neural VRP/TSP, MIP branching, scheduling, combinatorial OR solvers.
+
+  # ── 8. ML Foundations, Optimization & Theory (13) ─────────────────────────
+  - id: dl_optimization
+    name: Optimization & Neural Training Dynamics
+    area: ML Foundations & Theory
+    summary: Deep learning optimizers, learning-rate schedules, loss landscapes, implicit bias, grokking, and gradient training dynamics.
+    scope: Muon/Adam/SGD optimizers, LR schedules, loss landscapes, grokking, dynamics.
+
+  - id: learning_theory
+    name: Statistical Learning & Generalization
+    area: ML Foundations & Theory
+    summary: Generalization bounds, PAC learning, high-dimensional statistics, kernel/NTK theory, and expressivity of neural networks.
+    scope: PAC bounds, high-dim statistics, NTK/kernels, transformer expressivity.
+
+  - id: conformal_uq
+    name: Uncertainty & Conformal Prediction
+    area: ML Foundations & Theory
+    summary: Conformal prediction, distribution-free coverage guarantees, calibration, selective prediction, and OOD uncertainty estimation.
+    scope: Conformal prediction, risk control, calibration, selective abstention, UQ.
+
+  - id: causal_inference
+    name: Causal Inference & Discovery
+    area: ML Foundations & Theory
+    summary: Causal structure discovery, counterfactual and treatment-effect estimation, instrumental variables, and causal representation learning.
+    scope: CATE/ITE, causal DAG discovery, counterfactuals, confounding, causal repr.
+
+  - id: bayesian_mcmc
+    name: Bayesian Inference, MCMC & Variational
+    area: ML Foundations & Theory
+    summary: Variational inference, MCMC and sequential Monte Carlo sampling, Gaussian processes, and probabilistic latent-variable models.
+    scope: Variational Bayes, MCMC/SMC/Langevin samplers, GPs, normalizing flows.
+
+  - id: blackbox_opt
+    name: Bayesian, Black-Box & Evolutionary Opt
+    area: ML Foundations & Theory
+    summary: Surrogate-assisted Bayesian optimization, hyperparameter tuning, neural architecture search, and evolutionary or zeroth-order search.
+    scope: Bayesian opt, evolutionary/zeroth-order search, HPO, AutoML, NAS.
+
+  - id: continual_ml
+    name: Continual Learning & Neural Plasticity
+    area: ML Foundations & Theory
+    summary: Preventing catastrophic forgetting, preserving neural plasticity, class- and task-incremental learning, and lifelong adaptation.
+    scope: Catastrophic forgetting, incremental/lifelong ML, neural plasticity loss.
+
+  - id: repr_meta_ssl
+    name: Representation, SSL & Meta-Learning
+    area: ML Foundations & Theory
+    summary: General self-supervised and contrastive learning theory, metric learning, domain-general representation geometry, and meta-learning.
+    scope: Contrastive/SSL theory, neural collapse, disentanglement, few-shot/meta-ML.
+
+  - id: federated_ml
+    name: Federated & Decentralized Learning
+    area: ML Foundations & Theory
+    summary: Cross-device and cross-silo federated optimization, non-IID heterogeneity, communication compression, and decentralized consensus ML.
+    scope: Federated learning, non-IID/personalized FL, Byzantine/decentralized SGD.
+
+  - id: noisy_longtail
+    name: Weak Supervision, Noisy Labels & Long-Tail
+    area: ML Foundations & Theory
+    summary: Learning from noisy, partial, or semi-supervised labels, class-imbalanced long-tail recognition, and label-noise robustness.
+    scope: Noisy/partial labels, semi-supervised learning, long-tail/class imbalance.
+
+  - id: geometric_ot
+    name: Optimal Transport & Geometric ML
+    area: ML Foundations & Theory
+    summary: Wasserstein optimal transport, equivariant and symmetry-aware neural networks, topological data analysis, and manifold learning.
+    scope: Wasserstein/neural OT, equivariant networks, Riemannian manifolds, TDA.
+
+  - id: neuro_symbolic
+    name: Neuro-Symbolic AI & Logical Reasoning
+    area: ML Foundations & Theory
+    summary: Combining neural networks with symbolic logic, probabilistic programming, constraint satisfaction, SAT/ASP, and formal ontologies.
+    scope: Differentiable logic, SAT/ASP, ontologies, symbolic planning/KR.
+
+  - id: spiking_snn
+    name: Spiking Neural Networks & Neuromorphic
+    area: ML Foundations & Theory
+    summary: Spiking neural networks, event-driven neuromorphic algorithms, local/Hebbian learning rules, and biologically plausible computing.
+    scope: SNN training, ANN-to-SNN, neuromorphic learning, predictive coding.
+
+  # ── 9. Efficient AI, Compression & Systems (9) ────────────────────────────
+  - id: quant_pruning
+    name: Quantization, Pruning & Compression
+    area: Efficient AI & Systems
+    summary: Low-bit quantization (FP4/INT4/1-bit), structured and unstructured pruning, low-rank factorization, and sparse neural networks.
+    scope: PTQ/QAT, FP4/INT4/1-bit quantization, pruning, SVD/low-rank compression.
+
+  - id: spec_kv_cache
+    name: Speculative Decoding & KV-Cache Opt
+    area: Efficient AI & Systems
+    summary: Draft-target speculative decoding, KV-cache eviction, quantization, and sharing methods that cut autoregressive decoding latency.
+    scope: Speculative decoding, KV-cache compression/eviction/reuse, fast decoding.
+
+  - id: moe_routing
+    name: Mixture-of-Experts & Adaptive Compute
+    area: Efficient AI & Systems
+    summary: Mixture-of-Experts routing, load balancing, expert merging or upcycling, early exiting, and input-adaptive compute allocation.
+    scope: Sparse MoE routing/balancing/pruning, early exit, adaptive depth/routing.
+
+  - id: llm_serving
+    name: AI Serving & Distributed ML Systems
+    area: Efficient AI & Systems
+    summary: Large-scale LLM serving engines, prefill-decode disaggregation, batch scheduling, distributed training parallelism, and cluster systems.
+    scope: LLM serving, PD disaggregation, TP/PP/EP parallelism, cluster scheduling.
+
+  - id: gpu_kernels
+    name: GPU Kernels, ML Compilers & Accelerators
+    area: Efficient AI & Systems
+    summary: Custom CUDA and Triton kernels, AI compiler optimization, operator fusion, and FPGA, ASIC, or photonic accelerator co-design.
+    scope: CUDA/Triton kernels, MLIR/AI compilers, FPGA/ASIC/photonic hardware.
+
+  - id: edge_tinyml
+    name: Edge AI, On-Device & Wireless ML
+    area: Efficient AI & Systems
+    summary: Running neural models on mobile, IoT, and microcontroller devices, split inference, energy-aware AI, and wireless/6G ML.
+    scope: On-device LLMs, TinyML, split edge inference, wireless/6G semantic comm.
+
+  - id: data_curation
+    name: Data Attribution, Valuation & Pruning
+    area: Efficient AI & Systems
+    summary: Training-data attribution, influence functions, dataset pruning and coresets, deduplication, and data-centric training pipelines.
+    scope: Influence functions, Data Shapley, coresets, dataset distillation/filtering.
+
+  - id: chip_eda
+    name: AI for Chip Design (EDA) & Systems
+    area: Efficient AI & Systems
+    summary: Machine learning for electronic design automation, RTL/Verilog generation, circuit placement and routing, and computer-systems tuning.
+    scope: RTL/Verilog AI, EDA placement/routing, circuit synthesis, ML for OS/DB/net.
+
+  - id: quantum_ml
+    name: Quantum Machine Learning & Circuits
+    area: Efficient AI & Systems
+    summary: Variational quantum learning, quantum-inspired ML, AI for quantum error correction, and quantum circuit synthesis or compilation.
+    scope: Quantum NNs, QEC decoders, circuit synthesis, barren plateaus.
+
+  # ── 10. Safety, Privacy, Interpretability & Governance (11) ───────────────
+  - id: mech_interp
+    name: Mechanistic Interpretability & SAEs
+    area: Safety & Interpretability
+    summary: Discovering internal circuits, sparse autoencoders (SAEs), steering vectors, feature localization, and causal model interventions.
+    scope: SAEs, circuits, activation patching, steering vectors, internal probes.
+
+  - id: xai_attribution
+    name: Explainable AI (XAI) & Attribution
+    area: Safety & Interpretability
+    summary: Post-hoc feature attribution, concept bottleneck models, counterfactual explanations, and faithful human-understandable XAI.
+    scope: SHAP/saliency/LIME, concept bottlenecks, prototypes, counterfactual XAI.
+
+  - id: llm_jailbreaks
+    name: LLM Safety, Jailbreaks & Red-Teaming
+    area: Safety & Interpretability
+    summary: Adversarial prompts, jailbreak attacks and defenses, refusal robustness, automated red-teaming, and safety guardrails for LLMs/VLMs.
+    scope: LLM/VLM jailbreaks, automated red-teaming, safety guardrails, refusal.
+
+  - id: adv_robustness
+    name: Adversarial Attacks, Backdoors & Certs
+    area: Safety & Interpretability
+    summary: Evasion perturbations, data poisoning, backdoor trojans, adversarial training, and certified robustness guarantees across modalities.
+    scope: Adversarial perturbations, poisoning, backdoors/trojans, certified bounds.
+
+  - id: privacy_dp
+    name: Privacy-Preserving ML, DP & Inference
+    area: Safety & Interpretability
+    summary: Differential privacy, membership and model-inversion attacks, encrypted or secure multiparty ML, and PII leakage prevention.
+    scope: DP-SGD, membership/inversion attacks, memorization, HE/MPC private ML.
+
+  - id: ai_fairness
+    name: AI Fairness, Bias & Representation
+    area: Safety & Interpretability
+    summary: Auditing and mitigating algorithmic bias, demographic fairness, cultural stereotypes, and equitable model decisions.
+    scope: Algorithmic bias, group/demographic fairness, debiasing LLMs/VLMs.
+
+  - id: ai_governance
+    name: AI Governance, Risk & Assurance
+    area: Safety & Interpretability
+    summary: Frontier AI risk management, regulatory compliance, auditing protocols, compute governance, and socio-technical deployment assurance.
+    scope: AI regulation/policy, risk frameworks, audits, safety cases, licensing.
+
+  - id: ai_oversight
+    name: Scalable Oversight, Deception & Control
+    area: Safety & Interpretability
+    summary: Detecting scheming, sandbagging, sycophancy, and reward hacking alongside weak-to-strong generalization and AI control protocols.
+    scope: Scheming/deception/sycophancy, reward hacking, AI control, weak-to-strong.
+
+  - id: cybersecurity_ai
+    name: AI for Cybersecurity & Vulnerabilities
+    area: Safety & Interpretability
+    summary: Automated vulnerability discovery, malware and intrusion detection, cyber-defense agents, and security auditing with AI.
+    scope: Vulnerability discovery, malware/intrusion detection, CTF/cyber agents.
+
+  - id: content_mod
+    name: Content Moderation & Fact-Checking
+    area: Safety & Interpretability
+    summary: Automated claim verification, hate-speech and toxicity detection, coordinated disinformation analysis, and online safety moderation.
+    scope: Fact-checking, hate-speech/toxicity moderation, misinformation detection.
+
+  - id: text_watermark
+    name: AI Text Watermarking & Detection
+    area: Safety & Interpretability
+    summary: Statistical and cryptographic text watermarks, LLM-generated text detection, authorship attribution, and text provenance.
+    scope: LLM text watermarking, machine-text detection, authorship attribution.
+
+  # ── 11. Graphs, Time Series & Tabular Data (7) ────────────────────────────
+  - id: gnns
+    name: Graph Neural Networks & Graph Foundation
+    area: Graphs, Time Series & Tabular
+    summary: Message passing, graph transformers, hypergraphs, expressive power, scalable GNNs, and foundation models for graph-structured data.
+    scope: GNNs, graph transformers, hypergraphs, link prediction, graph generation.
+
+  - id: knowledge_graphs
+    name: Knowledge Graphs & Relational Reasoning
+    area: Graphs, Time Series & Tabular
+    summary: Knowledge graph completion, temporal knowledge graphs, multi-hop relational reasoning, entity alignment, and KG construction.
+    scope: KG completion, temporal KGs, entity alignment, multi-hop KG reasoning.
+
+  - id: ts_forecasting
+    name: Time-Series Forecasting & Foundation
+    area: Graphs, Time Series & Tabular
+    summary: Pretrained time-series foundation models, multivariate forecasting, non-stationary regime modeling, and probabilistic forecasting.
+    scope: Time-series foundation models, multivariate/probabilistic forecasting.
+
+  - id: ts_anomaly
+    name: Time-Series Anomaly & Event Sequences
+    area: Graphs, Time Series & Tabular
+    summary: Temporal point processes, event-stream modeling, multivariate sensor anomaly detection, and irregular time-series classification.
+    scope: Time-series anomaly/fault detection, temporal point processes, event streams.
+
+  - id: tabular_ml
+    name: Tabular Learning & Foundation Models
+    area: Graphs, Time Series & Tabular
+    summary: In-context tabular foundation models, deep tabular architectures, gradient-boosting hybrids, and synthetic tabular generation.
+    scope: TabPFN/tabular FMs, relational DB ML, tabular synthesis, GBDT hybrids.
+
+  - id: traffic_mobility
+    name: Traffic, Mobility & Urban Spatiotemporal
+    area: Graphs, Time Series & Tabular
+    summary: Road traffic forecasting, urban crowd and mobility prediction, transit and fleet routing, and smart-city spatiotemporal modeling.
+    scope: Traffic forecasting, human mobility/trajectories, transit/fleet urban AI.
+
+  - id: social_networks
+    name: Social Networks & Computational Social
+    area: Graphs, Time Series & Tabular
+    summary: Information diffusion, opinion dynamics, community detection, behavioral modeling, and computational analysis of social platforms.
+    scope: Contagion/cascades, opinion/polarization dynamics, social platform analysis.
+
+  # ── 12. Audio, Speech & Music AI (6) ──────────────────────────────────────
+  - id: speech_asr
+    name: Speech Recognition (ASR) & Paralinguistics
+    area: Audio, Speech & Music
+    summary: Automatic speech recognition, multilingual and disordered speech ASR, speaker diarization, and paralinguistic emotion recognition.
+    scope: ASR, Whisper adaptation, speaker diarization/verification, speech emotion.
+
+  - id: speech_tts
+    name: Speech Synthesis (TTS) & Voice Cloning
+    area: Audio, Speech & Music
+    summary: Zero-shot text-to-speech, expressive voice cloning, neural audio codecs, prosody control, and voice conversion.
+    scope: Zero-shot TTS, voice cloning/conversion, neural speech codecs, singing.
+
+  - id: speech_llms
+    name: Speech LLMs & Full-Duplex Dialogue
+    area: Audio, Speech & Music
+    summary: End-to-end speech and audio language models, real-time full-duplex spoken assistants, and speech-to-speech reasoning.
+    scope: Speech-to-speech LLMs, full-duplex voice agents, audio reasoning LMs.
+
+  - id: audio_enhance
+    name: Speech Enhancement, Separation & Spatial
+    area: Audio, Speech & Music
+    summary: Speech denoising, dereverberation, source separation, target speaker extraction, and spatial or acoustic scene processing.
+    scope: Speech denoising, source separation, beamforming, spatial/binaural audio.
+
+  - id: music_sound_gen
+    name: Music & General Sound Generation
+    area: Audio, Speech & Music
+    summary: Text-to-music synthesis, video-to-audio and Foley sound generation, controllable audio diffusion, and music understanding.
+    scope: Text-to-music, Foley/video-to-audio, environmental sound gen, MIR.
+
+  - id: sign_language
+    name: Sign Language & Gesture Communication
+    area: Audio, Speech & Music
+    summary: Sign language recognition, translation, avatar production, and multimodal gesture-language communication systems.
+    scope: Sign language recognition/translation/production, communicative gestures.
+
+  # ── 13. AI for Science & Healthcare (13) ──────────────────────────────────
+  - id: med_imaging
+    name: Medical Imaging, Radiology & Diagnosis
+    area: AI for Science & Healthcare
+    summary: CT, MRI, X-ray, ultrasound, and endoscopy segmentation, lesion detection, reconstruction, registration, and diagnostic AI.
+    scope: CT/MRI/X-ray/cardiac/organ segmentation, MRI recon, radiology diagnosis.
+
+  - id: pathology_surg
+    name: Digital Pathology, Microscopy & Surgery
+    area: AI for Science & Healthcare
+    summary: Whole-slide histopathology foundation models, cellular and cryo-EM microscopy analysis, and surgical video intelligence.
+    scope: Whole-slide pathology, microscopy/cryo-EM cells, surgical phase/tool video.
+
+  - id: clinical_llm
+    name: Clinical LLMs, EHR & Medical Agents
+    area: AI for Science & Healthcare
+    summary: Medical language models, electronic health record modeling, radiology report generation, clinical triage, and healthcare agents.
+    scope: Medical/veterinary LLMs, EHR survival/triage, radiology report gen.
+
+  - id: eeg_biosignals
+    name: EEG, BCI, Biosignals & Wearable Health
+    area: AI for Science & Healthcare
+    summary: Brain-computer interfaces, EEG, ECG, fMRI, and physiological signal decoding, neural-to-vision/text decoding, and wearable sensing.
+    scope: EEG/ECG/fMRI decoding, BCIs, sleep/arrhythmia, wearable activity health.
+
+  - id: protein_design
+    name: Protein Folding, Design & Biomolecules
+    area: AI for Science & Healthcare
+    summary: Protein structure prediction, de novo protein and antibody design, protein language models, and biomolecular docking complexes.
+    scope: Protein folding, inverse folding, antibody/binder design, protein LMs.
+
+  - id: drug_molecules
+    name: Molecular Generation & Drug Discovery
+    area: AI for Science & Healthcare
+    summary: Small-molecule generation, molecular property and ADMET prediction, retrosynthesis, reaction modeling, and virtual drug screening.
+    scope: Molecule generation, ADMET/property prediction, retrosynthesis, docking.
+
+  - id: genomics_bio
+    name: Genomics, Single-Cell & Systems Biology
+    area: AI for Science & Healthcare
+    summary: DNA and RNA foundation models, single-cell transcriptomics, genetic perturbation prediction, and multi-omics biological modeling.
+    scope: DNA/RNA FMs, scRNA-seq, virtual cell perturbation, spatial/multi-omics.
+
+  - id: materials_mlip
+    name: Materials Discovery & Interatomic MLIPs
+    area: AI for Science & Healthcare
+    summary: Crystal and inorganic materials generation, machine-learning interatomic potentials, catalysis, battery materials, and quantum chemistry.
+    scope: MLIPs, crystal generation, catalysis/battery materials, DFT surrogates.
+
+  - id: neural_pdes
+    name: Neural PDE Solvers & Physics-Informed
+    area: AI for Science & Healthcare
+    summary: Physics-informed neural networks, neural operators, fluid and continuum simulation, and scientific PDE surrogate modeling.
+    scope: PINNs, neural operators (FNO/DeepONet), fluid/CFD PDE surrogates.
+
+  - id: weather_climate
+    name: Weather, Climate & Environmental AI
+    area: AI for Science & Healthcare
+    summary: Data-driven weather forecasting, climate emulation and downscaling, hydrology, wildfire/ecology monitoring, and earth-system AI.
+    scope: Weather/ocean/climate FMs, downscaling, hydrology, wildfire/ecology AI.
+
+  - id: physics_astro
+    name: Astronomy, Particle Physics & Optics AI
+    area: AI for Science & Healthcare
+    summary: Machine learning for astrophysics, cosmology, high-energy particle physics, plasma/fusion, and physical-science instrumentation.
+    scope: Astrophysics, cosmology, HEP jets, fusion plasma, experimental physics AI.
+
+  - id: energy_ind_ai
+    name: Energy Grids, Manufacturing & Engineering
+    area: AI for Science & Healthcare
+    summary: Power-grid forecasting and control, smart manufacturing digital twins, structural topology optimization, and engineering design AI.
+    scope: Power grids, batteries, manufacturing digital twins, CAD/aerodynamic opt.
+
+  - id: scholarly_ai
+    name: Scholarly Mining & Meta-Science AI
+    area: AI for Science & Healthcare
+    summary: Automated peer review, scholarly citation and trend analysis, scientific claim verification, and research-artifact evaluation.
+    scope: Automated peer review, paper summarization, citation/bibliometric analysis.
+
+  # ── 14. Search, RecSys, Finance & Human-AI (8) ────────────────────────────
+  - id: neural_search
+    name: Neural Information Retrieval & Search
+    area: Search, RecSys & Human-AI
+    summary: Dense and sparse neural retrieval, late-interaction models, listwise rerankers, multimodal search, and query understanding.
+    scope: Embedding models, ColBERT/SPLADE, neural/LLM rerankers, web/IR search.
+
+  - id: recsys
+    name: Recommender Systems & Generative Rec
+    area: Search, RecSys & Human-AI
+    summary: Collaborative filtering, sequential and generative recommendation, LLM-enhanced RecSys, click-through modeling, and ranking.
+    scope: Sequential/generative RecSys, semantic IDs, CTR/CVR, cold-start ranking.
+
+  - id: human_ai_ux
+    name: Human-AI Collaboration & Interfaces
+    area: Search, RecSys & Human-AI
+    summary: Human-in-the-loop decision making, trust calibration, interactive visual analytics, accessibility tools, and empirical HCI studies.
+    scope: Human-AI teaming, UX/trust studies, visual analytics, accessibility AI.
+
+  - id: ai_education
+    name: AI for Education & Intelligent Tutoring
+    area: Search, RecSys & Human-AI
+    summary: Adaptive tutoring agents, automated grading and feedback, student knowledge tracing, and classroom learning analytics.
+    scope: Pedagogical LLMs, automated grading, knowledge tracing, tutoring agents.
+
+  - id: finance_ai
+    name: Financial AI, Trading & Risk Modeling
+    area: Search, RecSys & Human-AI
+    summary: Algorithmic trading, financial market forecasting, portfolio optimization, credit risk scoring, and financial fraud detection.
+    scope: Market forecasting, trading/portfolio ML, credit risk, financial fraud.
+
+  - id: legal_ai
+    name: Legal AI, Contracts & Civic Tech
+    area: Search, RecSys & Human-AI
+    summary: Legal judgment prediction, contract and statutory analysis, e-discovery, regulatory retrieval, and public-sector AI systems.
+    scope: Legal NLP/LLMs, contracts, case-law retrieval, patent/compliance AI.
+
+  - id: affective_ai
+    name: Affective, Cognitive & Behavioral AI
+    area: Search, RecSys & Human-AI
+    summary: Sentiment and emotion modeling, mental-health support analysis, computational cognitive science, and behavioral/theory-of-mind AI.
+    scope: Sentiment/emotion AI, mental-health dialogue, cognitive/ToM modeling.
+
+  - id: se_testing_ai
+    name: AI for Software Analysis & Testing
+    area: Search, RecSys & Human-AI
+    summary: Static and dynamic program analysis, automated test generation, fault localization, fuzzing, and empirical software engineering AI.
+    scope: Fuzzing, fault localization, test gen, defect/clone/code-review SE AI.
+
+  # ── Catch-all (excluded from trending board; mapped to outliers) ──────────
+  - id: other_ai
+    name: Other AI Research
+    area: Other
+    summary: Papers whose primary contribution falls outside the predefined specialized AI topics.
+    scope: Use only when no specific topic above fits.

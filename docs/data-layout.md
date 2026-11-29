@@ -1,21 +1,25 @@
 # Data layout
 
 ```text
-data/
-├── papers/YYYY-MM-DD.json          # normalized arXiv records
-├── cache/proposals/YYYY-MM-DD.json # groupings the agent wrote, gitignored
-├── topics/YYYY-MM-DD.json          # daily topics with centroids and stable IDs
-├── index/topics.json               # stable topic registry + link events
-└── trends/trends.json              # time series consumed by the site
+config/
+├── settings.yaml             # arXiv categories, fetch rate limits, trend options
+└── topics.yaml               # predefined AI topic taxonomy (<255 choices) & guidelines
 
-site/
+data/
+├── cache.sqlite              # gitignored SQLite cache: raw arXiv papers + Decisions answers
+├── topics/YYYY-MM-DD.json    # committed compact daily topic counts & paper index (no abstracts)
+└── trends/trends.json        # committed weekly/monthly time series & momentum scores
+
+site/                         # gitignored static build deployed to GitHub Pages
+├── index.html
 ├── weekly/index.html
 ├── monthly/index.html
 ├── data/dashboard.json
 └── assets/
 ```
 
-Paper files are merged by arXiv ID, so overlapping backfills are safe. Topic linking and
-trend calculation are rebuilt chronologically from the stored daily files, which makes
-changed thresholds or corrected inputs reproducible. Proposals are the agent's raw output
-and are gitignored; the topic files built from them are the record that is kept.
+## Why raw abstracts live in SQLite instead of git
+
+Storing full arXiv abstracts in git grows by hundreds of megabytes per year. Keeping raw paper metadata and OpenAI Decisions answers in `data/cache.sqlite` (persisted across GitHub Actions runs via `actions/cache`) keeps the repository small while preserving every day's classified topic counts and `{title, url, topic_id, confidence}` paper index in `data/topics/YYYY-MM-DD.json`.
+
+If the Actions cache is ever evicted, `classify` automatically hydrates already-classified paper IDs from committed `data/topics/YYYY-MM-DD.json` files whose `taxonomy_signature` matches `config/topics.yaml`, preventing duplicate OpenAI charges.
