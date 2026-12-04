@@ -6,11 +6,11 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 889,
+  "classified_count": 896,
   "date": "2026-12-01",
-  "generated_at": "2026-12-03T08:28:05+00:00",
+  "generated_at": "2026-12-04T15:30:10+00:00",
   "model": "gpt-6-luna",
-  "outlier_count": 12,
+  "outlier_count": 13,
   "outlier_paper_ids": [
     "2612.00754",
     "2612.01012",
@@ -23,9 +23,10 @@
     "2612.02373",
     "2612.02395",
     "2612.02549",
-    "2612.02803"
+    "2612.02803",
+    "2612.04400"
   ],
-  "paper_count": 889,
+  "paper_count": 896,
   "papers": {
     "2612.00581": {
       "confidence": 0.4,
@@ -3145,7 +3146,7 @@
     "2612.01625": {
       "confidence": 1.0,
       "primary_category": "cs.LG",
-      "title": "Learning to Reason More Implicitly Improves Explicit Reasoning on Harder Problems",
+      "title": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
       "topic_id": "llm_reasoning",
       "url": "https://arxiv.org/abs/2612.01625"
     },
@@ -4972,7 +4973,7 @@
     "2612.02329": {
       "confidence": 0.94,
       "primary_category": "cs.CV",
-      "title": "PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation",
+      "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
       "topic_id": "video_gen",
       "url": "https://arxiv.org/abs/2612.02329"
     },
@@ -6249,6 +6250,55 @@
       "title": "EXOperation: Teaching a Dexterous Robot Hand from Within",
       "topic_id": "imitation_teleop",
       "url": "https://arxiv.org/abs/2612.02910"
+    },
+    "2612.04399": {
+      "confidence": 0.41,
+      "primary_category": "cs.CV",
+      "title": "Can We Regress Periods from Differential Representations?",
+      "topic_id": "physics_astro",
+      "url": "https://arxiv.org/abs/2612.04399"
+    },
+    "2612.04400": {
+      "confidence": 0.29,
+      "primary_category": "quant-ph",
+      "title": "Intensity-Constrained Markov Random Field Maximum A Posteriori Estimation on Extended Bose-Hubbard Lattices",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2612.04400"
+    },
+    "2612.04403": {
+      "confidence": 0.78,
+      "primary_category": "cs.LG",
+      "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+      "topic_id": "coding_agents",
+      "url": "https://arxiv.org/abs/2612.04403"
+    },
+    "2612.04410": {
+      "confidence": 0.6,
+      "primary_category": "cs.SI",
+      "title": "CROss Domain Platform Simulation (CROPS): Holistic Simulation of Human Populations Across Platforms",
+      "topic_id": "social_networks",
+      "url": "https://arxiv.org/abs/2612.04410"
+    },
+    "2612.04415": {
+      "confidence": 0.99,
+      "primary_category": "cs.RO",
+      "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "topic_id": "agentic_rl",
+      "url": "https://arxiv.org/abs/2612.04415"
+    },
+    "2612.04416": {
+      "confidence": 0.84,
+      "primary_category": "cs.CV",
+      "title": "Objev: A Unified Object-Centric Decision Model",
+      "topic_id": "mllm_grounding",
+      "url": "https://arxiv.org/abs/2612.04416"
+    },
+    "2612.04420": {
+      "confidence": 0.63,
+      "primary_category": "cs.AI",
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "topic_id": "ai_governance",
+      "url": "https://arxiv.org/abs/2612.04420"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -6649,6 +6699,23 @@
     {
       "count": 11,
       "paper_ids": [
+        "2612.00752",
+        "2612.00798",
+        "2612.01056",
+        "2612.01133",
+        "2612.01540",
+        "2612.01657",
+        "2612.01824",
+        "2612.01914",
+        "2612.02313",
+        "2612.02421",
+        "2612.04403"
+      ],
+      "topic_id": "coding_agents"
+    },
+    {
+      "count": 11,
+      "paper_ids": [
         "2612.00724",
         "2612.00961",
         "2612.01078",
@@ -6750,22 +6817,6 @@
     {
       "count": 10,
       "paper_ids": [
-        "2612.00752",
-        "2612.00798",
-        "2612.01056",
-        "2612.01133",
-        "2612.01540",
-        "2612.01657",
-        "2612.01824",
-        "2612.01914",
-        "2612.02313",
-        "2612.02421"
-      ],
-      "topic_id": "coding_agents"
-    },
-    {
-      "count": 10,
-      "paper_ids": [
         "2612.00739",
         "2612.01269",
         "2612.01625",
@@ -6793,6 +6844,21 @@
         "2612.02283"
       ],
       "topic_id": "agent_memory"
+    },
+    {
+      "count": 9,
+      "paper_ids": [
+        "2612.01017",
+        "2612.01112",
+        "2612.01473",
+        "2612.01798",
+        "2612.01870",
+        "2612.01942",
+        "2612.02795",
+        "2612.02821",
+        "2612.04415"
+      ],
+      "topic_id": "agentic_rl"
     },
     {
       "count": 9,
@@ -6872,16 +6938,16 @@
     {
       "count": 8,
       "paper_ids": [
-        "2612.01017",
-        "2612.01112",
-        "2612.01473",
-        "2612.01798",
-        "2612.01870",
-        "2612.01942",
-        "2612.02795",
-        "2612.02821"
+        "2612.00760",
+        "2612.00874",
+        "2612.00972",
+        "2612.01434",
+        "2612.01969",
+        "2612.02268",
+        "2612.02638",
+        "2612.04420"
       ],
-      "topic_id": "agentic_rl"
+      "topic_id": "ai_governance"
     },
     {
       "count": 8,
@@ -6938,6 +7004,20 @@
         "2612.02680"
       ],
       "topic_id": "image_restore"
+    },
+    {
+      "count": 8,
+      "paper_ids": [
+        "2612.00589",
+        "2612.01612",
+        "2612.01702",
+        "2612.01797",
+        "2612.01895",
+        "2612.02015",
+        "2612.02022",
+        "2612.04416"
+      ],
+      "topic_id": "mllm_grounding"
     },
     {
       "count": 8,
@@ -7012,19 +7092,6 @@
     {
       "count": 7,
       "paper_ids": [
-        "2612.00760",
-        "2612.00874",
-        "2612.00972",
-        "2612.01434",
-        "2612.01969",
-        "2612.02268",
-        "2612.02638"
-      ],
-      "topic_id": "ai_governance"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
         "2612.00882",
         "2612.00996",
         "2612.01925",
@@ -7073,19 +7140,6 @@
         "2612.02168"
       ],
       "topic_id": "humanoid_loco"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
-        "2612.00589",
-        "2612.01612",
-        "2612.01702",
-        "2612.01797",
-        "2612.01895",
-        "2612.02015",
-        "2612.02022"
-      ],
-      "topic_id": "mllm_grounding"
     },
     {
       "count": 7,
@@ -7661,6 +7715,15 @@
     {
       "count": 3,
       "paper_ids": [
+        "2612.00847",
+        "2612.01160",
+        "2612.04410"
+      ],
+      "topic_id": "social_networks"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
         "2612.01443",
         "2612.01740",
         "2612.02084"
@@ -7856,18 +7919,18 @@
     {
       "count": 2,
       "paper_ids": [
-        "2612.00937",
-        "2612.01741"
+        "2612.02743",
+        "2612.04399"
       ],
-      "topic_id": "scene_graphs"
+      "topic_id": "physics_astro"
     },
     {
       "count": 2,
       "paper_ids": [
-        "2612.00847",
-        "2612.01160"
+        "2612.00937",
+        "2612.01741"
       ],
-      "topic_id": "social_networks"
+      "topic_id": "scene_graphs"
     },
     {
       "count": 2,
@@ -7976,13 +8039,6 @@
         "2612.01959"
       ],
       "topic_id": "neural_or"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
-        "2612.02743"
-      ],
-      "topic_id": "physics_astro"
     },
     {
       "count": 1,

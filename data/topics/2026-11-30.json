@@ -6,11 +6,11 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 819,
+  "classified_count": 821,
   "date": "2026-11-30",
-  "generated_at": "2026-12-03T08:28:05+00:00",
+  "generated_at": "2026-12-04T15:30:10+00:00",
   "model": "gpt-6-luna",
-  "outlier_count": 12,
+  "outlier_count": 13,
   "outlier_paper_ids": [
     "2611.40333",
     "2611.40352",
@@ -19,13 +19,14 @@
     "2611.40881",
     "2611.40981",
     "2611.41087",
+    "2611.41264",
     "2611.41701",
     "2611.41707",
     "2611.41856",
     "2612.00278",
     "2612.00331"
   ],
-  "paper_count": 819,
+  "paper_count": 821,
   "papers": {
     "2611.40182": {
       "confidence": 0.7,
@@ -3009,6 +3010,13 @@
       "topic_id": "gui_agents",
       "url": "https://arxiv.org/abs/2611.41263"
     },
+    "2611.41264": {
+      "confidence": 0.27,
+      "primary_category": "hep-ex",
+      "title": "Post-training weight repair for simulation-based inference",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2611.41264"
+    },
     "2611.41270": {
       "confidence": 1.0,
       "primary_category": "cs.AI",
@@ -5759,6 +5767,13 @@
       "title": "Towards Autonomous Mobile Testing with LLM-Guided Non-Invasive Interaction",
       "topic_id": "gui_agents",
       "url": "https://arxiv.org/abs/2612.02517"
+    },
+    "2612.04395": {
+      "confidence": 0.57,
+      "primary_category": "cs.CV",
+      "title": "A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving",
+      "topic_id": "auto_driving",
+      "url": "https://arxiv.org/abs/2612.04395"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -6361,6 +6376,19 @@
     {
       "count": 7,
       "paper_ids": [
+        "2611.40275",
+        "2611.40697",
+        "2611.40897",
+        "2611.41029",
+        "2611.41044",
+        "2611.41687",
+        "2612.04395"
+      ],
+      "topic_id": "auto_driving"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
         "2611.40302",
         "2611.40416",
         "2611.40691",
@@ -6447,18 +6475,6 @@
         "2612.00347"
       ],
       "topic_id": "ai_oversight"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
-        "2611.40275",
-        "2611.40697",
-        "2611.40897",
-        "2611.41029",
-        "2611.41044",
-        "2611.41687"
-      ],
-      "topic_id": "auto_driving"
     },
     {
       "count": 6,
