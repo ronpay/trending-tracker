@@ -6,11 +6,11 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 650,
+  "classified_count": 652,
   "date": "2026-12-02",
-  "generated_at": "2026-12-06T16:00:44+00:00",
+  "generated_at": "2026-12-07T20:19:55+00:00",
   "model": "gpt-6-luna",
-  "outlier_count": 9,
+  "outlier_count": 10,
   "outlier_paper_ids": [
     "2612.02924",
     "2612.03066",
@@ -20,9 +20,10 @@
     "2612.03741",
     "2612.04232",
     "2612.04249",
-    "2612.04604"
+    "2612.04604",
+    "2612.06368"
   ],
-  "paper_count": 650,
+  "paper_count": 652,
   "papers": {
     "2612.02912": {
       "confidence": 0.33,
@@ -4573,6 +4574,20 @@
       "title": "Rationality-Agnostic Reinforcement Learning for Quantal Stackelberg Equilibrium: Minimax Regret and Adaptation",
       "topic_id": "multi_agent_rl",
       "url": "https://arxiv.org/abs/2612.04752"
+    },
+    "2612.06368": {
+      "confidence": 0.61,
+      "primary_category": "cs.CR",
+      "title": "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2612.06368"
+    },
+    "2612.06370": {
+      "confidence": 0.8,
+      "primary_category": "cs.CR",
+      "title": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
+      "topic_id": "cybersecurity_ai",
+      "url": "https://arxiv.org/abs/2612.06370"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -5371,6 +5386,16 @@
     {
       "count": 4,
       "paper_ids": [
+        "2612.03530",
+        "2612.04546",
+        "2612.04641",
+        "2612.06370"
+      ],
+      "topic_id": "cybersecurity_ai"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
         "2612.03000",
         "2612.03361",
         "2612.03570",
@@ -5551,15 +5576,6 @@
         "2612.04010"
       ],
       "topic_id": "content_mod"
-    },
-    {
-      "count": 3,
-      "paper_ids": [
-        "2612.03530",
-        "2612.04546",
-        "2612.04641"
-      ],
-      "topic_id": "cybersecurity_ai"
     },
     {
       "count": 3,
