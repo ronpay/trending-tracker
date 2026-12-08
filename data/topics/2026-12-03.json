@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 756,
+  "classified_count": 765,
   "date": "2026-12-03",
-  "generated_at": "2026-12-07T20:19:55+00:00",
+  "generated_at": "2026-12-08T19:12:17+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 9,
   "outlier_paper_ids": [
@@ -22,7 +22,7 @@
     "2612.05528",
     "2612.06305"
   ],
-  "paper_count": 756,
+  "paper_count": 765,
   "papers": {
     "2612.04756": {
       "confidence": 0.61,
@@ -2449,7 +2449,7 @@
     "2612.05485": {
       "confidence": 0.37,
       "primary_category": "cs.CV",
-      "title": "Gaussian Mixture Models on SE(2): A Method for Sparsifying Position-Orientation Data",
+      "title": "Multi-Scale Roto-Translational Total Variation",
       "topic_id": "geometric_ot",
       "url": "https://arxiv.org/abs/2612.05485"
     },
@@ -3387,7 +3387,7 @@
     "2612.05815": {
       "confidence": 0.99,
       "primary_category": "cs.DC",
-      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "title": "RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers",
       "topic_id": "llm_serving",
       "url": "https://arxiv.org/abs/2612.05815"
     },
@@ -5315,6 +5315,69 @@
       "title": "Building New York City with Agents",
       "topic_id": "3d_asset_gen",
       "url": "https://arxiv.org/abs/2612.07444"
+    },
+    "2612.08163": {
+      "confidence": 0.82,
+      "primary_category": "cs.CV",
+      "title": "Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs",
+      "topic_id": "mllm_grounding",
+      "url": "https://arxiv.org/abs/2612.08163"
+    },
+    "2612.08164": {
+      "confidence": 0.95,
+      "primary_category": "cs.CV",
+      "title": "DAH-GS: Degradation-Aware Hyperspectral Gaussian Splatting from Compressive Spectral Measurements",
+      "topic_id": "gaussian_splat",
+      "url": "https://arxiv.org/abs/2612.08164"
+    },
+    "2612.08165": {
+      "confidence": 0.71,
+      "primary_category": "cs.CV",
+      "title": "Can an LLM Write a Medical Classifier's Weights? A Controlled Test of Weight-Space Programming on Pediatric Chest X-rays",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2612.08165"
+    },
+    "2612.08166": {
+      "confidence": 0.99,
+      "primary_category": "cs.CV",
+      "title": "Stably Wrong: Temporal Filtering Stabilises Hallucination in Generative Video Super-Resolution",
+      "topic_id": "video_enhance",
+      "url": "https://arxiv.org/abs/2612.08166"
+    },
+    "2612.08167": {
+      "confidence": 0.98,
+      "primary_category": "cs.CL",
+      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+      "topic_id": "llm_reasoning",
+      "url": "https://arxiv.org/abs/2612.08167"
+    },
+    "2612.08168": {
+      "confidence": 0.93,
+      "primary_category": "eess.IV",
+      "title": "Residualization simplifies medical image generation",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2612.08168"
+    },
+    "2612.10491": {
+      "confidence": 0.46,
+      "primary_category": "cs.SD",
+      "title": "Modality-Decoupled Activation Steering for Hallucination Reduction in Audio-Visual Large Language Models",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2612.10491"
+    },
+    "2612.10499": {
+      "confidence": 0.11,
+      "primary_category": "cs.GR",
+      "title": "MechCraft: Towards Physics-Aware CAD Generation for Functional Mechanical Assemblies",
+      "topic_id": "3d_asset_gen",
+      "url": "https://arxiv.org/abs/2612.10499"
+    },
+    "2612.11091": {
+      "confidence": 0.83,
+      "primary_category": "cs.LO",
+      "title": "Categorical Semantics of Ingressing Patterns",
+      "topic_id": "neuro_symbolic",
+      "url": "https://arxiv.org/abs/2612.11091"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -5382,7 +5445,7 @@
       "topic_id": "llm_eval"
     },
     {
-      "count": 21,
+      "count": 23,
       "paper_ids": [
         "2612.04833",
         "2612.04843",
@@ -5404,7 +5467,9 @@
         "2612.05990",
         "2612.06066",
         "2612.06248",
-        "2612.06564"
+        "2612.06564",
+        "2612.08165",
+        "2612.08168"
       ],
       "topic_id": "med_imaging"
     },
@@ -5516,7 +5581,7 @@
       "topic_id": "agent_memory"
     },
     {
-      "count": 11,
+      "count": 12,
       "paper_ids": [
         "2612.04781",
         "2612.04905",
@@ -5528,9 +5593,27 @@
         "2612.05662",
         "2612.05695",
         "2612.06207",
-        "2612.06543"
+        "2612.06543",
+        "2612.08164"
       ],
       "topic_id": "gaussian_splat"
+    },
+    {
+      "count": 11,
+      "paper_ids": [
+        "2612.04855",
+        "2612.04937",
+        "2612.04976",
+        "2612.05199",
+        "2612.05511",
+        "2612.05606",
+        "2612.06105",
+        "2612.06124",
+        "2612.06393",
+        "2612.07444",
+        "2612.10499"
+      ],
+      "topic_id": "3d_asset_gen"
     },
     {
       "count": 11,
@@ -5548,22 +5631,6 @@
         "2612.06431"
       ],
       "topic_id": "humanoid_loco"
-    },
-    {
-      "count": 10,
-      "paper_ids": [
-        "2612.04855",
-        "2612.04937",
-        "2612.04976",
-        "2612.05199",
-        "2612.05511",
-        "2612.05606",
-        "2612.06105",
-        "2612.06124",
-        "2612.06393",
-        "2612.07444"
-      ],
-      "topic_id": "3d_asset_gen"
     },
     {
       "count": 10,
@@ -5646,6 +5713,22 @@
       "topic_id": "learning_theory"
     },
     {
+      "count": 10,
+      "paper_ids": [
+        "2612.04990",
+        "2612.05083",
+        "2612.05356",
+        "2612.05374",
+        "2612.05417",
+        "2612.05418",
+        "2612.05757",
+        "2612.06444",
+        "2612.06454",
+        "2612.08167"
+      ],
+      "topic_id": "llm_reasoning"
+    },
+    {
       "count": 9,
       "paper_ids": [
         "2612.04826",
@@ -5708,21 +5791,6 @@
     {
       "count": 9,
       "paper_ids": [
-        "2612.04990",
-        "2612.05083",
-        "2612.05356",
-        "2612.05374",
-        "2612.05417",
-        "2612.05418",
-        "2612.05757",
-        "2612.06444",
-        "2612.06454"
-      ],
-      "topic_id": "llm_reasoning"
-    },
-    {
-      "count": 9,
-      "paper_ids": [
         "2612.04917",
         "2612.04919",
         "2612.04995",
@@ -5734,6 +5802,21 @@
         "2612.06306"
       ],
       "topic_id": "manipulation"
+    },
+    {
+      "count": 9,
+      "paper_ids": [
+        "2612.05012",
+        "2612.05272",
+        "2612.05412",
+        "2612.05505",
+        "2612.06206",
+        "2612.06321",
+        "2612.06379",
+        "2612.06539",
+        "2612.10491"
+      ],
+      "topic_id": "mech_interp"
     },
     {
       "count": 9,
@@ -5792,20 +5875,6 @@
         "2612.06620"
       ],
       "topic_id": "agent_planning"
-    },
-    {
-      "count": 8,
-      "paper_ids": [
-        "2612.05012",
-        "2612.05272",
-        "2612.05412",
-        "2612.05505",
-        "2612.06206",
-        "2612.06321",
-        "2612.06379",
-        "2612.06539"
-      ],
-      "topic_id": "mech_interp"
     },
     {
       "count": 8,
@@ -6397,6 +6466,16 @@
     {
       "count": 4,
       "paper_ids": [
+        "2612.05017",
+        "2612.05574",
+        "2612.06589",
+        "2612.08163"
+      ],
+      "topic_id": "mllm_grounding"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
         "2612.05222",
         "2612.05277",
         "2612.05290",
@@ -6423,6 +6502,16 @@
         "2612.05439"
       ],
       "topic_id": "uav_field_robot"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2612.05238",
+        "2612.05520",
+        "2612.07235",
+        "2612.08166"
+      ],
+      "topic_id": "video_enhance"
     },
     {
       "count": 4,
@@ -6501,20 +6590,20 @@
     {
       "count": 3,
       "paper_ids": [
-        "2612.05017",
-        "2612.05574",
-        "2612.06589"
-      ],
-      "topic_id": "mllm_grounding"
-    },
-    {
-      "count": 3,
-      "paper_ids": [
         "2612.04799",
         "2612.05768",
         "2612.06279"
       ],
       "topic_id": "model_based_rl"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2612.05561",
+        "2612.06114",
+        "2612.11091"
+      ],
+      "topic_id": "neuro_symbolic"
     },
     {
       "count": 3,
@@ -6569,15 +6658,6 @@
         "2612.06555"
       ],
       "topic_id": "tabular_ml"
-    },
-    {
-      "count": 3,
-      "paper_ids": [
-        "2612.05238",
-        "2612.05520",
-        "2612.07235"
-      ],
-      "topic_id": "video_enhance"
     },
     {
       "count": 2,
@@ -6690,14 +6770,6 @@
         "2612.06175"
       ],
       "topic_id": "neural_or"
-    },
-    {
-      "count": 2,
-      "paper_ids": [
-        "2612.05561",
-        "2612.06114"
-      ],
-      "topic_id": "neuro_symbolic"
     },
     {
       "count": 2,
