@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 347,
+  "classified_count": 352,
   "date": "2026-12-05",
-  "generated_at": "2026-12-08T19:12:17+00:00",
+  "generated_at": "2026-12-09T21:54:16+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 4,
   "outlier_paper_ids": [
@@ -17,7 +17,7 @@
     "2612.08917",
     "2612.09055"
   ],
-  "paper_count": 347,
+  "paper_count": 352,
   "papers": {
     "2612.08438": {
       "confidence": 0.99,
@@ -2447,6 +2447,41 @@
       "title": "Efficient Task-Space Control of Bellows-Actuated Soft Robotic Arms via Configuration-Aware Prediction",
       "topic_id": "motion_planning",
       "url": "https://arxiv.org/abs/2612.09247"
+    },
+    "2612.11831": {
+      "confidence": 0.55,
+      "primary_category": "cs.NE",
+      "title": "Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design",
+      "topic_id": "neural_or",
+      "url": "https://arxiv.org/abs/2612.11831"
+    },
+    "2612.11832": {
+      "confidence": 0.82,
+      "primary_category": "cs.CV",
+      "title": "BaReFit: Fast Garment Refitting via Body-Aware Transfer and Learned Refinement",
+      "topic_id": "3d_asset_gen",
+      "url": "https://arxiv.org/abs/2612.11832"
+    },
+    "2612.11833": {
+      "confidence": 0.36,
+      "primary_category": "cs.CY",
+      "title": "Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2612.11833"
+    },
+    "2612.11837": {
+      "confidence": 0.47,
+      "primary_category": "cs.SE",
+      "title": "Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of FORMA",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2612.11837"
+    },
+    "2612.13033": {
+      "confidence": 0.87,
+      "primary_category": "stat.ML",
+      "title": "Training-free Schr\\{\"o}dinger bridge data generation: A convergence analysis",
+      "topic_id": "bayesian_mcmc",
+      "url": "https://arxiv.org/abs/2612.13033"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -2471,7 +2506,7 @@
       "topic_id": "vla_robotics"
     },
     {
-      "count": 11,
+      "count": 12,
       "paper_ids": [
         "2612.08465",
         "2612.08496",
@@ -2483,7 +2518,8 @@
         "2612.08965",
         "2612.09032",
         "2612.09119",
-        "2612.09244"
+        "2612.09244",
+        "2612.11833"
       ],
       "topic_id": "llm_eval"
     },
@@ -2592,6 +2628,19 @@
     {
       "count": 7,
       "paper_ids": [
+        "2612.08466",
+        "2612.08482",
+        "2612.08592",
+        "2612.08621",
+        "2612.08860",
+        "2612.09027",
+        "2612.11837"
+      ],
+      "topic_id": "agent_safety"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
         "2612.08462",
         "2612.08579",
         "2612.08660",
@@ -2614,18 +2663,6 @@
         "2612.09226"
       ],
       "topic_id": "multilingual_nlp"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
-        "2612.08466",
-        "2612.08482",
-        "2612.08592",
-        "2612.08621",
-        "2612.08860",
-        "2612.09027"
-      ],
-      "topic_id": "agent_safety"
     },
     {
       "count": 6,
@@ -2831,6 +2868,15 @@
     {
       "count": 3,
       "paper_ids": [
+        "2612.09123",
+        "2612.09160",
+        "2612.13033"
+      ],
+      "topic_id": "bayesian_mcmc"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
         "2612.08747",
         "2612.08854",
         "2612.09222"
@@ -2975,6 +3021,14 @@
     {
       "count": 2,
       "paper_ids": [
+        "2612.08693",
+        "2612.11832"
+      ],
+      "topic_id": "3d_asset_gen"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
         "2612.08944",
         "2612.09178"
       ],
@@ -3003,14 +3057,6 @@
         "2612.09188"
       ],
       "topic_id": "ai_fairness"
-    },
-    {
-      "count": 2,
-      "paper_ids": [
-        "2612.09123",
-        "2612.09160"
-      ],
-      "topic_id": "bayesian_mcmc"
     },
     {
       "count": 2,
@@ -3215,13 +3261,6 @@
     {
       "count": 1,
       "paper_ids": [
-        "2612.08693"
-      ],
-      "topic_id": "3d_asset_gen"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
         "2612.09065"
       ],
       "topic_id": "affective_ai"
@@ -3351,6 +3390,13 @@
         "2612.09124"
       ],
       "topic_id": "model_based_rl"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2612.11831"
+      ],
+      "topic_id": "neural_or"
     },
     {
       "count": 1,

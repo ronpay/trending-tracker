@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 336,
+  "classified_count": 340,
   "date": "2026-12-06",
-  "generated_at": "2026-12-08T19:12:17+00:00",
+  "generated_at": "2026-12-09T21:54:16+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 3,
   "outlier_paper_ids": [
@@ -16,7 +16,7 @@
     "2612.09587",
     "2612.09859"
   ],
-  "paper_count": 336,
+  "paper_count": 340,
   "papers": {
     "2612.09258": {
       "confidence": 0.3,
@@ -1477,7 +1477,7 @@
     "2612.09765": {
       "confidence": 0.97,
       "primary_category": "cs.CL",
-      "title": "TabJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification",
+      "title": "TableJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification",
       "topic_id": "tabular_ml",
       "url": "https://arxiv.org/abs/2612.09765"
     },
@@ -2369,6 +2369,34 @@
       "title": "Extreme-Value Calibrated Q-Learning for Diffusion-Based Offline Reinforcement Learning",
       "topic_id": "offline_rl",
       "url": "https://arxiv.org/abs/2612.10124"
+    },
+    "2612.11838": {
+      "confidence": 1.0,
+      "primary_category": "cs.LG",
+      "title": "Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2612.11838"
+    },
+    "2612.11839": {
+      "confidence": 0.86,
+      "primary_category": "econ.TH",
+      "title": "When Better AI Negotiators Make Worse Markets",
+      "topic_id": "game_agents",
+      "url": "https://arxiv.org/abs/2612.11839"
+    },
+    "2612.11841": {
+      "confidence": 0.94,
+      "primary_category": "cs.RO",
+      "title": "StateWAM: Persistent World State for World Action Models",
+      "topic_id": "world_models",
+      "url": "https://arxiv.org/abs/2612.11841"
+    },
+    "2612.11844": {
+      "confidence": 0.68,
+      "primary_category": "cs.CL",
+      "title": "Coding2Anything",
+      "topic_id": "coding_agents",
+      "url": "https://arxiv.org/abs/2612.11844"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -2457,6 +2485,20 @@
       "topic_id": "mech_interp"
     },
     {
+      "count": 8,
+      "paper_ids": [
+        "2612.09260",
+        "2612.09450",
+        "2612.09558",
+        "2612.09618",
+        "2612.09639",
+        "2612.09794",
+        "2612.09871",
+        "2612.11841"
+      ],
+      "topic_id": "world_models"
+    },
+    {
       "count": 7,
       "paper_ids": [
         "2612.09300",
@@ -2472,6 +2514,19 @@
     {
       "count": 7,
       "paper_ids": [
+        "2612.09284",
+        "2612.09306",
+        "2612.09438",
+        "2612.09551",
+        "2612.09954",
+        "2612.10080",
+        "2612.11838"
+      ],
+      "topic_id": "agent_safety"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
         "2612.09286",
         "2612.09451",
         "2612.09613",
@@ -2481,31 +2536,6 @@
         "2612.10030"
       ],
       "topic_id": "embodied_nav"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
-        "2612.09260",
-        "2612.09450",
-        "2612.09558",
-        "2612.09618",
-        "2612.09639",
-        "2612.09794",
-        "2612.09871"
-      ],
-      "topic_id": "world_models"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
-        "2612.09284",
-        "2612.09306",
-        "2612.09438",
-        "2612.09551",
-        "2612.09954",
-        "2612.10080"
-      ],
-      "topic_id": "agent_safety"
     },
     {
       "count": 6,
@@ -2719,6 +2749,16 @@
     {
       "count": 4,
       "paper_ids": [
+        "2612.09311",
+        "2612.09483",
+        "2612.09699",
+        "2612.11844"
+      ],
+      "topic_id": "coding_agents"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
         "2612.09562",
         "2612.09862",
         "2612.10013",
@@ -2784,15 +2824,6 @@
         "2612.09997"
       ],
       "topic_id": "bayesian_mcmc"
-    },
-    {
-      "count": 3,
-      "paper_ids": [
-        "2612.09311",
-        "2612.09483",
-        "2612.09699"
-      ],
-      "topic_id": "coding_agents"
     },
     {
       "count": 3,
@@ -2982,6 +3013,14 @@
         "2612.09536"
       ],
       "topic_id": "federated_ml"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2612.10070",
+        "2612.11839"
+      ],
+      "topic_id": "game_agents"
     },
     {
       "count": 2,
@@ -3201,13 +3240,6 @@
         "2612.09951"
       ],
       "topic_id": "finance_ai"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
-        "2612.10070"
-      ],
-      "topic_id": "game_agents"
     },
     {
       "count": 1,

@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 620,
+  "classified_count": 622,
   "date": "2026-12-04",
-  "generated_at": "2026-12-08T19:12:17+00:00",
+  "generated_at": "2026-12-09T21:54:16+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 7,
   "outlier_paper_ids": [
@@ -20,7 +20,7 @@
     "2612.07945",
     "2612.08288"
   ],
-  "paper_count": 620,
+  "paper_count": 622,
   "papers": {
     "2612.06650": {
       "confidence": 1.0,
@@ -4323,7 +4323,7 @@
     "2612.08434": {
       "confidence": 0.45,
       "primary_category": "cs.LG",
-      "title": "Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi~5: Measured Costs and an Audit of Claims Against Code",
+      "title": "Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi 5: Measured Costs and an Audit of Claims Against Code",
       "topic_id": "energy_ind_ai",
       "url": "https://arxiv.org/abs/2612.08434"
     },
@@ -4361,6 +4361,20 @@
       "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
       "topic_id": "vla_robotics",
       "url": "https://arxiv.org/abs/2612.10944"
+    },
+    "2612.11823": {
+      "confidence": 0.78,
+      "primary_category": "q-bio.QM",
+      "title": "BC100-MultiSet: A Dataset and Multi-Task Framework for H&E-based Breast Cancer Biomarker Prediction with Nuclear Maps for Morphological Interpretation",
+      "topic_id": "pathology_surg",
+      "url": "https://arxiv.org/abs/2612.11823"
+    },
+    "2612.11826": {
+      "confidence": 0.71,
+      "primary_category": "cs.AI",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2612.11826"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -4771,6 +4785,19 @@
     {
       "count": 7,
       "paper_ids": [
+        "2612.06937",
+        "2612.07070",
+        "2612.07604",
+        "2612.07869",
+        "2612.08239",
+        "2612.08269",
+        "2612.11823"
+      ],
+      "topic_id": "pathology_surg"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
         "2612.06758",
         "2612.06981",
         "2612.07254",
@@ -4792,6 +4819,18 @@
         "2612.08243"
       ],
       "topic_id": "agent_eval"
+    },
+    {
+      "count": 6,
+      "paper_ids": [
+        "2612.06851",
+        "2612.07271",
+        "2612.07857",
+        "2612.08340",
+        "2612.08369",
+        "2612.11826"
+      ],
+      "topic_id": "agent_safety"
     },
     {
       "count": 6,
@@ -4904,18 +4943,6 @@
     {
       "count": 6,
       "paper_ids": [
-        "2612.06937",
-        "2612.07070",
-        "2612.07604",
-        "2612.07869",
-        "2612.08239",
-        "2612.08269"
-      ],
-      "topic_id": "pathology_surg"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
         "2612.06670",
         "2612.06960",
         "2612.07108",
@@ -4947,17 +4974,6 @@
         "2612.08437"
       ],
       "topic_id": "3d_vlms"
-    },
-    {
-      "count": 5,
-      "paper_ids": [
-        "2612.06851",
-        "2612.07271",
-        "2612.07857",
-        "2612.08340",
-        "2612.08369"
-      ],
-      "topic_id": "agent_safety"
     },
     {
       "count": 5,
