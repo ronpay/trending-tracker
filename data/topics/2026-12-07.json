@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 800,
+  "classified_count": 801,
   "date": "2026-12-07",
-  "generated_at": "2026-12-09T21:54:16+00:00",
+  "generated_at": "2026-12-10T23:43:15+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 9,
   "outlier_paper_ids": [
@@ -22,7 +22,7 @@
     "2612.12058",
     "2612.12186"
   ],
-  "paper_count": 800,
+  "paper_count": 801,
   "papers": {
     "2612.10133": {
       "confidence": 1.0,
@@ -2876,7 +2876,7 @@
     "2612.11053": {
       "confidence": 0.9,
       "primary_category": "cs.AI",
-      "title": "Cross-model Refusal Transfer",
+      "title": "Cross-model Refusal Transfer to Unaligned LLMs",
       "topic_id": "model_editing",
       "url": "https://arxiv.org/abs/2612.11053"
     },
@@ -4570,7 +4570,7 @@
     "2612.11687": {
       "confidence": 0.54,
       "primary_category": "cs.CL",
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "title": "MedNav: Grounding LLM Agents in Executable Guideline Graphs for Surgical Procedure Coding",
       "topic_id": "clinical_llm",
       "url": "https://arxiv.org/abs/2612.11687"
     },
@@ -5623,6 +5623,13 @@
       "title": "Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge",
       "topic_id": "multimodal_fusion",
       "url": "https://arxiv.org/abs/2612.12641"
+    },
+    "2612.13784": {
+      "confidence": 0.35,
+      "primary_category": "physics.flu-dyn",
+      "title": "Observation Scheduling and Physical Correction for Partial Differential Equations with Sparse Data",
+      "topic_id": "neural_pdes",
+      "url": "https://arxiv.org/abs/2612.13784"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -6587,6 +6594,17 @@
     {
       "count": 5,
       "paper_ids": [
+        "2612.10672",
+        "2612.10832",
+        "2612.11041",
+        "2612.11233",
+        "2612.13784"
+      ],
+      "topic_id": "neural_pdes"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
         "2612.10909",
         "2612.11016",
         "2612.11401",
@@ -6782,16 +6800,6 @@
         "2612.12051"
       ],
       "topic_id": "neural_or"
-    },
-    {
-      "count": 4,
-      "paper_ids": [
-        "2612.10672",
-        "2612.10832",
-        "2612.11041",
-        "2612.11233"
-      ],
-      "topic_id": "neural_pdes"
     },
     {
       "count": 4,
