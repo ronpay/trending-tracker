@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 801,
+  "classified_count": 803,
   "date": "2026-12-07",
-  "generated_at": "2026-12-10T23:43:15+00:00",
+  "generated_at": "2026-12-12T00:00:16+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 9,
   "outlier_paper_ids": [
@@ -22,7 +22,7 @@
     "2612.12058",
     "2612.12186"
   ],
-  "paper_count": 801,
+  "paper_count": 803,
   "papers": {
     "2612.10133": {
       "confidence": 1.0,
@@ -3646,7 +3646,7 @@
     "2612.11348": {
       "confidence": 0.64,
       "primary_category": "cs.SD",
-      "title": "MusicJudge: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music",
+      "title": "GroovaScore: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music",
       "topic_id": "llm_eval",
       "url": "https://arxiv.org/abs/2612.11348"
     },
@@ -5630,6 +5630,20 @@
       "title": "Observation Scheduling and Physical Correction for Partial Differential Equations with Sparse Data",
       "topic_id": "neural_pdes",
       "url": "https://arxiv.org/abs/2612.13784"
+    },
+    "2612.15592": {
+      "confidence": 1.0,
+      "primary_category": "cs.CR",
+      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2612.15592"
+    },
+    "2612.15593": {
+      "confidence": 0.48,
+      "primary_category": "physics.chem-ph",
+      "title": "PACT: A Self-Explaining Scoring Function for Protein-Ligand Binding Affinity with Context-Dependent Interaction Terms",
+      "topic_id": "drug_molecules",
+      "url": "https://arxiv.org/abs/2612.15593"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -6100,6 +6114,20 @@
     {
       "count": 8,
       "paper_ids": [
+        "2612.10485",
+        "2612.10613",
+        "2612.10833",
+        "2612.10870",
+        "2612.11198",
+        "2612.12176",
+        "2612.12201",
+        "2612.15593"
+      ],
+      "topic_id": "drug_molecules"
+    },
+    {
+      "count": 8,
+      "paper_ids": [
         "2612.10446",
         "2612.10628",
         "2612.10823",
@@ -6180,19 +6208,6 @@
         "2612.12010"
       ],
       "topic_id": "video_llms"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
-        "2612.10485",
-        "2612.10613",
-        "2612.10833",
-        "2612.10870",
-        "2612.11198",
-        "2612.12176",
-        "2612.12201"
-      ],
-      "topic_id": "drug_molecules"
     },
     {
       "count": 7,
@@ -6336,6 +6351,18 @@
         "2612.11612"
       ],
       "topic_id": "weather_climate"
+    },
+    {
+      "count": 6,
+      "paper_ids": [
+        "2612.10243",
+        "2612.10809",
+        "2612.11013",
+        "2612.11588",
+        "2612.12108",
+        "2612.15592"
+      ],
+      "topic_id": "agent_safety"
     },
     {
       "count": 6,
@@ -6502,17 +6529,6 @@
         "2612.11982"
       ],
       "topic_id": "agent_memory"
-    },
-    {
-      "count": 5,
-      "paper_ids": [
-        "2612.10243",
-        "2612.10809",
-        "2612.11013",
-        "2612.11588",
-        "2612.12108"
-      ],
-      "topic_id": "agent_safety"
     },
     {
       "count": 5,

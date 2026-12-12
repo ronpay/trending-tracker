@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 658,
+  "classified_count": 662,
   "date": "2026-12-08",
-  "generated_at": "2026-12-10T23:43:15+00:00",
+  "generated_at": "2026-12-12T00:00:16+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 11,
   "outlier_paper_ids": [
@@ -24,7 +24,7 @@
     "2612.13862",
     "2612.14008"
   ],
-  "paper_count": 658,
+  "paper_count": 662,
   "papers": {
     "2612.12224": {
       "confidence": 0.63,
@@ -3697,7 +3697,7 @@
     "2612.13580": {
       "confidence": 0.45,
       "primary_category": "cs.RO",
-      "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues and Quick Preemption",
+      "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL",
       "topic_id": "agent_planning",
       "url": "https://arxiv.org/abs/2612.13580"
     },
@@ -4631,6 +4631,34 @@
       "title": "Secretary with Predictions: Optimal Robustness under Perfect Consistency",
       "topic_id": "rl_theory",
       "url": "https://arxiv.org/abs/2612.14669"
+    },
+    "2612.15597": {
+      "confidence": 0.84,
+      "primary_category": "physics.chem-ph",
+      "title": "CodeSpec: Interpretable Spectrum-to-Molecular-Graph Translation via Dual Codebooks",
+      "topic_id": "drug_molecules",
+      "url": "https://arxiv.org/abs/2612.15597"
+    },
+    "2612.15598": {
+      "confidence": 0.21,
+      "primary_category": "stat.ML",
+      "title": "A-PIKS: Active Learning for Physics-Informed Kernel Methods",
+      "topic_id": "bayesian_mcmc",
+      "url": "https://arxiv.org/abs/2612.15598"
+    },
+    "2612.15599": {
+      "confidence": 0.74,
+      "primary_category": "cs.AI",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "topic_id": "ai_fairness",
+      "url": "https://arxiv.org/abs/2612.15599"
+    },
+    "2612.15603": {
+      "confidence": 0.64,
+      "primary_category": "cs.LG",
+      "title": "$f$-Differential Privacy Auditing without Distributional Assumptions",
+      "topic_id": "privacy_dp",
+      "url": "https://arxiv.org/abs/2612.15603"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -5327,6 +5355,17 @@
     {
       "count": 5,
       "paper_ids": [
+        "2612.12847",
+        "2612.13076",
+        "2612.13331",
+        "2612.13490",
+        "2612.15598"
+      ],
+      "topic_id": "bayesian_mcmc"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
         "2612.12525",
         "2612.12532",
         "2612.12666",
@@ -5422,16 +5461,6 @@
         "2612.13814"
       ],
       "topic_id": "tabular_ml"
-    },
-    {
-      "count": 4,
-      "paper_ids": [
-        "2612.12847",
-        "2612.13076",
-        "2612.13331",
-        "2612.13490"
-      ],
-      "topic_id": "bayesian_mcmc"
     },
     {
       "count": 4,
@@ -5564,6 +5593,15 @@
     {
       "count": 3,
       "paper_ids": [
+        "2612.12286",
+        "2612.13310",
+        "2612.15597"
+      ],
+      "topic_id": "drug_molecules"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
         "2612.12839",
         "2612.13080",
         "2612.13327"
@@ -5681,6 +5719,15 @@
     {
       "count": 3,
       "paper_ids": [
+        "2612.12546",
+        "2612.13614",
+        "2612.15603"
+      ],
+      "topic_id": "privacy_dp"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
         "2612.12340",
         "2612.12358",
         "2612.12957"
@@ -5761,6 +5808,14 @@
     {
       "count": 2,
       "paper_ids": [
+        "2612.12857",
+        "2612.15599"
+      ],
+      "topic_id": "ai_fairness"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
         "2612.13486",
         "2612.14080"
       ],
@@ -5781,14 +5836,6 @@
         "2612.13634"
       ],
       "topic_id": "diffusion_theory"
-    },
-    {
-      "count": 2,
-      "paper_ids": [
-        "2612.12286",
-        "2612.13310"
-      ],
-      "topic_id": "drug_molecules"
     },
     {
       "count": 2,
@@ -5845,14 +5892,6 @@
         "2612.14088"
       ],
       "topic_id": "mllm_grounding"
-    },
-    {
-      "count": 2,
-      "paper_ids": [
-        "2612.12546",
-        "2612.13614"
-      ],
-      "topic_id": "privacy_dp"
     },
     {
       "count": 2,
@@ -5924,13 +5963,6 @@
         "2612.13697"
       ],
       "topic_id": "3d_vlms"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
-        "2612.12857"
-      ],
-      "topic_id": "ai_fairness"
     },
     {
       "count": 1,
