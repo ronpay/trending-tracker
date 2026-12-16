@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 667,
+  "classified_count": 672,
   "date": "2026-12-14",
-  "generated_at": "2026-12-16T02:43:32+00:00",
+  "generated_at": "2026-12-16T17:40:24+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 7,
   "outlier_paper_ids": [
@@ -20,7 +20,7 @@
     "2612.23398",
     "2612.23427"
   ],
-  "paper_count": 667,
+  "paper_count": 672,
   "papers": {
     "2612.21253": {
       "confidence": 0.99,
@@ -1110,7 +1110,7 @@
     "2612.21644": {
       "confidence": 0.32,
       "primary_category": "cs.CL",
-      "title": "Rethinking Depth in Looped Transformers: Mechanisms, Capabilities, and Computational Trade-offs",
+      "title": "Looped Transformers: From Parameter Efficiency to Inference-Time Scaling",
       "topic_id": "llm_reasoning",
       "url": "https://arxiv.org/abs/2612.21644"
     },
@@ -3028,7 +3028,7 @@
     "2612.22483": {
       "confidence": 0.57,
       "primary_category": "cs.RO",
-      "title": "Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents",
+      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
       "topic_id": "vla_robotics",
       "url": "https://arxiv.org/abs/2612.22483"
     },
@@ -4690,6 +4690,41 @@
       "title": "Automated Monetary Policy Sentiment Index (MPSI): A FinBERT-Driven Framework for Interpreting Central Bank Communications in the United States",
       "topic_id": "finance_ai",
       "url": "https://arxiv.org/abs/2612.23469"
+    },
+    "2612.24307": {
+      "confidence": 0.71,
+      "primary_category": "cs.LG",
+      "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2612.24307"
+    },
+    "2612.24360": {
+      "confidence": 0.4,
+      "primary_category": "cs.DS",
+      "title": "How Many Rounds Does a Macro-F1 Comparison Need?",
+      "topic_id": "rl_theory",
+      "url": "https://arxiv.org/abs/2612.24360"
+    },
+    "2612.24370": {
+      "confidence": 0.31,
+      "primary_category": "astro-ph.IM",
+      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+      "topic_id": "weather_climate",
+      "url": "https://arxiv.org/abs/2612.24370"
+    },
+    "2612.24580": {
+      "confidence": 0.65,
+      "primary_category": "astro-ph.EP",
+      "title": "A Machine Learning Approach to Meteorite Spectral Classification",
+      "topic_id": "physics_astro",
+      "url": "https://arxiv.org/abs/2612.24580"
+    },
+    "2612.25049": {
+      "confidence": 0.51,
+      "primary_category": "math.LO",
+      "title": "Attributive Foundations: A Pre-Logical Theory of Attributed Structures and Lax Signature Squares",
+      "topic_id": "neuro_symbolic",
+      "url": "https://arxiv.org/abs/2612.25049"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -4932,6 +4967,23 @@
     {
       "count": 11,
       "paper_ids": [
+        "2612.21282",
+        "2612.21288",
+        "2612.21562",
+        "2612.21667",
+        "2612.21710",
+        "2612.21907",
+        "2612.22145",
+        "2612.22368",
+        "2612.22864",
+        "2612.23168",
+        "2612.24307"
+      ],
+      "topic_id": "mech_interp"
+    },
+    {
+      "count": 11,
+      "paper_ids": [
         "2612.21260",
         "2612.21326",
         "2612.21654",
@@ -5043,22 +5095,6 @@
       "topic_id": "manipulation"
     },
     {
-      "count": 10,
-      "paper_ids": [
-        "2612.21282",
-        "2612.21288",
-        "2612.21562",
-        "2612.21667",
-        "2612.21710",
-        "2612.21907",
-        "2612.22145",
-        "2612.22368",
-        "2612.22864",
-        "2612.23168"
-      ],
-      "topic_id": "mech_interp"
-    },
-    {
       "count": 9,
       "paper_ids": [
         "2612.21318",
@@ -5115,6 +5151,34 @@
         "2612.22667"
       ],
       "topic_id": "motion_planning"
+    },
+    {
+      "count": 8,
+      "paper_ids": [
+        "2612.21604",
+        "2612.22230",
+        "2612.22509",
+        "2612.22535",
+        "2612.23184",
+        "2612.23274",
+        "2612.23278",
+        "2612.25049"
+      ],
+      "topic_id": "neuro_symbolic"
+    },
+    {
+      "count": 8,
+      "paper_ids": [
+        "2612.21522",
+        "2612.21737",
+        "2612.22215",
+        "2612.22308",
+        "2612.22793",
+        "2612.22960",
+        "2612.23457",
+        "2612.24360"
+      ],
+      "topic_id": "rl_theory"
     },
     {
       "count": 7,
@@ -5223,19 +5287,6 @@
     {
       "count": 7,
       "paper_ids": [
-        "2612.21604",
-        "2612.22230",
-        "2612.22509",
-        "2612.22535",
-        "2612.23184",
-        "2612.23274",
-        "2612.23278"
-      ],
-      "topic_id": "neuro_symbolic"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
         "2612.21353",
         "2612.21759",
         "2612.21767",
@@ -5245,19 +5296,6 @@
         "2612.22727"
       ],
       "topic_id": "object_detect"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
-        "2612.21522",
-        "2612.21737",
-        "2612.22215",
-        "2612.22308",
-        "2612.22793",
-        "2612.22960",
-        "2612.23457"
-      ],
-      "topic_id": "rl_theory"
     },
     {
       "count": 7,
@@ -5453,6 +5491,18 @@
       "topic_id": "video_llms"
     },
     {
+      "count": 6,
+      "paper_ids": [
+        "2612.21543",
+        "2612.21754",
+        "2612.23252",
+        "2612.23267",
+        "2612.23292",
+        "2612.24370"
+      ],
+      "topic_id": "weather_climate"
+    },
+    {
       "count": 5,
       "paper_ids": [
         "2612.21287",
@@ -5517,17 +5567,6 @@
         "2612.22525"
       ],
       "topic_id": "pose_face_reid"
-    },
-    {
-      "count": 5,
-      "paper_ids": [
-        "2612.21543",
-        "2612.21754",
-        "2612.23252",
-        "2612.23267",
-        "2612.23292"
-      ],
-      "topic_id": "weather_climate"
     },
     {
       "count": 4,
@@ -6095,6 +6134,13 @@
         "2612.22920"
       ],
       "topic_id": "peft_adaptation"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2612.24580"
+      ],
+      "topic_id": "physics_astro"
     },
     {
       "count": 1,

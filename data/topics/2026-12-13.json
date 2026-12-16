@@ -6,15 +6,15 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 315,
+  "classified_count": 316,
   "date": "2026-12-13",
-  "generated_at": "2026-12-16T02:43:32+00:00",
+  "generated_at": "2026-12-16T17:40:24+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 1,
   "outlier_paper_ids": [
     "2612.20819"
   ],
-  "paper_count": 315,
+  "paper_count": 316,
   "papers": {
     "2612.20318": {
       "confidence": 0.9,
@@ -2220,6 +2220,13 @@
       "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
       "topic_id": "llm_reasoning",
       "url": "https://arxiv.org/abs/2612.23088"
+    },
+    "2612.24781": {
+      "confidence": 0.2,
+      "primary_category": "cs.CL",
+      "title": "Efficient Concept-Level Representation Learning with Cross-Document Context Awareness",
+      "topic_id": "repr_meta_ssl",
+      "url": "https://arxiv.org/abs/2612.24781"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -2397,6 +2404,18 @@
       "topic_id": "remote_sensing"
     },
     {
+      "count": 6,
+      "paper_ids": [
+        "2612.20549",
+        "2612.20590",
+        "2612.20872",
+        "2612.21107",
+        "2612.21242",
+        "2612.24781"
+      ],
+      "topic_id": "repr_meta_ssl"
+    },
+    {
       "count": 5,
       "paper_ids": [
         "2612.20809",
@@ -2450,17 +2469,6 @@
         "2612.21215"
       ],
       "topic_id": "materials_mlip"
-    },
-    {
-      "count": 5,
-      "paper_ids": [
-        "2612.20549",
-        "2612.20590",
-        "2612.20872",
-        "2612.21107",
-        "2612.21242"
-      ],
-      "topic_id": "repr_meta_ssl"
     },
     {
       "count": 5,

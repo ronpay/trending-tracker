@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 589,
+  "classified_count": 590,
   "date": "2026-12-11",
-  "generated_at": "2026-12-16T02:43:32+00:00",
+  "generated_at": "2026-12-16T17:40:24+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 5,
   "outlier_paper_ids": [
@@ -18,7 +18,7 @@
     "2612.18824",
     "2612.19328"
   ],
-  "paper_count": 589,
+  "paper_count": 590,
   "papers": {
     "2612.17792": {
       "confidence": 0.95,
@@ -1724,7 +1724,7 @@
     "2612.18370": {
       "confidence": 0.62,
       "primary_category": "cs.CV",
-      "title": "TNI-Seg: Textual Non-Interference for Medical Vision-Language Segmentation under Prompt Interventions (Extended Version)",
+      "title": "TNI-Seg: Textual Non-Interference for Robust Medical Vision-Language Segmentation (Extended Version)",
       "topic_id": "med_imaging",
       "url": "https://arxiv.org/abs/2612.18370"
     },
@@ -4142,6 +4142,13 @@
       "title": "Grid2Lane: Cells Estimate Geometry, Queries Decide Lanes for Monocular 3D Lane Detection",
       "topic_id": "object_detect",
       "url": "https://arxiv.org/abs/2612.23065"
+    },
+    "2612.25097": {
+      "confidence": 0.57,
+      "primary_category": "cs.CL",
+      "title": "Right Numbers but Wrong Decisions in Medical Foundation Models",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2612.25097"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -4181,7 +4188,7 @@
       "topic_id": "med_imaging"
     },
     {
-      "count": 19,
+      "count": 20,
       "paper_ids": [
         "2612.17921",
         "2612.17970",
@@ -4201,7 +4208,8 @@
         "2612.19213",
         "2612.19215",
         "2612.19275",
-        "2612.19300"
+        "2612.19300",
+        "2612.25097"
       ],
       "topic_id": "llm_eval"
     },
