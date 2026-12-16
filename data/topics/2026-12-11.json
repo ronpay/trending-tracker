@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 581,
+  "classified_count": 589,
   "date": "2026-12-11",
-  "generated_at": "2026-12-15T02:57:39+00:00",
+  "generated_at": "2026-12-16T02:43:32+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 5,
   "outlier_paper_ids": [
@@ -18,7 +18,7 @@
     "2612.18824",
     "2612.19328"
   ],
-  "paper_count": 581,
+  "paper_count": 589,
   "papers": {
     "2612.17792": {
       "confidence": 0.95,
@@ -271,6 +271,13 @@
       "title": "Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies",
       "topic_id": "vla_robotics",
       "url": "https://arxiv.org/abs/2612.17870"
+    },
+    "2612.17871": {
+      "confidence": 0.87,
+      "primary_category": "math.ST",
+      "title": "Orbit Privacy for Markov Processes: Curvature, Mixing, and Adaptive Release Calibration",
+      "topic_id": "privacy_dp",
+      "url": "https://arxiv.org/abs/2612.17871"
     },
     "2612.17873": {
       "confidence": 0.4,
@@ -590,7 +597,7 @@
     "2612.17976": {
       "confidence": 1.0,
       "primary_category": "cs.CR",
-      "title": "Probe-Free Structure-Preserving Secure Aggregation with Dual-Sided Error Feedback for Heterogeneous Federated LoRA",
+      "title": "On the Observability of Heterogeneous Federated LoRA under Secure Aggregation via Tangent-Space Error Feedback",
       "topic_id": "federated_ml",
       "url": "https://arxiv.org/abs/2612.17976"
     },
@@ -1297,7 +1304,7 @@
     "2612.18220": {
       "confidence": 0.75,
       "primary_category": "cs.RO",
-      "title": "Kin-$Π$: Physics-Normalized Policies for Zero-Shot Humanoid Control",
+      "title": "Kin-$π$: Physics-Normalized Policies for Zero-Shot Humanoid Control",
       "topic_id": "humanoid_loco",
       "url": "https://arxiv.org/abs/2612.18220"
     },
@@ -3740,7 +3747,7 @@
     "2612.19348": {
       "confidence": 0.36,
       "primary_category": "cs.CV",
-      "title": "Iroha: Iterative Refinement of Hand-drawn Anime Paint-Bucket Colorization with Line-Typed Context",
+      "title": "Iroha: Iterative Refinement Guided by Line-Typed Context for Anime Paint-Bucket Colorization",
       "topic_id": "pathology_surg",
       "url": "https://arxiv.org/abs/2612.19348"
     },
@@ -4086,12 +4093,61 @@
       "title": "Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness",
       "topic_id": "llm_serving",
       "url": "https://arxiv.org/abs/2612.19499"
+    },
+    "2612.22516": {
+      "confidence": 0.96,
+      "primary_category": "eess.IV",
+      "title": "PET motion correction using manifold learning-based dynamic MR imaging in simultaneous cardiac PET/MR: a feasibility study",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2612.22516"
+    },
+    "2612.22517": {
+      "confidence": 0.71,
+      "primary_category": "stat.ML",
+      "title": "Latent Ring Inference Across Small-World Network Models",
+      "topic_id": "gnns",
+      "url": "https://arxiv.org/abs/2612.22517"
+    },
+    "2612.22518": {
+      "confidence": 0.39,
+      "primary_category": "cs.LG",
+      "title": "A Soft Hashing Algorithm for Computational Materials Science",
+      "topic_id": "materials_mlip",
+      "url": "https://arxiv.org/abs/2612.22518"
+    },
+    "2612.23062": {
+      "confidence": 0.85,
+      "primary_category": "cs.CV",
+      "title": "Structural Composite Feature Triangulation for Visual Object Search",
+      "topic_id": "object_detect",
+      "url": "https://arxiv.org/abs/2612.23062"
+    },
+    "2612.23063": {
+      "confidence": 0.77,
+      "primary_category": "cs.CV",
+      "title": "VI-DFER: A Vietnamese audio-visual dataset for dynamic facial expression recognition with soft labels",
+      "topic_id": "affective_ai",
+      "url": "https://arxiv.org/abs/2612.23063"
+    },
+    "2612.23064": {
+      "confidence": 0.75,
+      "primary_category": "stat.ML",
+      "title": "A lag-variance criterion for target network shaping: From linear critic-target dynamics to deep reinforcement learning",
+      "topic_id": "online_rl",
+      "url": "https://arxiv.org/abs/2612.23064"
+    },
+    "2612.23065": {
+      "confidence": 0.85,
+      "primary_category": "cs.CV",
+      "title": "Grid2Lane: Cells Estimate Geometry, Queries Decide Lanes for Monocular 3D Lane Detection",
+      "topic_id": "object_detect",
+      "url": "https://arxiv.org/abs/2612.23065"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
   "topics": [
     {
-      "count": 27,
+      "count": 28,
       "paper_ids": [
         "2612.17881",
         "2612.17882",
@@ -4119,7 +4175,8 @@
         "2612.19311",
         "2612.19380",
         "2612.19456",
-        "2612.19482"
+        "2612.19482",
+        "2612.22516"
       ],
       "topic_id": "med_imaging"
     },
@@ -4569,6 +4626,18 @@
     {
       "count": 6,
       "paper_ids": [
+        "2612.17893",
+        "2612.18544",
+        "2612.18553",
+        "2612.18621",
+        "2612.23062",
+        "2612.23065"
+      ],
+      "topic_id": "object_detect"
+    },
+    {
+      "count": 6,
+      "paper_ids": [
         "2612.17792",
         "2612.17841",
         "2612.17940",
@@ -4812,6 +4881,16 @@
     {
       "count": 4,
       "paper_ids": [
+        "2612.18044",
+        "2612.18623",
+        "2612.19415",
+        "2612.22518"
+      ],
+      "topic_id": "materials_mlip"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
         "2612.18082",
         "2612.19026",
         "2612.19277",
@@ -4822,22 +4901,22 @@
     {
       "count": 4,
       "paper_ids": [
-        "2612.17893",
-        "2612.18544",
-        "2612.18553",
-        "2612.18621"
-      ],
-      "topic_id": "object_detect"
-    },
-    {
-      "count": 4,
-      "paper_ids": [
         "2612.18207",
         "2612.18253",
         "2612.18273",
         "2612.19271"
       ],
       "topic_id": "pose_face_reid"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2612.17871",
+        "2612.17895",
+        "2612.17990",
+        "2612.19012"
+      ],
+      "topic_id": "privacy_dp"
     },
     {
       "count": 4,
@@ -4981,15 +5060,6 @@
     {
       "count": 3,
       "paper_ids": [
-        "2612.18044",
-        "2612.18623",
-        "2612.19415"
-      ],
-      "topic_id": "materials_mlip"
-    },
-    {
-      "count": 3,
-      "paper_ids": [
         "2612.17905",
         "2612.18341",
         "2612.18988"
@@ -5026,11 +5096,11 @@
     {
       "count": 3,
       "paper_ids": [
-        "2612.17895",
-        "2612.17990",
-        "2612.19012"
+        "2612.18408",
+        "2612.19296",
+        "2612.23064"
       ],
-      "topic_id": "privacy_dp"
+      "topic_id": "online_rl"
     },
     {
       "count": 3,
@@ -5116,6 +5186,14 @@
     {
       "count": 2,
       "paper_ids": [
+        "2612.19234",
+        "2612.23063"
+      ],
+      "topic_id": "affective_ai"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
         "2612.18362",
         "2612.18944"
       ],
@@ -5160,6 +5238,14 @@
         "2612.18548"
       ],
       "topic_id": "geometric_ot"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2612.18459",
+        "2612.22517"
+      ],
+      "topic_id": "gnns"
     },
     {
       "count": 2,
@@ -5216,14 +5302,6 @@
         "2612.19031"
       ],
       "topic_id": "multi_agent_rl"
-    },
-    {
-      "count": 2,
-      "paper_ids": [
-        "2612.18408",
-        "2612.19296"
-      ],
-      "topic_id": "online_rl"
     },
     {
       "count": 2,
@@ -5362,13 +5440,6 @@
     {
       "count": 1,
       "paper_ids": [
-        "2612.19234"
-      ],
-      "topic_id": "affective_ai"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
         "2612.18206"
       ],
       "topic_id": "audio_enhance"
@@ -5414,13 +5485,6 @@
         "2612.18012"
       ],
       "topic_id": "edge_tinyml"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
-        "2612.18459"
-      ],
-      "topic_id": "gnns"
     },
     {
       "count": 1,
