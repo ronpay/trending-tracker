@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 672,
+  "classified_count": 676,
   "date": "2026-12-14",
-  "generated_at": "2026-12-16T17:40:24+00:00",
+  "generated_at": "2026-12-17T13:53:17+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 7,
   "outlier_paper_ids": [
@@ -20,7 +20,7 @@
     "2612.23398",
     "2612.23427"
   ],
-  "paper_count": 672,
+  "paper_count": 676,
   "papers": {
     "2612.21253": {
       "confidence": 0.99,
@@ -67,7 +67,7 @@
     "2612.21269": {
       "confidence": 0.6,
       "primary_category": "cs.SE",
-      "title": "Beyond the Verdict: Strengthening LLM Code Judges with Specification-Driven Evidence",
+      "title": "Feedback-Driven Reasoning for Execution-Free Code Evaluation",
       "topic_id": "llm_eval",
       "url": "https://arxiv.org/abs/2612.21269"
     },
@@ -354,7 +354,7 @@
     "2612.21382": {
       "confidence": 0.48,
       "primary_category": "cs.SE",
-      "title": "Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution",
+      "title": "AIRun: A Production Framework for Failure-Driven MCP Tool Evolution",
       "topic_id": "workflow_agents",
       "url": "https://arxiv.org/abs/2612.21382"
     },
@@ -4725,6 +4725,34 @@
       "title": "Attributive Foundations: A Pre-Logical Theory of Attributed Structures and Lax Signature Squares",
       "topic_id": "neuro_symbolic",
       "url": "https://arxiv.org/abs/2612.25049"
+    },
+    "2612.25262": {
+      "confidence": 0.89,
+      "primary_category": "cs.NE",
+      "title": "Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2612.25262"
+    },
+    "2612.25263": {
+      "confidence": 0.89,
+      "primary_category": "cs.SE",
+      "title": "Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation",
+      "topic_id": "se_testing_ai",
+      "url": "https://arxiv.org/abs/2612.25263"
+    },
+    "2612.25770": {
+      "confidence": 0.93,
+      "primary_category": "q-bio.QM",
+      "title": "The power of simplicity: band power outperforms frozen EEG embeddings in a controlled temporal test",
+      "topic_id": "eeg_biosignals",
+      "url": "https://arxiv.org/abs/2612.25770"
+    },
+    "2612.26048": {
+      "confidence": 0.97,
+      "primary_category": "cs.AI",
+      "title": "ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events",
+      "topic_id": "weather_climate",
+      "url": "https://arxiv.org/abs/2612.26048"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -4856,6 +4884,26 @@
       "topic_id": "agent_planning"
     },
     {
+      "count": 14,
+      "paper_ids": [
+        "2612.21455",
+        "2612.21563",
+        "2612.21568",
+        "2612.21583",
+        "2612.21590",
+        "2612.21595",
+        "2612.22095",
+        "2612.22246",
+        "2612.22359",
+        "2612.22377",
+        "2612.22916",
+        "2612.23270",
+        "2612.25262",
+        "2612.25770"
+      ],
+      "topic_id": "eeg_biosignals"
+    },
+    {
       "count": 13,
       "paper_ids": [
         "2612.21253",
@@ -4909,24 +4957,6 @@
         "2612.22551"
       ],
       "topic_id": "agent_memory"
-    },
-    {
-      "count": 12,
-      "paper_ids": [
-        "2612.21455",
-        "2612.21563",
-        "2612.21568",
-        "2612.21583",
-        "2612.21590",
-        "2612.21595",
-        "2612.22095",
-        "2612.22246",
-        "2612.22359",
-        "2612.22377",
-        "2612.22916",
-        "2612.23270"
-      ],
-      "topic_id": "eeg_biosignals"
     },
     {
       "count": 12,
@@ -5300,6 +5330,19 @@
     {
       "count": 7,
       "paper_ids": [
+        "2612.21543",
+        "2612.21754",
+        "2612.23252",
+        "2612.23267",
+        "2612.23292",
+        "2612.24370",
+        "2612.26048"
+      ],
+      "topic_id": "weather_climate"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
         "2612.21473",
         "2612.21520",
         "2612.21602",
@@ -5489,18 +5532,6 @@
         "2612.22581"
       ],
       "topic_id": "video_llms"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
-        "2612.21543",
-        "2612.21754",
-        "2612.23252",
-        "2612.23267",
-        "2612.23292",
-        "2612.24370"
-      ],
-      "topic_id": "weather_climate"
     },
     {
       "count": 5,
@@ -5803,6 +5834,15 @@
     {
       "count": 3,
       "paper_ids": [
+        "2612.21797",
+        "2612.22549",
+        "2612.25263"
+      ],
+      "topic_id": "se_testing_ai"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
         "2612.21544",
         "2612.21597",
         "2612.23091"
@@ -5929,14 +5969,6 @@
         "2612.22026"
       ],
       "topic_id": "scholarly_ai"
-    },
-    {
-      "count": 2,
-      "paper_ids": [
-        "2612.21797",
-        "2612.22549"
-      ],
-      "topic_id": "se_testing_ai"
     },
     {
       "count": 2,

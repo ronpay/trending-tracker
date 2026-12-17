@@ -6,15 +6,15 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 316,
+  "classified_count": 317,
   "date": "2026-12-13",
-  "generated_at": "2026-12-16T17:40:24+00:00",
+  "generated_at": "2026-12-17T13:53:17+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 1,
   "outlier_paper_ids": [
     "2612.20819"
   ],
-  "paper_count": 316,
+  "paper_count": 317,
   "papers": {
     "2612.20318": {
       "confidence": 0.9,
@@ -768,7 +768,7 @@
     "2612.20616": {
       "confidence": 1.0,
       "primary_category": "cs.CV",
-      "title": "SignEcho: Asymmetric Unification and Bidirectional Verification for Sign Language Recognition and Generation",
+      "title": "SignEcho: Asymmetric Unification and Self-Verification for Isolated Sign Language Recognition and Generation",
       "topic_id": "sign_language",
       "url": "https://arxiv.org/abs/2612.20616"
     },
@@ -2227,6 +2227,13 @@
       "title": "Efficient Concept-Level Representation Learning with Cross-Document Context Awareness",
       "topic_id": "repr_meta_ssl",
       "url": "https://arxiv.org/abs/2612.24781"
+    },
+    "2612.25624": {
+      "confidence": 0.9,
+      "primary_category": "cs.SE",
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "topic_id": "coding_agents",
+      "url": "https://arxiv.org/abs/2612.25624"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -2504,6 +2511,16 @@
     {
       "count": 4,
       "paper_ids": [
+        "2612.20437",
+        "2612.20951",
+        "2612.21036",
+        "2612.25624"
+      ],
+      "topic_id": "coding_agents"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
         "2612.20474",
         "2612.20497",
         "2612.20769",
@@ -2625,15 +2642,6 @@
         "2612.20986"
       ],
       "topic_id": "auto_driving"
-    },
-    {
-      "count": 3,
-      "paper_ids": [
-        "2612.20437",
-        "2612.20951",
-        "2612.21036"
-      ],
-      "topic_id": "coding_agents"
     },
     {
       "count": 3,
