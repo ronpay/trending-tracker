@@ -6,11 +6,11 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 653,
+  "classified_count": 659,
   "date": "2026-12-15",
-  "generated_at": "2026-12-17T13:53:17+00:00",
+  "generated_at": "2026-12-18T13:30:11+00:00",
   "model": "gpt-6-luna",
-  "outlier_count": 8,
+  "outlier_count": 10,
   "outlier_paper_ids": [
     "2612.23792",
     "2612.23956",
@@ -19,9 +19,11 @@
     "2612.24224",
     "2612.24281",
     "2612.24852",
-    "2612.25135"
+    "2612.25135",
+    "2612.27568",
+    "2612.28473"
   ],
-  "paper_count": 653,
+  "paper_count": 659,
   "papers": {
     "2612.23471": {
       "confidence": 1.0,
@@ -4593,6 +4595,48 @@
       "title": "Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment",
       "topic_id": "llm_eval",
       "url": "https://arxiv.org/abs/2612.26688"
+    },
+    "2612.27492": {
+      "confidence": 0.55,
+      "primary_category": "cs.CR",
+      "title": "Algorithmic Stability of LTL Safety Specification Mining for LLM Agent Runtime Monitors",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2612.27492"
+    },
+    "2612.27494": {
+      "confidence": 0.6,
+      "primary_category": "cs.CR",
+      "title": "Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP",
+      "topic_id": "adv_robustness",
+      "url": "https://arxiv.org/abs/2612.27494"
+    },
+    "2612.27495": {
+      "confidence": 0.7,
+      "primary_category": "cs.CR",
+      "title": "Structured-Edit Backdoors on Event Extraction: Inverting Time, Dropping Arguments, and a Task-Structure Defense",
+      "topic_id": "adv_robustness",
+      "url": "https://arxiv.org/abs/2612.27495"
+    },
+    "2612.27568": {
+      "confidence": 0.56,
+      "primary_category": "cs.NE",
+      "title": "Artificial Non-Neuronal Networks (AN3)",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2612.27568"
+    },
+    "2612.27703": {
+      "confidence": 0.56,
+      "primary_category": "cs.SE",
+      "title": "Harness engineering as a capacity substitute for small language models on commodity hardware",
+      "topic_id": "agent_planning",
+      "url": "https://arxiv.org/abs/2612.27703"
+    },
+    "2612.28473": {
+      "confidence": 0.52,
+      "primary_category": "stat.ML",
+      "title": "The Price of Missing Labels under Routed Binary Readout",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2612.28473"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -4759,6 +4803,24 @@
     {
       "count": 12,
       "paper_ids": [
+        "2612.23474",
+        "2612.23505",
+        "2612.23704",
+        "2612.23805",
+        "2612.24038",
+        "2612.24218",
+        "2612.24405",
+        "2612.24421",
+        "2612.24939",
+        "2612.25069",
+        "2612.25603",
+        "2612.27703"
+      ],
+      "topic_id": "agent_planning"
+    },
+    {
+      "count": 12,
+      "paper_ids": [
         "2612.23494",
         "2612.23663",
         "2612.23690",
@@ -4790,23 +4852,6 @@
         "2612.25628"
       ],
       "topic_id": "agent_eval"
-    },
-    {
-      "count": 11,
-      "paper_ids": [
-        "2612.23474",
-        "2612.23505",
-        "2612.23704",
-        "2612.23805",
-        "2612.24038",
-        "2612.24218",
-        "2612.24405",
-        "2612.24421",
-        "2612.24939",
-        "2612.25069",
-        "2612.25603"
-      ],
-      "topic_id": "agent_planning"
     },
     {
       "count": 11,
@@ -4877,6 +4922,21 @@
     {
       "count": 9,
       "paper_ids": [
+        "2612.23645",
+        "2612.23685",
+        "2612.23866",
+        "2612.23990",
+        "2612.23993",
+        "2612.25397",
+        "2612.25435",
+        "2612.25451",
+        "2612.27492"
+      ],
+      "topic_id": "agent_safety"
+    },
+    {
+      "count": 9,
+      "paper_ids": [
         "2612.23528",
         "2612.23722",
         "2612.23828",
@@ -4933,20 +4993,6 @@
         "2612.25075"
       ],
       "topic_id": "repr_meta_ssl"
-    },
-    {
-      "count": 8,
-      "paper_ids": [
-        "2612.23645",
-        "2612.23685",
-        "2612.23866",
-        "2612.23990",
-        "2612.23993",
-        "2612.25397",
-        "2612.25435",
-        "2612.25451"
-      ],
-      "topic_id": "agent_safety"
     },
     {
       "count": 8,
@@ -5070,6 +5116,18 @@
         "2612.25650"
       ],
       "topic_id": "pathology_surg"
+    },
+    {
+      "count": 6,
+      "paper_ids": [
+        "2612.23786",
+        "2612.24065",
+        "2612.24651",
+        "2612.25424",
+        "2612.27494",
+        "2612.27495"
+      ],
+      "topic_id": "adv_robustness"
     },
     {
       "count": 6,
@@ -5303,16 +5361,6 @@
         "2612.25773"
       ],
       "topic_id": "privacy_dp"
-    },
-    {
-      "count": 4,
-      "paper_ids": [
-        "2612.23786",
-        "2612.24065",
-        "2612.24651",
-        "2612.25424"
-      ],
-      "topic_id": "adv_robustness"
     },
     {
       "count": 4,

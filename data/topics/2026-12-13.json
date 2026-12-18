@@ -6,15 +6,15 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 317,
+  "classified_count": 318,
   "date": "2026-12-13",
-  "generated_at": "2026-12-17T13:53:17+00:00",
+  "generated_at": "2026-12-18T13:30:11+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 1,
   "outlier_paper_ids": [
     "2612.20819"
   ],
-  "paper_count": 317,
+  "paper_count": 318,
   "papers": {
     "2612.20318": {
       "confidence": 0.9,
@@ -2234,6 +2234,13 @@
       "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
       "topic_id": "coding_agents",
       "url": "https://arxiv.org/abs/2612.25624"
+    },
+    "2612.28693": {
+      "confidence": 0.98,
+      "primary_category": "cs.CL",
+      "title": "Do Large Language Models Read Mental States Consistently? Assessing Mental-State Recognition Using the Reading the Mind in the Eyes Test",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2612.28693"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -2303,6 +2310,19 @@
     {
       "count": 7,
       "paper_ids": [
+        "2612.20318",
+        "2612.20370",
+        "2612.20818",
+        "2612.21062",
+        "2612.21158",
+        "2612.21234",
+        "2612.28693"
+      ],
+      "topic_id": "llm_eval"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
         "2612.20588",
         "2612.20644",
         "2612.20646",
@@ -2337,18 +2357,6 @@
         "2612.21154"
       ],
       "topic_id": "conformal_uq"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
-        "2612.20318",
-        "2612.20370",
-        "2612.20818",
-        "2612.21062",
-        "2612.21158",
-        "2612.21234"
-      ],
-      "topic_id": "llm_eval"
     },
     {
       "count": 6,
