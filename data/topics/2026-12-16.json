@@ -6,11 +6,11 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 594,
+  "classified_count": 601,
   "date": "2026-12-16",
-  "generated_at": "2026-12-20T12:56:40+00:00",
+  "generated_at": "2026-12-21T16:24:18+00:00",
   "model": "gpt-6-luna",
-  "outlier_count": 17,
+  "outlier_count": 18,
   "outlier_paper_ids": [
     "2612.25751",
     "2612.25784",
@@ -28,9 +28,10 @@
     "2612.27155",
     "2612.27321",
     "2612.27617",
-    "2612.27640"
+    "2612.27640",
+    "2612.29735"
   ],
-  "paper_count": 594,
+  "paper_count": 601,
   "papers": {
     "2612.25653": {
       "confidence": 0.94,
@@ -1368,6 +1369,13 @@
       "title": "Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections",
       "topic_id": "hri_assistive",
       "url": "https://arxiv.org/abs/2612.26165"
+    },
+    "2612.26168": {
+      "confidence": 0.94,
+      "primary_category": "eess.IV",
+      "title": "Iteration- and Coordinate-Adaptive Feature Modulation for Zero-Shot Self-Supervised Accelerated MRI Reconstruction",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2612.26168"
     },
     "2612.26169": {
       "confidence": 0.16,
@@ -4189,12 +4197,54 @@
       "title": "When Can Randomization and Time Forecasts Help Exact Model Comparison?",
       "topic_id": "rl_theory",
       "url": "https://arxiv.org/abs/2612.28508"
+    },
+    "2612.29452": {
+      "confidence": 0.4,
+      "primary_category": "cs.LG",
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2612.29452"
+    },
+    "2612.29454": {
+      "confidence": 0.77,
+      "primary_category": "q-bio.GN",
+      "title": "Beyond Observational Pretraining: Predicting Single-Cell Genetic Perturbations Across Contexts, Unseen Genes, and Combinations with Theorema-Cell-1",
+      "topic_id": "genomics_bio",
+      "url": "https://arxiv.org/abs/2612.29454"
+    },
+    "2612.29735": {
+      "confidence": 0.12,
+      "primary_category": "q-bio.QM",
+      "title": "Virtual life from first principles and recursive self-improvement: eight virtual organs as case studies",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2612.29735"
+    },
+    "2612.29907": {
+      "confidence": 0.43,
+      "primary_category": "cs.CR",
+      "title": "Bounding the Illusion: A Formal and Empirical Account of Precision Inflation, Reproducibility, and Robustness in Provenance-Based Intrusion Detection",
+      "topic_id": "cybersecurity_ai",
+      "url": "https://arxiv.org/abs/2612.29907"
+    },
+    "2612.30797": {
+      "confidence": 0.37,
+      "primary_category": "cs.AI",
+      "title": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
+      "topic_id": "agent_eval",
+      "url": "https://arxiv.org/abs/2612.30797"
+    },
+    "2612.31079": {
+      "confidence": 0.67,
+      "primary_category": "cs.CV",
+      "title": "StyleRecall: Long-Term Appearance Consistency for Rendered Video Stylization",
+      "topic_id": "video_edit",
+      "url": "https://arxiv.org/abs/2612.31079"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
   "topics": [
     {
-      "count": 17,
+      "count": 18,
       "paper_ids": [
         "2612.25678",
         "2612.25765",
@@ -4203,6 +4253,7 @@
         "2612.25921",
         "2612.26101",
         "2612.26134",
+        "2612.26168",
         "2612.26183",
         "2612.26279",
         "2612.26318",
@@ -4237,6 +4288,26 @@
         "2612.27445"
       ],
       "topic_id": "vla_robotics"
+    },
+    {
+      "count": 14,
+      "paper_ids": [
+        "2612.25717",
+        "2612.25847",
+        "2612.25888",
+        "2612.25928",
+        "2612.26010",
+        "2612.26079",
+        "2612.26252",
+        "2612.26541",
+        "2612.26678",
+        "2612.26750",
+        "2612.26760",
+        "2612.26972",
+        "2612.27331",
+        "2612.30797"
+      ],
+      "topic_id": "agent_eval"
     },
     {
       "count": 14,
@@ -4277,25 +4348,6 @@
         "2612.27264"
       ],
       "topic_id": "world_models"
-    },
-    {
-      "count": 13,
-      "paper_ids": [
-        "2612.25717",
-        "2612.25847",
-        "2612.25888",
-        "2612.25928",
-        "2612.26010",
-        "2612.26079",
-        "2612.26252",
-        "2612.26541",
-        "2612.26678",
-        "2612.26750",
-        "2612.26760",
-        "2612.26972",
-        "2612.27331"
-      ],
-      "topic_id": "agent_eval"
     },
     {
       "count": 12,
@@ -4369,6 +4421,22 @@
       "topic_id": "conformal_uq"
     },
     {
+      "count": 10,
+      "paper_ids": [
+        "2612.25743",
+        "2612.25904",
+        "2612.25911",
+        "2612.26922",
+        "2612.27075",
+        "2612.27167",
+        "2612.27282",
+        "2612.27328",
+        "2612.27517",
+        "2612.29452"
+      ],
+      "topic_id": "mech_interp"
+    },
+    {
       "count": 9,
       "paper_ids": [
         "2612.25817",
@@ -4382,21 +4450,6 @@
         "2612.27019"
       ],
       "topic_id": "image_restore"
-    },
-    {
-      "count": 9,
-      "paper_ids": [
-        "2612.25743",
-        "2612.25904",
-        "2612.25911",
-        "2612.26922",
-        "2612.27075",
-        "2612.27167",
-        "2612.27282",
-        "2612.27328",
-        "2612.27517"
-      ],
-      "topic_id": "mech_interp"
     },
     {
       "count": 9,
@@ -4482,6 +4535,19 @@
         "2612.28508"
       ],
       "topic_id": "rl_theory"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
+        "2612.25989",
+        "2612.26068",
+        "2612.26319",
+        "2612.26854",
+        "2612.26858",
+        "2612.27096",
+        "2612.29907"
+      ],
+      "topic_id": "cybersecurity_ai"
     },
     {
       "count": 7,
@@ -4585,18 +4651,6 @@
         "2612.27546"
       ],
       "topic_id": "clinical_llm"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
-        "2612.25989",
-        "2612.26068",
-        "2612.26319",
-        "2612.26854",
-        "2612.26858",
-        "2612.27096"
-      ],
-      "topic_id": "cybersecurity_ai"
     },
     {
       "count": 6,
@@ -5274,6 +5328,14 @@
     {
       "count": 2,
       "paper_ids": [
+        "2612.25654",
+        "2612.29454"
+      ],
+      "topic_id": "genomics_bio"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
         "2612.26032",
         "2612.26255"
       ],
@@ -5418,6 +5480,14 @@
     {
       "count": 2,
       "paper_ids": [
+        "2612.26047",
+        "2612.31079"
+      ],
+      "topic_id": "video_edit"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
         "2612.25968",
         "2612.26062"
       ],
@@ -5486,13 +5556,6 @@
         "2612.26148"
       ],
       "topic_id": "finance_ai"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
-        "2612.25654"
-      ],
-      "topic_id": "genomics_bio"
     },
     {
       "count": 1,
@@ -5570,13 +5633,6 @@
         "2612.26249"
       ],
       "topic_id": "unified_mllm"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
-        "2612.26047"
-      ],
-      "topic_id": "video_edit"
     },
     {
       "count": 1,
