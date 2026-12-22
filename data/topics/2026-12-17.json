@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 701,
+  "classified_count": 710,
   "date": "2026-12-17",
-  "generated_at": "2026-12-21T16:24:18+00:00",
+  "generated_at": "2026-12-22T14:43:13+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 9,
   "outlier_paper_ids": [
@@ -22,7 +22,7 @@
     "2612.29177",
     "2612.29785"
   ],
-  "paper_count": 701,
+  "paper_count": 710,
   "papers": {
     "2612.27668": {
       "confidence": 0.67,
@@ -2197,7 +2197,7 @@
     "2612.28604": {
       "confidence": 0.94,
       "primary_category": "cs.RO",
-      "title": "Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation",
+      "title": "Agent-Centric Flow Matching and Future-Replacement Credit Assignment for Realistic Traffic Simulation",
       "topic_id": "auto_driving",
       "url": "https://arxiv.org/abs/2612.28604"
     },
@@ -4930,6 +4930,69 @@
       "title": "ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents",
       "topic_id": "agent_safety",
       "url": "https://arxiv.org/abs/2612.31089"
+    },
+    "2612.31372": {
+      "confidence": 0.71,
+      "primary_category": "cs.RO",
+      "title": "Social Robots and Loneliness: A Meta-Analysis",
+      "topic_id": "human_ai_ux",
+      "url": "https://arxiv.org/abs/2612.31372"
+    },
+    "2612.31376": {
+      "confidence": 0.57,
+      "primary_category": "cs.CV",
+      "title": "Rethinking Multimodal (Mis)Alignment for Vision-Language Representation Learning",
+      "topic_id": "multimodal_fusion",
+      "url": "https://arxiv.org/abs/2612.31376"
+    },
+    "2612.32396": {
+      "confidence": 0.82,
+      "primary_category": "cs.CV",
+      "title": "Image segmentation under weak supervision with DNNs: New Augmentation Strategy for Analyzing digitized Historical Documents",
+      "topic_id": "segmentation",
+      "url": "https://arxiv.org/abs/2612.32396"
+    },
+    "2612.32764": {
+      "confidence": 0.52,
+      "primary_category": "cs.CV",
+      "title": "Agentic Verification for Faithful Image Editing",
+      "topic_id": "image_edit",
+      "url": "https://arxiv.org/abs/2612.32764"
+    },
+    "2612.32765": {
+      "confidence": 0.92,
+      "primary_category": "cs.CV",
+      "title": "PathoPrime: Priming a compact encoder with pathology features for semi-supervised colorectal gland instance segmentation",
+      "topic_id": "pathology_surg",
+      "url": "https://arxiv.org/abs/2612.32765"
+    },
+    "2612.32767": {
+      "confidence": 0.79,
+      "primary_category": "cs.CV",
+      "title": "Learning to See from Chains of Thought: Selective Visual Updates for Multimodal Continual Pre-training",
+      "topic_id": "llm_pretraining",
+      "url": "https://arxiv.org/abs/2612.32767"
+    },
+    "2612.32768": {
+      "confidence": 0.51,
+      "primary_category": "cs.CV",
+      "title": "PhysLift: Monocular 3D Tennis Trajectory Reconstruction with Event-Conditioned Physical Constraints",
+      "topic_id": "3d_recon_slam",
+      "url": "https://arxiv.org/abs/2612.32768"
+    },
+    "2612.32770": {
+      "confidence": 0.54,
+      "primary_category": "cs.CV",
+      "title": "WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction",
+      "topic_id": "embodied_nav",
+      "url": "https://arxiv.org/abs/2612.32770"
+    },
+    "2612.34028": {
+      "confidence": 0.54,
+      "primary_category": "eess.IV",
+      "title": "LobeINR: An Implicit Neural Representation with Explicit Fibers from Sparse Diffusion MRI",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2612.34028"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -5006,7 +5069,7 @@
       "topic_id": "llm_eval"
     },
     {
-      "count": 20,
+      "count": 21,
       "paper_ids": [
         "2612.27888",
         "2612.28042",
@@ -5027,7 +5090,8 @@
         "2612.29373",
         "2612.29647",
         "2612.29684",
-        "2612.29728"
+        "2612.29728",
+        "2612.34028"
       ],
       "topic_id": "med_imaging"
     },
@@ -5301,6 +5365,21 @@
     {
       "count": 9,
       "paper_ids": [
+        "2612.27714",
+        "2612.27967",
+        "2612.28355",
+        "2612.28889",
+        "2612.29005",
+        "2612.29329",
+        "2612.29398",
+        "2612.29766",
+        "2612.31372"
+      ],
+      "topic_id": "human_ai_ux"
+    },
+    {
+      "count": 9,
+      "paper_ids": [
         "2612.28320",
         "2612.28565",
         "2612.28608",
@@ -5342,6 +5421,20 @@
         "2612.29147"
       ],
       "topic_id": "xai_attribution"
+    },
+    {
+      "count": 8,
+      "paper_ids": [
+        "2612.27727",
+        "2612.28162",
+        "2612.28722",
+        "2612.28724",
+        "2612.28885",
+        "2612.29622",
+        "2612.29769",
+        "2612.32768"
+      ],
+      "topic_id": "3d_recon_slam"
     },
     {
       "count": 8,
@@ -5388,16 +5481,16 @@
     {
       "count": 8,
       "paper_ids": [
-        "2612.27714",
-        "2612.27967",
-        "2612.28355",
-        "2612.28889",
-        "2612.29005",
-        "2612.29329",
-        "2612.29398",
-        "2612.29766"
+        "2612.27870",
+        "2612.27944",
+        "2612.28129",
+        "2612.28172",
+        "2612.28726",
+        "2612.28974",
+        "2612.29779",
+        "2612.32770"
       ],
-      "topic_id": "human_ai_ux"
+      "topic_id": "embodied_nav"
     },
     {
       "count": 8,
@@ -5444,19 +5537,6 @@
     {
       "count": 7,
       "paper_ids": [
-        "2612.27727",
-        "2612.28162",
-        "2612.28722",
-        "2612.28724",
-        "2612.28885",
-        "2612.29622",
-        "2612.29769"
-      ],
-      "topic_id": "3d_recon_slam"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
         "2612.27697",
         "2612.27757",
         "2612.29138",
@@ -5483,19 +5563,6 @@
     {
       "count": 7,
       "paper_ids": [
-        "2612.27870",
-        "2612.27944",
-        "2612.28129",
-        "2612.28172",
-        "2612.28726",
-        "2612.28974",
-        "2612.29779"
-      ],
-      "topic_id": "embodied_nav"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
         "2612.27807",
         "2612.28085",
         "2612.28330",
@@ -5518,6 +5585,19 @@
         "2612.29741"
       ],
       "topic_id": "quant_pruning"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
+        "2612.27925",
+        "2612.27992",
+        "2612.28023",
+        "2612.28143",
+        "2612.28306",
+        "2612.28637",
+        "2612.32396"
+      ],
+      "topic_id": "segmentation"
     },
     {
       "count": 6,
@@ -5594,6 +5674,18 @@
     {
       "count": 6,
       "paper_ids": [
+        "2612.28223",
+        "2612.28351",
+        "2612.28402",
+        "2612.28930",
+        "2612.29209",
+        "2612.32767"
+      ],
+      "topic_id": "llm_pretraining"
+    },
+    {
+      "count": 6,
+      "paper_ids": [
         "2612.27954",
         "2612.28310",
         "2612.28750",
@@ -5618,6 +5710,18 @@
     {
       "count": 6,
       "paper_ids": [
+        "2612.28313",
+        "2612.28369",
+        "2612.29218",
+        "2612.29604",
+        "2612.29690",
+        "2612.32765"
+      ],
+      "topic_id": "pathology_surg"
+    },
+    {
+      "count": 6,
+      "paper_ids": [
         "2612.27692",
         "2612.28434",
         "2612.29038",
@@ -5626,18 +5730,6 @@
         "2612.29210"
       ],
       "topic_id": "research_agents"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
-        "2612.27925",
-        "2612.27992",
-        "2612.28023",
-        "2612.28143",
-        "2612.28306",
-        "2612.28637"
-      ],
-      "topic_id": "segmentation"
     },
     {
       "count": 6,
@@ -5684,28 +5776,6 @@
         "2612.29304"
       ],
       "topic_id": "gnns"
-    },
-    {
-      "count": 5,
-      "paper_ids": [
-        "2612.28223",
-        "2612.28351",
-        "2612.28402",
-        "2612.28930",
-        "2612.29209"
-      ],
-      "topic_id": "llm_pretraining"
-    },
-    {
-      "count": 5,
-      "paper_ids": [
-        "2612.28313",
-        "2612.28369",
-        "2612.29218",
-        "2612.29604",
-        "2612.29690"
-      ],
-      "topic_id": "pathology_surg"
     },
     {
       "count": 5,
@@ -6190,6 +6260,14 @@
     {
       "count": 2,
       "paper_ids": [
+        "2612.28284",
+        "2612.32764"
+      ],
+      "topic_id": "image_edit"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
         "2612.29043",
         "2612.29583"
       ],
@@ -6250,6 +6328,14 @@
         "2612.28906"
       ],
       "topic_id": "moe_routing"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
+        "2612.29280",
+        "2612.31376"
+      ],
+      "topic_id": "multimodal_fusion"
     },
     {
       "count": 2,
@@ -6375,13 +6461,6 @@
     {
       "count": 1,
       "paper_ids": [
-        "2612.28284"
-      ],
-      "topic_id": "image_edit"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
         "2612.28946"
       ],
       "topic_id": "llm_factuality"
@@ -6399,13 +6478,6 @@
         "2612.29267"
       ],
       "topic_id": "multi_agent_rl"
-    },
-    {
-      "count": 1,
-      "paper_ids": [
-        "2612.29280"
-      ],
-      "topic_id": "multimodal_fusion"
     },
     {
       "count": 1,
