@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 348,
+  "classified_count": 355,
   "date": "2026-12-20",
-  "generated_at": "2026-12-22T14:43:13+00:00",
+  "generated_at": "2026-12-24T14:31:24+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 6,
   "outlier_paper_ids": [
@@ -19,7 +19,7 @@
     "2612.33463",
     "2612.33758"
   ],
-  "paper_count": 348,
+  "paper_count": 355,
   "papers": {
     "2612.31368": {
       "confidence": 0.72,
@@ -941,7 +941,7 @@
     "2612.33028": {
       "confidence": 0.23,
       "primary_category": "cs.RO",
-      "title": "Collaborative embodied question answering via scene-graph augmented memory probing",
+      "title": "Collaborative Embodied Question Answering via Scene-Graph Augmented Memory Probing",
       "topic_id": "embodied_nav",
       "url": "https://arxiv.org/abs/2612.33028"
     },
@@ -1658,6 +1658,13 @@
       "title": "Towards Bounded Continuous Concept Erasure in Text-to-Image Diffusion Models",
       "topic_id": "model_editing",
       "url": "https://arxiv.org/abs/2612.33333"
+    },
+    "2612.33336": {
+      "confidence": 0.63,
+      "primary_category": "cs.IR",
+      "title": "Why Closing the Modality Gap Hurts Cross-Modal Retrieval",
+      "topic_id": "neural_search",
+      "url": "https://arxiv.org/abs/2612.33336"
     },
     "2612.33343": {
       "confidence": 0.8,
@@ -2456,6 +2463,48 @@
       "title": "Quality-Blind Detection of Settling in Agentic AI Loops",
       "topic_id": "other_ai",
       "url": "https://arxiv.org/abs/2612.33758"
+    },
+    "2612.35532": {
+      "confidence": 0.91,
+      "primary_category": "cs.LG",
+      "title": "Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction",
+      "topic_id": "clinical_llm",
+      "url": "https://arxiv.org/abs/2612.35532"
+    },
+    "2612.35533": {
+      "confidence": 0.98,
+      "primary_category": "cs.LG",
+      "title": "Rethinking World Models: Turning Intermediate Results into Premises",
+      "topic_id": "world_models",
+      "url": "https://arxiv.org/abs/2612.35533"
+    },
+    "2612.35534": {
+      "confidence": 0.86,
+      "primary_category": "cs.LG",
+      "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
+      "topic_id": "mech_interp",
+      "url": "https://arxiv.org/abs/2612.35534"
+    },
+    "2612.35537": {
+      "confidence": 0.21,
+      "primary_category": "cs.SE",
+      "title": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
+      "topic_id": "code_gen",
+      "url": "https://arxiv.org/abs/2612.35537"
+    },
+    "2612.37145": {
+      "confidence": 0.38,
+      "primary_category": "stat.ML",
+      "title": "Kernel Divergence-Maximizing Linear Projection for Supervised Dimensionality Reduction",
+      "topic_id": "geometric_ot",
+      "url": "https://arxiv.org/abs/2612.37145"
+    },
+    "2612.37403": {
+      "confidence": 0.98,
+      "primary_category": "eess.IV",
+      "title": "CoFUSE-MIL: Consensus-Guided Multi-Foundation Model Fusion for Reliable Whole-Slide Classification",
+      "topic_id": "pathology_surg",
+      "url": "https://arxiv.org/abs/2612.37403"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -2545,6 +2594,20 @@
       "topic_id": "vla_robotics"
     },
     {
+      "count": 8,
+      "paper_ids": [
+        "2612.32733",
+        "2612.32755",
+        "2612.32781",
+        "2612.32888",
+        "2612.32905",
+        "2612.32982",
+        "2612.33459",
+        "2612.35533"
+      ],
+      "topic_id": "world_models"
+    },
+    {
       "count": 7,
       "paper_ids": [
         "2612.32879",
@@ -2556,19 +2619,6 @@
         "2612.33540"
       ],
       "topic_id": "segmentation"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
-        "2612.32733",
-        "2612.32755",
-        "2612.32781",
-        "2612.32888",
-        "2612.32905",
-        "2612.32982",
-        "2612.33459"
-      ],
-      "topic_id": "world_models"
     },
     {
       "count": 6,
@@ -2711,6 +2761,17 @@
     {
       "count": 5,
       "paper_ids": [
+        "2612.32943",
+        "2612.33168",
+        "2612.33654",
+        "2612.33725",
+        "2612.35534"
+      ],
+      "topic_id": "mech_interp"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
         "2612.33169",
         "2612.33196",
         "2612.33497",
@@ -2718,6 +2779,17 @@
         "2612.33748"
       ],
       "topic_id": "motion_planning"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2612.32705",
+        "2612.32954",
+        "2612.33087",
+        "2612.33166",
+        "2612.37403"
+      ],
+      "topic_id": "pathology_surg"
     },
     {
       "count": 5,
@@ -2780,26 +2852,6 @@
         "2612.33269"
       ],
       "topic_id": "humanoid_loco"
-    },
-    {
-      "count": 4,
-      "paper_ids": [
-        "2612.32943",
-        "2612.33168",
-        "2612.33654",
-        "2612.33725"
-      ],
-      "topic_id": "mech_interp"
-    },
-    {
-      "count": 4,
-      "paper_ids": [
-        "2612.32705",
-        "2612.32954",
-        "2612.33087",
-        "2612.33166"
-      ],
-      "topic_id": "pathology_surg"
     },
     {
       "count": 4,
@@ -2897,6 +2949,15 @@
     {
       "count": 3,
       "paper_ids": [
+        "2612.32758",
+        "2612.33712",
+        "2612.37145"
+      ],
+      "topic_id": "geometric_ot"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
         "2612.33182",
         "2612.33300",
         "2612.33326"
@@ -2956,6 +3017,15 @@
         "2612.33735"
       ],
       "topic_id": "neural_pdes"
+    },
+    {
+      "count": 3,
+      "paper_ids": [
+        "2612.33049",
+        "2612.33336",
+        "2612.33656"
+      ],
+      "topic_id": "neural_search"
     },
     {
       "count": 3,
@@ -3029,6 +3099,14 @@
     {
       "count": 2,
       "paper_ids": [
+        "2612.33301",
+        "2612.35537"
+      ],
+      "topic_id": "code_gen"
+    },
+    {
+      "count": 2,
+      "paper_ids": [
         "2612.32895",
         "2612.33053"
       ],
@@ -3081,14 +3159,6 @@
         "2612.33432"
       ],
       "topic_id": "genomics_bio"
-    },
-    {
-      "count": 2,
-      "paper_ids": [
-        "2612.32758",
-        "2612.33712"
-      ],
-      "topic_id": "geometric_ot"
     },
     {
       "count": 2,
@@ -3161,14 +3231,6 @@
         "2612.33377"
       ],
       "topic_id": "multilingual_nlp"
-    },
-    {
-      "count": 2,
-      "paper_ids": [
-        "2612.33049",
-        "2612.33656"
-      ],
-      "topic_id": "neural_search"
     },
     {
       "count": 2,
@@ -3287,16 +3349,16 @@
     {
       "count": 1,
       "paper_ids": [
-        "2612.33490"
+        "2612.35532"
       ],
-      "topic_id": "clip_vlms"
+      "topic_id": "clinical_llm"
     },
     {
       "count": 1,
       "paper_ids": [
-        "2612.33301"
+        "2612.33490"
       ],
-      "topic_id": "code_gen"
+      "topic_id": "clip_vlms"
     },
     {
       "count": 1,

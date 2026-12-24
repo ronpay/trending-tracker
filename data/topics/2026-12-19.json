@@ -6,9 +6,9 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 331,
+  "classified_count": 334,
   "date": "2026-12-19",
-  "generated_at": "2026-12-22T14:43:13+00:00",
+  "generated_at": "2026-12-24T14:31:24+00:00",
   "model": "gpt-6-luna",
   "outlier_count": 5,
   "outlier_paper_ids": [
@@ -18,7 +18,7 @@
     "2612.32199",
     "2612.32261"
   ],
-  "paper_count": 331,
+  "paper_count": 334,
   "papers": {
     "2612.31364": {
       "confidence": 0.75,
@@ -2130,7 +2130,7 @@
     "2612.32598": {
       "confidence": 0.44,
       "primary_category": "cs.AI",
-      "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers",
+      "title": "Benchmarking Frontier Models as Post-Training Researchers",
       "topic_id": "llm_eval",
       "url": "https://arxiv.org/abs/2612.32598"
     },
@@ -2336,6 +2336,27 @@
       "title": "More Statistics, Fewer Updates: Statistics-Driven Continual Detection of AI-Generated Images",
       "topic_id": "deepfake_detect",
       "url": "https://arxiv.org/abs/2612.32673"
+    },
+    "2612.35529": {
+      "confidence": 1.0,
+      "primary_category": "cs.CV",
+      "title": "A Survey of 3D CT Report Generation: From Volume to Text",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2612.35529"
+    },
+    "2612.38057": {
+      "confidence": 0.66,
+      "primary_category": "cs.LG",
+      "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+      "topic_id": "xai_attribution",
+      "url": "https://arxiv.org/abs/2612.38057"
+    },
+    "2612.39319": {
+      "confidence": 0.64,
+      "primary_category": "stat.ML",
+      "title": "Learning Random Diffeomorphisms and Stochastic Flow of Diffeomorphisms on Compact Manifolds",
+      "topic_id": "geometric_ot",
+      "url": "https://arxiv.org/abs/2612.39319"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
@@ -2374,6 +2395,20 @@
     {
       "count": 8,
       "paper_ids": [
+        "2612.31938",
+        "2612.32074",
+        "2612.32095",
+        "2612.32104",
+        "2612.32263",
+        "2612.32294",
+        "2612.32600",
+        "2612.35529"
+      ],
+      "topic_id": "med_imaging"
+    },
+    {
+      "count": 8,
+      "paper_ids": [
         "2612.31402",
         "2612.31854",
         "2612.32184",
@@ -2384,19 +2419,6 @@
         "2612.32655"
       ],
       "topic_id": "vla_robotics"
-    },
-    {
-      "count": 7,
-      "paper_ids": [
-        "2612.31938",
-        "2612.32074",
-        "2612.32095",
-        "2612.32104",
-        "2612.32263",
-        "2612.32294",
-        "2612.32600"
-      ],
-      "topic_id": "med_imaging"
     },
     {
       "count": 7,
@@ -2573,6 +2595,16 @@
         "2612.32490"
       ],
       "topic_id": "dl_optimization"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2612.32056",
+        "2612.32580",
+        "2612.32595",
+        "2612.39319"
+      ],
+      "topic_id": "geometric_ot"
     },
     {
       "count": 4,
@@ -2786,15 +2818,6 @@
         "2612.32620"
       ],
       "topic_id": "energy_ind_ai"
-    },
-    {
-      "count": 3,
-      "paper_ids": [
-        "2612.32056",
-        "2612.32580",
-        "2612.32595"
-      ],
-      "topic_id": "geometric_ot"
     },
     {
       "count": 3,
@@ -3391,6 +3414,13 @@
         "2612.31859"
       ],
       "topic_id": "visual_anomaly"
+    },
+    {
+      "count": 1,
+      "paper_ids": [
+        "2612.38057"
+      ],
+      "topic_id": "xai_attribution"
     }
   ]
 }
