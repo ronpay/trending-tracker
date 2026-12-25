@@ -6,11 +6,11 @@
     "cs.CL",
     "cs.RO"
   ],
-  "classified_count": 644,
+  "classified_count": 655,
   "date": "2026-12-22",
-  "generated_at": "2026-12-24T14:31:24+00:00",
+  "generated_at": "2026-12-25T14:24:02+00:00",
   "model": "gpt-6-luna",
-  "outlier_count": 8,
+  "outlier_count": 9,
   "outlier_paper_ids": [
     "2612.36045",
     "2612.36076",
@@ -19,9 +19,10 @@
     "2612.37179",
     "2612.37674",
     "2612.37721",
-    "2612.39550"
+    "2612.39550",
+    "2612.40786"
   ],
-  "paper_count": 644,
+  "paper_count": 655,
   "papers": {
     "2612.36042": {
       "confidence": 1.0,
@@ -4530,12 +4531,89 @@
       "title": "The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training",
       "topic_id": "llm_alignment",
       "url": "https://arxiv.org/abs/2612.39713"
+    },
+    "2612.39772": {
+      "confidence": 0.49,
+      "primary_category": "cs.LG",
+      "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+      "topic_id": "learning_theory",
+      "url": "https://arxiv.org/abs/2612.39772"
+    },
+    "2612.40012": {
+      "confidence": 0.96,
+      "primary_category": "cs.NE",
+      "title": "A Massive Crossover Approach for Evolutionary Optimization of Generative Models",
+      "topic_id": "blackbox_opt",
+      "url": "https://arxiv.org/abs/2612.40012"
+    },
+    "2612.40766": {
+      "confidence": 0.84,
+      "primary_category": "cs.AI",
+      "title": "Loop or Ask? Where Decision Models Should Spend Extra Compute",
+      "topic_id": "llm_reasoning",
+      "url": "https://arxiv.org/abs/2612.40766"
+    },
+    "2612.40776": {
+      "confidence": 0.8,
+      "primary_category": "cs.AI",
+      "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+      "topic_id": "agent_eval",
+      "url": "https://arxiv.org/abs/2612.40776"
+    },
+    "2612.40778": {
+      "confidence": 0.81,
+      "primary_category": "cs.AI",
+      "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2612.40778"
+    },
+    "2612.40781": {
+      "confidence": 0.38,
+      "primary_category": "cs.AI",
+      "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+      "topic_id": "coding_agents",
+      "url": "https://arxiv.org/abs/2612.40781"
+    },
+    "2612.40784": {
+      "confidence": 0.89,
+      "primary_category": "cs.AI",
+      "title": "AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis",
+      "topic_id": "med_imaging",
+      "url": "https://arxiv.org/abs/2612.40784"
+    },
+    "2612.40786": {
+      "confidence": 0.77,
+      "primary_category": "cs.AI",
+      "title": "Large Language Models",
+      "topic_id": "other_ai",
+      "url": "https://arxiv.org/abs/2612.40786"
+    },
+    "2612.40789": {
+      "confidence": 0.88,
+      "primary_category": "cs.AI",
+      "title": "Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents",
+      "topic_id": "agent_safety",
+      "url": "https://arxiv.org/abs/2612.40789"
+    },
+    "2612.40894": {
+      "confidence": 0.63,
+      "primary_category": "cs.AI",
+      "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+      "topic_id": "research_agents",
+      "url": "https://arxiv.org/abs/2612.40894"
+    },
+    "2612.40969": {
+      "confidence": 0.58,
+      "primary_category": "cs.MA",
+      "title": "A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System",
+      "topic_id": "llm_eval",
+      "url": "https://arxiv.org/abs/2612.40969"
     }
   },
   "taxonomy_signature": "b219c7ca3172a368",
   "topics": [
     {
-      "count": 22,
+      "count": 24,
       "paper_ids": [
         "2612.36112",
         "2612.36113",
@@ -4558,7 +4636,9 @@
         "2612.37761",
         "2612.37875",
         "2612.37895",
-        "2612.37917"
+        "2612.37917",
+        "2612.40778",
+        "2612.40969"
       ],
       "topic_id": "llm_eval"
     },
@@ -4589,7 +4669,7 @@
       "topic_id": "world_models"
     },
     {
-      "count": 18,
+      "count": 19,
       "paper_ids": [
         "2612.36050",
         "2612.36122",
@@ -4608,7 +4688,8 @@
         "2612.37971",
         "2612.37997",
         "2612.38050",
-        "2612.39320"
+        "2612.39320",
+        "2612.39772"
       ],
       "topic_id": "learning_theory"
     },
@@ -4656,6 +4737,24 @@
     {
       "count": 12,
       "paper_ids": [
+        "2612.36176",
+        "2612.36303",
+        "2612.36344",
+        "2612.36350",
+        "2612.36359",
+        "2612.36633",
+        "2612.36772",
+        "2612.37373",
+        "2612.37516",
+        "2612.37838",
+        "2612.38007",
+        "2612.40776"
+      ],
+      "topic_id": "agent_eval"
+    },
+    {
+      "count": 12,
+      "paper_ids": [
         "2612.36090",
         "2612.36092",
         "2612.36156",
@@ -4692,19 +4791,19 @@
     {
       "count": 11,
       "paper_ids": [
-        "2612.36176",
-        "2612.36303",
-        "2612.36344",
-        "2612.36350",
-        "2612.36359",
-        "2612.36633",
-        "2612.36772",
-        "2612.37373",
-        "2612.37516",
-        "2612.37838",
-        "2612.38007"
+        "2612.36244",
+        "2612.36261",
+        "2612.36549",
+        "2612.36729",
+        "2612.36734",
+        "2612.37003",
+        "2612.37014",
+        "2612.37882",
+        "2612.37904",
+        "2612.38009",
+        "2612.40766"
       ],
-      "topic_id": "agent_eval"
+      "topic_id": "llm_reasoning"
     },
     {
       "count": 10,
@@ -4753,22 +4852,6 @@
         "2612.38041"
       ],
       "topic_id": "embodied_nav"
-    },
-    {
-      "count": 10,
-      "paper_ids": [
-        "2612.36244",
-        "2612.36261",
-        "2612.36549",
-        "2612.36729",
-        "2612.36734",
-        "2612.37003",
-        "2612.37014",
-        "2612.37882",
-        "2612.37904",
-        "2612.38009"
-      ],
-      "topic_id": "llm_reasoning"
     },
     {
       "count": 10,
@@ -4861,6 +4944,19 @@
     {
       "count": 7,
       "paper_ids": [
+        "2612.36131",
+        "2612.36208",
+        "2612.36512",
+        "2612.37946",
+        "2612.38059",
+        "2612.38116",
+        "2612.40789"
+      ],
+      "topic_id": "agent_safety"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
         "2612.36469",
         "2612.36909",
         "2612.37314",
@@ -4883,6 +4979,19 @@
         "2612.38047"
       ],
       "topic_id": "bandits_online"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
+        "2612.36324",
+        "2612.37611",
+        "2612.37651",
+        "2612.37939",
+        "2612.38027",
+        "2612.38031",
+        "2612.40781"
+      ],
+      "topic_id": "coding_agents"
     },
     {
       "count": 7,
@@ -4926,6 +5035,19 @@
     {
       "count": 7,
       "paper_ids": [
+        "2612.36086",
+        "2612.36356",
+        "2612.36561",
+        "2612.36975",
+        "2612.37247",
+        "2612.37986",
+        "2612.40784"
+      ],
+      "topic_id": "med_imaging"
+    },
+    {
+      "count": 7,
+      "paper_ids": [
         "2612.36444",
         "2612.36555",
         "2612.36599",
@@ -4952,18 +5074,6 @@
     {
       "count": 6,
       "paper_ids": [
-        "2612.36131",
-        "2612.36208",
-        "2612.36512",
-        "2612.37946",
-        "2612.38059",
-        "2612.38116"
-      ],
-      "topic_id": "agent_safety"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
         "2612.36177",
         "2612.36802",
         "2612.37084",
@@ -4972,18 +5082,6 @@
         "2612.37768"
       ],
       "topic_id": "ai_oversight"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
-        "2612.36324",
-        "2612.37611",
-        "2612.37651",
-        "2612.37939",
-        "2612.38027",
-        "2612.38031"
-      ],
-      "topic_id": "coding_agents"
     },
     {
       "count": 6,
@@ -5036,18 +5134,6 @@
     {
       "count": 6,
       "paper_ids": [
-        "2612.36086",
-        "2612.36356",
-        "2612.36561",
-        "2612.36975",
-        "2612.37247",
-        "2612.37986"
-      ],
-      "topic_id": "med_imaging"
-    },
-    {
-      "count": 6,
-      "paper_ids": [
         "2612.36104",
         "2612.36225",
         "2612.36417",
@@ -5092,6 +5178,17 @@
         "2612.37035"
       ],
       "topic_id": "tactile_force"
+    },
+    {
+      "count": 5,
+      "paper_ids": [
+        "2612.36110",
+        "2612.37281",
+        "2612.37870",
+        "2612.38472",
+        "2612.40012"
+      ],
+      "topic_id": "blackbox_opt"
     },
     {
       "count": 5,
@@ -5250,16 +5347,6 @@
     {
       "count": 4,
       "paper_ids": [
-        "2612.36110",
-        "2612.37281",
-        "2612.37870",
-        "2612.38472"
-      ],
-      "topic_id": "blackbox_opt"
-    },
-    {
-      "count": 4,
-      "paper_ids": [
         "2612.36133",
         "2612.36377",
         "2612.36620",
@@ -5356,6 +5443,16 @@
         "2612.36696"
       ],
       "topic_id": "object_detect"
+    },
+    {
+      "count": 4,
+      "paper_ids": [
+        "2612.37106",
+        "2612.37520",
+        "2612.37602",
+        "2612.40894"
+      ],
+      "topic_id": "research_agents"
     },
     {
       "count": 4,
@@ -5589,15 +5686,6 @@
         "2612.36146"
       ],
       "topic_id": "recsys"
-    },
-    {
-      "count": 3,
-      "paper_ids": [
-        "2612.37106",
-        "2612.37520",
-        "2612.37602"
-      ],
-      "topic_id": "research_agents"
     },
     {
       "count": 3,
